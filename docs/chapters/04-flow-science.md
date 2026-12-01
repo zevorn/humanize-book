@@ -1,4 +1,4 @@
-# 第四章｜Flow 科学
+# Flow 科学
 
 把 118 个胶水文件收拢到 7 个文件、又在数学证明、科学奥赛、CUDA 算子与机器学习工程四个领域拿到一批实打实的成绩之后，无论是在社群平时交流，还是 2026 年 11 月 13 日我主持 MFCP 开源实践分享时，工程师们追问得最多的都是同一个问题：
 
@@ -38,13 +38,13 @@ Humanfia 团队在 2026 年 7 月做过一组很干净的三层阶梯测量：�
 
 ```mermaid
 flowchart LR
-    FC["Flame-Chase 六大消融维度"]
-    FC --> D1["1. 参与模型：异构模型池选择"]
-    FC --> D2["2. 模型顺序：先破局还是先精修"]
-    FC --> D3["3. 调用比例：大改与微调配比"]
-    FC --> D4["4. 并行模式：单路接力 vs 多路并发"]
-    FC --> D5["5. 协作模式：工作区 / 报告 / Git PR 门控"]
-    FC --> D6["6. 任务追踪：固定目标 / 渐进台阶 / 定时打断"]
+    FC["Flame-Chase: 6 Ablation Dimensions"]
+    FC --> D1["1. Models: Heterogeneous model pool"]
+    FC --> D2["2. Order: Restructure vs refine first"]
+    FC --> D3["3. Ratio: Big-edit vs micro-tune mix"]
+    FC --> D4["4. Parallelism: Serial relay vs multi-branch"]
+    FC --> D5["5. Collaboration: Workspace / Report / Git PR gate"]
+    FC --> D6["6. Goal Tracking: Fixed / Progressive / Fixed Interrupt"]
 ```
 
 固定其中五个维度，每次只调整一个变量，Humanfia 团队通过大量受控实验总结出了五条很有指导意义的实证规律。

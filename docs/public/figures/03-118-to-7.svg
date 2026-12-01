@@ -1,144 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
-  <title id="title">从 118 个胶水文件到 7 个文件的架构减法对比</title>
-  <desc id="desc">左右架构对比图：左侧旧版 PolyArch/humanize 共 118 个文件，包含 64 个 prompt、22 个脚本（含 1,541 行的 setup-rlcr-loop.sh 与 2,221 行的 loop-codex-stop-hook.sh）、14 个 hook、6 个 skills、5 个命令、4 个 agents 配置和 2 个配置文件，依赖 bash、jq、正则和进程信号跨进程胶水；中间粗箭头标注文件数缩减 94%；右侧新版 humanfia/humanize1-flow 仅 7 个文件，由 1 个 Python Flow 文件与 6 个 prompt 文件组成，通过原生异步 Python 钩子如 builder.on_permission_request(guard) 直接表达工作流。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="608" viewBox="0 0 1040 608" role="img" aria-labelledby="title desc">
+  <title id="title">Architectural Subtraction: From 118 Glue Files to 7 Native Python Files</title>
+  <desc id="desc">Side-by-side comparison showing PolyArch/humanize (118 files including 64 prompt templates, 22 shell scripts such as 1,541-line setup-rlcr-loop.sh and 2,221-line loop-codex-stop-hook.sh, 14 hooks, 6 skills, 5 commands, 4 agent configs, and 2 config files) reduced by 94 percent into humanfia/humanize1-flow (7 files: 1 native async Python Flow file using @flow, AgentCollection, drafter/reviewer roles, and on_permission_request(guard) plus 6 prompt files).</desc>
 
-  <!-- Canvas background -->
-  <rect x="0.5" y="0.5" width="1079" height="559" rx="14" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1"/>
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
 
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <!-- Header -->
-    <text x="44" y="46" font-size="22.5" font-weight="700" fill="#1f2933">架构大减法：从 118 个胶水文件到 7 个文件</text>
-    <text x="44" y="72" font-size="13.5" fill="#52606d">同样实现完整 RLCR 编排逻辑，用原生异步 Python 替换分散在 Shell、Hook 与正则中的跨进程胶水</text>
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="608" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="608" fill="url(#grid-40)"/>
 
-    <!-- ==================== LEFT COLUMN: OLD 118 FILES ==================== -->
-    <rect x="36" y="94" width="484" height="436" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
-    <!-- Top header band -->
-    <path d="M 50 94 L 506 94 Q 520 94 520 108 L 520 154 L 36 154 L 36 108 Q 36 94 50 94 Z" fill="#f8fafc"/>
-    <line x1="36" y1="154" x2="520" y2="154" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="56" y="121" font-size="15.5" font-weight="700" fill="#1f2933" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">PolyArch/humanize</text>
-    <text x="56" y="141" font-size="12" fill="#52606d">Humanize 1 · 跨进程脚本拼装版</text>
-    <rect x="404" y="108" width="98" height="32" rx="16" fill="#475569"/>
-    <text x="453" y="129" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">118 文件</text>
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
 
-    <!-- Group 1: 64 Prompts -->
-    <rect x="54" y="168" width="448" height="58" rx="9" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.3"/>
-    <text x="86" y="205" text-anchor="middle" font-size="22" font-weight="700" fill="#b45309" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">64</text>
-    <text x="122" y="193" font-size="13.5" font-weight="700" fill="#1f2933">个 Prompt 模板</text>
-    <text x="122" y="213" font-size="11.5" fill="#52606d">按阶段与钩子拆散的提示词碎片</text>
-    <!-- 4 x 16 = 64 visual file squares -->
-    <g stroke="#d97706" stroke-width="5" stroke-dasharray="5 3">
-      <line x1="360" y1="184" x2="485" y2="184"/>
-      <line x1="360" y1="193" x2="485" y2="193"/>
-      <line x1="360" y1="202" x2="485" y2="202"/>
-      <line x1="360" y1="211" x2="485" y2="211"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header Grammar -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 3.2 | ARCHITECTURAL SUBTRACTION</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">From 118 Glue Files to 7 Native Python Files (-94%)</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Same full RLCR workflow: replacing cross-process shell hooks, JSON state files, and regex with native async Python.</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- ==================== LEFT COLUMN: OLD 118 GLUE FILES ==================== -->
+    <rect x="36" y="118" width="440" height="452" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="36" y="118" width="440" height="5" fill="#435058"/>
+    <rect x="36" y="123" width="440" height="50" fill="#e8f0f2"/>
+    <line x1="36" y1="173" x2="476" y2="173" stroke="#c7d3d7" stroke-width="1"/>
+
+    <text x="52" y="145" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#141a1f">PolyArch/humanize</text>
+    <text x="52" y="163" font-size="11.5" fill="#435058">Humanize 1.0 | Cross-Process Shell Glue</text>
+
+    <rect x="366" y="134" width="96" height="28" rx="2" fill="#141a1f"/>
+    <text x="414" y="152" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#ffffff">118 FILES</text>
+
+    <!-- Group 1: 64 Prompt Templates -->
+    <rect x="52" y="185" width="408" height="58" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+    <text x="82" y="222" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#80590c">64</text>
+    <text x="114" y="210" font-size="13" font-weight="700" fill="#141a1f">Prompt Templates</text>
+    <text x="114" y="229" font-size="11.5" fill="#435058">Fragments split by phase &amp; hook</text>
+    <!-- 4 x 16 = 64 square file ticks -->
+    <g stroke="#d9a440" stroke-width="4.5" stroke-dasharray="4.5 2.5">
+      <line x1="340" y1="200" x2="450" y2="200"/>
+      <line x1="340" y1="209" x2="450" y2="209"/>
+      <line x1="340" y1="218" x2="450" y2="218"/>
+      <line x1="340" y1="227" x2="450" y2="227"/>
     </g>
 
-    <!-- Group 2: 22 Scripts with giant bash callouts -->
-    <rect x="54" y="236" width="448" height="100" rx="9" fill="#fef2ee" stroke="#f4b5a2" stroke-width="1.5"/>
-    <text x="86" y="274" text-anchor="middle" font-size="22" font-weight="700" fill="#c84b28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">22</text>
-    <text x="122" y="261" font-size="13.5" font-weight="700" fill="#9a3412">个脚本文件（核心状态机硬编码）</text>
+    <!-- Group 2: 22 Shell Scripts -->
+    <rect x="52" y="253" width="408" height="104" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.3"/>
+    <text x="82" y="294" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700" fill="#b83a72">22</text>
+    <text x="114" y="278" font-size="13" font-weight="700" fill="#b83a72">Shell Scripts (Hardcoded State Machine)</text>
 
-    <!-- Monster script row 1 -->
-    <rect x="122" y="272" width="364" height="24" rx="5" fill="#ffffff" stroke="#f4b5a2" stroke-width="1"/>
-    <text x="134" y="288" font-size="11.5" font-weight="600" fill="#9a3412" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">setup-rlcr-loop.sh</text>
-    <text x="474" y="288" text-anchor="end" font-size="11.5" font-weight="700" fill="#c84b28">1,541 行</text>
+    <rect x="114" y="290" width="332" height="25" rx="2" fill="#ffffff" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="124" y="307" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#141a1f">setup-rlcr-loop.sh</text>
+    <text x="436" y="307" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#b83a72">1,541 lines</text>
 
-    <!-- Monster script row 2 -->
-    <rect x="122" y="302" width="364" height="24" rx="5" fill="#ffffff" stroke="#f4b5a2" stroke-width="1"/>
-    <text x="134" y="318" font-size="11.5" font-weight="600" fill="#9a3412" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">loop-codex-stop-hook.sh</text>
-    <text x="474" y="318" text-anchor="end" font-size="11.5" font-weight="700" fill="#c84b28">2,221 行</text>
+    <rect x="114" y="321" width="332" height="25" rx="2" fill="#ffffff" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="124" y="338" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#141a1f">loop-codex-stop-hook.sh</text>
+    <text x="436" y="338" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#b83a72">2,221 lines</text>
 
     <!-- Group 3: 14 Hooks / 6 Skills / 5 Commands -->
-    <rect x="54" y="346" width="142" height="52" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="125" y="370" text-anchor="middle" font-size="13" fill="#1f2933">
-      <tspan font-size="17" font-weight="700" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">14</tspan> 个 Hook
+    <rect x="52" y="367" width="128" height="54" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="116" y="391" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">
+      <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16">14</tspan> Hooks
     </text>
-    <text x="125" y="388" text-anchor="middle" font-size="11" fill="#64748b">生命周期拦截脚本</text>
+    <text x="116" y="410" text-anchor="middle" font-size="10.5" fill="#5d6a72">Stop interceptors</text>
 
-    <rect x="207" y="346" width="142" height="52" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="278" y="370" text-anchor="middle" font-size="13" fill="#1f2933">
-      <tspan font-size="17" font-weight="700" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6</tspan> 个 Skills
+    <rect x="192" y="367" width="128" height="54" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="256" y="391" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">
+      <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16">6</tspan> Skills
     </text>
-    <text x="278" y="388" text-anchor="middle" font-size="11" fill="#64748b">技能规范与说明</text>
+    <text x="256" y="410" text-anchor="middle" font-size="10.5" fill="#5d6a72">Skill guides</text>
 
-    <rect x="360" y="346" width="142" height="52" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="431" y="370" text-anchor="middle" font-size="13" fill="#1f2933">
-      <tspan font-size="17" font-weight="700" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">5</tspan> 个命令
+    <rect x="332" y="367" width="128" height="54" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="396" y="391" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">
+      <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16">5</tspan> Commands
     </text>
-    <text x="431" y="388" text-anchor="middle" font-size="11" fill="#64748b">斜杠入口定义</text>
+    <text x="396" y="410" text-anchor="middle" font-size="10.5" fill="#5d6a72">Slash entries</text>
 
-    <!-- Group 4: 4 Agents config / 2 Config files -->
-    <rect x="54" y="408" width="219" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="163" y="431" text-anchor="middle" font-size="13" fill="#1f2933">
-      <tspan font-size="17" font-weight="700" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">4</tspan> 个 Agents 配置
+    <!-- Group 4: 4 Agent Configs / 2 Config Files -->
+    <rect x="52" y="431" width="198" height="54" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="151" y="455" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">
+      <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16">4</tspan> Agent Configs
     </text>
-    <text x="163" y="449" text-anchor="middle" font-size="11" fill="#64748b">静态角色与权限描述</text>
+    <text x="151" y="474" text-anchor="middle" font-size="10.5" fill="#5d6a72">Static role definitions</text>
 
-    <rect x="283" y="408" width="219" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="392" y="431" text-anchor="middle" font-size="13" fill="#1f2933">
-      <tspan font-size="17" font-weight="700" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2</tspan> 个配置文件
+    <rect x="262" y="431" width="198" height="54" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="361" y="455" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">
+      <tspan font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16">2</tspan> Config Files
     </text>
-    <text x="392" y="449" text-anchor="middle" font-size="11" fill="#64748b">插件与运行时清单</text>
+    <text x="361" y="474" text-anchor="middle" font-size="10.5" fill="#5d6a72">Plugin &amp; runtime manifests</text>
 
-    <!-- Left bottom footer -->
-    <rect x="54" y="472" width="448" height="42" rx="8" fill="#f1f5f9"/>
-    <text x="278" y="498" text-anchor="middle" font-size="12.5" font-weight="700" fill="#475569">bash / jq / 正则 / 进程信号跨进程胶水</text>
+    <!-- Left Bottom Footer -->
+    <rect x="52" y="500" width="408" height="54" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="256" y="523" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#435058">bash / jq / regex / JSON state / signals</text>
+    <text x="256" y="542" text-anchor="middle" font-size="11" fill="#5d6a72">Fragile cross-process glue across 118 files</text>
 
-    <!-- ==================== CENTER REDUCTION ARROW ==================== -->
-    <rect x="528" y="232" width="90" height="30" rx="15" fill="#fef2ee" stroke="#c84b28" stroke-width="1.5"/>
-    <text x="573" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#c84b28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">-94%</text>
+    <!-- ==================== CENTER REDUCTION INDICATOR ==================== -->
+    <rect x="486" y="254" width="70" height="32" rx="2" fill="#141a1f"/>
+    <text x="521" y="275" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#76b900">-94%</text>
 
-    <polygon points="532,294 584,294 584,276 616,310 584,344 584,326 532,326" fill="#c84b28"/>
+    <polygon points="490,316 530,316 530,300 556,330 530,360 530,344 490,344" fill="#1fb3c7"/>
 
-    <text x="573" y="368" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9a3412">文件数缩减</text>
-    <text x="573" y="387" text-anchor="middle" font-size="12" fill="#52606d" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">118 → 7</text>
+    <text x="521" y="384" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#435058">FILES CUT</text>
+    <text x="521" y="403" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0b7080">118 -&gt; 7</text>
 
-    <!-- ==================== RIGHT COLUMN: NEW 7 FILES ==================== -->
-    <rect x="624" y="94" width="420" height="436" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
-    <!-- Top header band -->
-    <path d="M 638 94 L 1030 94 Q 1044 94 1044 108 L 1044 154 L 624 154 L 624 108 Q 624 94 638 94 Z" fill="#f0fdfa"/>
-    <line x1="624" y1="154" x2="1044" y2="154" stroke="#99f6e4" stroke-width="1"/>
-    <text x="642" y="121" font-size="14.5" font-weight="700" fill="#0f766e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">humanfia/humanize1-flow</text>
-    <text x="642" y="141" font-size="12" fill="#0f766e">Humanize 2.0 · 原生异步 Python Flow</text>
-    <rect x="954" y="108" width="74" height="32" rx="16" fill="#0f766e"/>
-    <text x="991" y="129" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">7 文件</text>
+    <!-- ==================== RIGHT COLUMN: NEW 7 NATIVE PYTHON FILES ==================== -->
+    <rect x="570" y="122" width="438" height="452" rx="2" fill="#76b900"/>
+    <rect x="566" y="118" width="438" height="452" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="2"/>
+    <rect x="566" y="118" width="438" height="5" fill="#76b900"/>
+    <rect x="566" y="123" width="438" height="50" fill="#e5f2cc"/>
+    <line x1="566" y1="173" x2="1004" y2="173" stroke="#76b900" stroke-width="1"/>
 
-    <!-- Card 1: 1 Python Flow file -->
-    <rect x="642" y="168" width="384" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-    <text x="672" y="209" text-anchor="middle" font-size="24" font-weight="700" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1</text>
-    <text x="704" y="195" font-size="14" font-weight="700" fill="#1e40af">个 Python Flow 文件</text>
-    <text x="704" y="217" font-size="12" fill="#334155">以协程统一表达循环、审查门控与权限钩子</text>
+    <text x="582" y="145" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#141a1f">humanfia/humanize1-flow</text>
+    <text x="582" y="163" font-size="11.5" fill="#4a7700">Humanize 2.0 | Native Async Python Flow</text>
 
-    <!-- Card 2: 6 Prompt files -->
-    <rect x="642" y="244" width="384" height="60" rx="9" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4"/>
-    <text x="672" y="283" text-anchor="middle" font-size="24" font-weight="700" fill="#0f766e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6</text>
-    <text x="704" y="270" font-size="14" font-weight="700" fill="#0f766e">个 Prompt 文件</text>
-    <text x="704" y="291" font-size="12" fill="#334155">只留核心角色提示，消除胶水碎片</text>
-    <!-- 6 crisp teal squares echoing the 64 amber squares on the left -->
-    <line x1="946" y1="274" x2="1008" y2="274" stroke="#0f766e" stroke-width="7" stroke-dasharray="7 4"/>
+    <rect x="908" y="134" width="80" height="28" rx="2" fill="#76b900" stroke="#141a1f" stroke-width="1"/>
+    <text x="948" y="152" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#141a1f">7 FILES</text>
 
-    <!-- Code showcase box -->
-    <rect x="642" y="318" width="384" height="140" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
-    <path d="M 652 318 L 1016 318 Q 1026 318 1026 328 L 1026 344 L 642 344 L 642 328 Q 642 318 652 318 Z" fill="#0f172a"/>
-    <circle cx="660" cy="331" r="4" fill="#ef4444"/>
-    <circle cx="674" cy="331" r="4" fill="#f59e0b"/>
-    <circle cx="688" cy="331" r="4" fill="#22c55e"/>
-    <text x="706" y="335" font-size="11" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">rlcr_flow.py</text>
+    <!-- Card 1: 1 Python Flow File -->
+    <rect x="582" y="185" width="406" height="58" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.3"/>
+    <text x="612" y="223" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" fill="#0b7080">1</text>
+    <text x="642" y="210" font-size="13.5" font-weight="700" fill="#0b7080">Python Flow File</text>
+    <text x="642" y="229" font-size="11.5" fill="#435058">Async coroutines unify loops, gates &amp; guards</text>
 
-    <!-- Highlight strip behind builder.on_permission_request(guard) -->
-    <rect x="646" y="408" width="376" height="22" rx="4" fill="#c84b28" fill-opacity="0.28"/>
-    <rect x="646" y="408" width="3" height="22" fill="#fb923c"/>
+    <!-- Card 2: 6 Prompt Files -->
+    <rect x="582" y="253" width="406" height="58" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
+    <text x="612" y="291" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" fill="#4a7700">6</text>
+    <text x="642" y="278" font-size="13.5" font-weight="700" fill="#4a7700">Prompt Files</text>
+    <text x="642" y="297" font-size="11.5" fill="#435058">Core role prompts only; zero glue fragments</text>
+    <!-- 6 crisp green ticks mirroring the 64 ticks on the left -->
+    <line x1="910" y1="282" x2="974" y2="282" stroke="#4a7700" stroke-width="6" stroke-dasharray="6 5"/>
 
-    <g font-size="10.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
-      <text x="656" y="364" fill="#fbbf24">@flow<tspan fill="#cbd5e1">(agents=Building, envs=Where, params=Rlcr)</tspan></text>
-      <text x="656" y="384" fill="#93c5fd">async def <tspan fill="#f8fafc">rlcr(task, *, agents, envs, params, ctx):</tspan></text>
-      <text x="670" y="404" fill="#e2e8f0">builder = agents[<tspan fill="#86efac">"builder"</tspan>]</text>
-      <text x="670" y="423" fill="#fed7aa" font-weight="700">builder.on_permission_request(guard)</text>
-      <text x="670" y="444" fill="#e2e8f0">session = <tspan fill="#93c5fd">await</tspan> builder.spawn()</text>
+    <!-- Code Showcase Box -->
+    <rect x="582" y="323" width="406" height="167" rx="2" fill="#141a1f" stroke="#141a1f" stroke-width="1"/>
+    <rect x="582" y="323" width="406" height="24" fill="#222b33"/>
+    <text x="594" y="339" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#dff4f7">humanize1_flow.py</text>
+    <text x="976" y="339" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8b9aa3">hmz.flows</text>
+
+    <!-- Highlight Band for Permission Guard Hook -->
+    <rect x="584" y="427" width="402" height="20" fill="#76b900" fill-opacity="0.22"/>
+    <rect x="584" y="427" width="3" height="20" fill="#76b900"/>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5">
+      <text x="594" y="365" fill="#8b72d6">class <tspan fill="#ffffff">Agents(AgentCollection):</tspan></text>
+      <text x="594" y="382" fill="#c7d3d7">  drafter: <tspan fill="#1fb3c7">Agent</tspan>; reviewer: <tspan fill="#1fb3c7">Agent</tspan></text>
+      <text x="594" y="403" fill="#d9a440">@flow<tspan fill="#c7d3d7">(agents=Agents, envs=Envs, params=Rlcr)</tspan></text>
+      <text x="594" y="420" fill="#1fb3c7">async def <tspan fill="#ffffff">rlcr(task, *, agents, envs, params):</tspan></text>
+      <text x="594" y="440" fill="#e5f2cc" font-weight="700">  agents["drafter"].on_permission_request(guard)</text>
+      <text x="594" y="460" fill="#c7d3d7">  s = <tspan fill="#1fb3c7">await</tspan> agents["drafter"].spawn()</text>
+      <text x="594" y="478" fill="#c7d3d7">  <tspan fill="#1fb3c7">await</tspan> agents["reviewer"].run(s, env=envs["ws"])</text>
     </g>
 
-    <!-- Right bottom footer -->
-    <rect x="642" y="472" width="384" height="42" rx="8" fill="#f0fdfa"/>
-    <text x="834" y="498" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">原生异步 Python，代码即工作流</text>
+    <!-- Right Bottom Footer -->
+    <rect x="582" y="500" width="406" height="54" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
+    <text x="785" y="523" text-anchor="middle" font-size="13" font-weight="700" fill="#4a7700">Native Async Python: Code Is the Workflow</text>
+    <text x="785" y="542" text-anchor="middle" font-size="11" fill="#435058">Readable in 10 minutes instead of half a day</text>
   </g>
 </svg>

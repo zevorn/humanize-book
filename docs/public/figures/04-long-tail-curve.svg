@@ -1,29 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-labelledby="title desc">
-  <title id="title">Builder 与 Reviewer 的长尾收敛曲线</title>
-  <desc id="desc">前期 Builder Token 消耗高，后期 Reviewer 对系统收敛的相对作用上升，修复进入 P2/P3 长尾。</desc>
-  <rect width="1040" height="540" fill="#fbfaf7"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="44" y="45" font-size="25" font-weight="650" fill="#1f2933">Builder / Reviewer Loop：先大幅推进，再拖着长尾收敛</text>
-    <text x="44" y="74" font-size="15" fill="#68737d">基于社区多轮 RLCR 实战观察绘制的相对投入与收敛趋势示意</text>
-    <line x1="95" y1="440" x2="970" y2="440" stroke="#7b8792" stroke-width="1.5"/>
-    <line x1="95" y1="440" x2="95" y2="115" stroke="#7b8792" stroke-width="1.5"/>
-    <text x="28" y="160" font-size="14" fill="#52606d" transform="rotate(-90 28 160)">相对投入 / 作用</text>
-    <text x="830" y="478" font-size="14" fill="#52606d">任务进展</text>
-    <line x1="95" y1="320" x2="970" y2="320" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
-    <path d="M 115 145 C 220 155, 270 230, 355 300 C 465 365, 625 390, 945 410" fill="none" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 115 405 C 280 397, 400 370, 520 320 C 650 265, 760 205, 945 145" fill="none" stroke="#a855f7" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="115" cy="145" r="7" fill="#f97316"/><circle cx="945" cy="410" r="7" fill="#f97316"/>
-    <circle cx="115" cy="405" r="7" fill="#a855f7"/><circle cx="945" cy="145" r="7" fill="#a855f7"/>
-    <text x="142" y="138" font-size="15" fill="#c2410c">Builder Token：高</text>
-    <text x="785" y="430" font-size="15" fill="#c2410c">Builder：低</text>
-    <text x="130" y="430" font-size="15" fill="#7c3aed">Reviewer：低</text>
-    <text x="785" y="138" font-size="15" fill="#7c3aed">Reviewer：高</text>
-    <text x="168" y="212" font-size="13" fill="#52606d">功能铺开</text>
-    <text x="445" y="396" font-size="13" fill="#52606d">P0 / P1 清理</text>
-    <text x="730" y="250" font-size="13" fill="#52606d">P2 / P3 长尾</text>
-    <rect x="110" y="86" width="180" height="28" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="1.5"/>
-    <text x="200" y="104" text-anchor="middle" font-size="12" fill="#9a3412">前约 20% 时间</text>
-    <rect x="780" y="86" width="180" height="28" rx="8" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.5"/>
-    <text x="870" y="104" text-anchor="middle" font-size="12" fill="#7c3aed">后约 80% 时间</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="588" viewBox="0 0 1040 588" role="img" aria-labelledby="title desc">
+  <title id="title">The 20/80 Long-Tail Convergence Curve in RLCR</title>
+  <desc id="desc">Dual-curve chart showing the 20/80 long-tail convergence phenomenon in RLCR: in the first 20 percent of time, Builder spends about 80 percent of tokens constructing the backbone; in the last 80 percent of time, Reviewer relative dominance rises into a P2/P3 whack-a-mole tail, mitigated by PR #81 PID history dampening and the Human stop line.</desc>
+
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & 40px construction grid -->
+  <rect width="1040" height="588" fill="#f4f8f9"/>
+  <rect width="1040" height="588" fill="url(#grid-40)"/>
+
+  <!-- Top signature brand bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 1.4 | CONVERGENCE DYNAMICS &amp; CONTROL THEORY</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">The 20/80 Long-Tail Convergence Phenomenon in RLCR</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Builder burns ~80% of tokens in the first ~20% of time; Reviewer dominance stretches the final ~80% into a P2/P3 tail</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- Legend Row -->
+    <g font-size="11.5" fill="#435058">
+      <rect x="96" y="118" width="14" height="10" rx="2" fill="#1fb3c7"/>
+      <text x="118" y="127" font-weight="600">Builder Token Burn / Edit Scope</text>
+
+      <rect x="342" y="118" width="14" height="10" rx="2" fill="#ec6fa3"/>
+      <text x="364" y="127" font-weight="600">Reviewer Relative Dominance</text>
+
+      <line x1="576" y1="123" x2="600" y2="123" stroke="#d9a440" stroke-width="2.5" stroke-dasharray="5 3"/>
+      <text x="608" y="127" font-weight="600">PID Dampening (PR #81)</text>
+
+      <line x1="786" y1="123" x2="810" y2="123" stroke="#2a9468" stroke-width="2.5" stroke-dasharray="5 3"/>
+      <text x="818" y="127" font-weight="600">Human Stop Line</text>
+    </g>
+
+    <!-- Plot Frame -->
+    <rect x="96" y="148" width="888" height="302" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+
+    <!-- Phase Tint Zones: First ~20% (x=96..274) vs Last ~80% (x=274..984) -->
+    <rect x="97" y="149" width="177" height="300" fill="#dff4f7" opacity="0.45"/>
+    <rect x="274" y="149" width="709" height="300" fill="#fce6f0" opacity="0.22"/>
+
+    <!-- Horizontal Gridlines -->
+    <line x1="96" y1="224" x2="984" y2="224" stroke="#e8f0f2" stroke-width="1"/>
+    <line x1="96" y1="300" x2="984" y2="300" stroke="#c7d3d7" stroke-width="1" stroke-dasharray="5 5"/>
+    <line x1="96" y1="376" x2="984" y2="376" stroke="#e8f0f2" stroke-width="1"/>
+
+    <!-- 20% / 80% Divider Line -->
+    <line x1="274" y1="148" x2="274" y2="450" stroke="#435058" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+    <!-- Phase Badges inside Plot Top -->
+    <rect x="108" y="158" width="154" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="185" y="174" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0b7080">FIRST ~20% TIME</text>
+
+    <rect x="286" y="158" width="210" height="24" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="391" y="174" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">LAST ~80% TIME (LONG TAIL)</text>
+
+    <!-- Human Stop Line (x=760) -->
+    <line x1="760" y1="148" x2="760" y2="450" stroke="#2a9468" stroke-width="2" stroke-dasharray="6 4"/>
+    <rect x="768" y="158" width="204" height="44" rx="2" fill="#e5f2cc" stroke="#2a9468" stroke-width="1.5"/>
+    <text x="780" y="175" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2a9468">HUMAN STOP LINE</text>
+    <text x="780" y="193" font-size="11" fill="#141a1f">Halt when only P2 items left</text>
+
+    <!-- Dual Curves -->
+    <!-- Builder Curve (Cyan) -->
+    <path d="M 108 198 C 185 202, 236 234, 298 300 C 374 380, 500 416, 968 430" fill="none" stroke="#1fb3c7" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="108" cy="198" r="5" fill="#1fb3c7"/>
+    <circle cx="968" cy="430" r="5" fill="#1fb3c7"/>
+
+    <!-- Reviewer Curve (Pink) -->
+    <path d="M 108 424 C 240 416, 350 380, 470 322 C 600 262, 760 232, 968 214" fill="none" stroke="#ec6fa3" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="108" cy="424" r="5" fill="#ec6fa3"/>
+    <circle cx="968" cy="214" r="5" fill="#ec6fa3"/>
+
+    <!-- PID History Dampening Dashed Trajectory (Gold) -->
+    <path d="M 540 292 C 615 296, 685 304, 756 312" fill="none" stroke="#d9a440" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <circle cx="540" cy="292" r="4.5" fill="#d9a440"/>
+    <circle cx="756" cy="312" r="4.5" fill="#d9a440"/>
+
+    <!-- In-Chart Non-Overlapping Callout Cards -->
+    <!-- 1. Backbone Build Box -->
+    <rect x="108" y="274" width="154" height="58" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="118" y="292" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0b7080">~80% BUILDER TOKENS</text>
+    <text x="118" y="308" font-size="10.5" fill="#435058">Core architecture and</text>
+    <text x="118" y="323" font-size="10.5" fill="#435058">backbone scaffolding</text>
+
+    <!-- 2. P0 / P1 Cleanup Pill -->
+    <rect x="304" y="406" width="152" height="26" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <text x="380" y="423" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#435058">P0 / P1 Core Cleanup</text>
+
+    <!-- 3. P2 / P3 Whack-a-Mole Box -->
+    <rect x="514" y="166" width="228" height="58" rx="2" fill="#ffffff" stroke="#ec6fa3" stroke-width="1.2"/>
+    <text x="526" y="184" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">P2 / P3 WHACK-A-MOLE TAIL</text>
+    <text x="526" y="200" font-size="10.5" fill="#435058">~20% Builder tokens, tiny diffs;</text>
+    <text x="526" y="215" font-size="10.5" fill="#435058">strict review triggers oscillation</text>
+
+    <!-- 4. PID Dampening Box -->
+    <rect x="536" y="326" width="212" height="62" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.4"/>
+    <text x="548" y="344" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#80590c">PID DAMPENING (PR #81)</text>
+    <text x="548" y="361" font-size="10.5" fill="#435058">P: Goal gap | D: Round diff</text>
+    <text x="548" y="377" font-size="10.5" fill="#435058">I: 3-round history &amp; commits</text>
+
+    <!-- 5. Diminishing Returns Zone -->
+    <rect x="776" y="316" width="194" height="56" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <text x="788" y="334" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#435058">DIMINISHING RETURNS</text>
+    <text x="788" y="350" font-size="10.5" fill="#5d6a72">Marginal polish vs. high</text>
+    <text x="788" y="365" font-size="10.5" fill="#5d6a72">review-cycle wall time</text>
+
+    <!-- Axes -->
+    <line x1="96" y1="148" x2="96" y2="450" stroke="#141a1f" stroke-width="1.6"/>
+    <line x1="96" y1="450" x2="984" y2="450" stroke="#141a1f" stroke-width="1.6"/>
+
+    <!-- Y-axis Labels -->
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#5d6a72" text-anchor="end">
+      <text x="86" y="202">High</text>
+      <text x="86" y="304">Mid</text>
+      <text x="86" y="432">Low</text>
+    </g>
+    <text x="42" y="300" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#435058" transform="rotate(-90 42 300)">Relative Effort / Dominance</text>
+
+    <!-- X-axis Ticks & Labels -->
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5d6a72" text-anchor="middle">
+      <line x1="96" y1="450" x2="96" y2="456" stroke="#141a1f" stroke-width="1.2"/>
+      <text x="96" y="472">0%</text>
+
+      <line x1="274" y1="450" x2="274" y2="456" stroke="#141a1f" stroke-width="1.2"/>
+      <text x="274" y="472" font-weight="700" fill="#141a1f">20%</text>
+
+      <line x1="540" y1="450" x2="540" y2="456" stroke="#141a1f" stroke-width="1.2"/>
+      <text x="540" y="472">50%</text>
+
+      <line x1="760" y1="450" x2="760" y2="456" stroke="#2a9468" stroke-width="1.6"/>
+      <text x="760" y="472" font-weight="700" fill="#2a9468">Stop</text>
+
+      <line x1="984" y1="450" x2="984" y2="456" stroke="#141a1f" stroke-width="1.2"/>
+      <text x="984" y="472">100%</text>
+    </g>
+    <text x="540" y="494" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#435058">RLCR Wall-Clock Task Progress</text>
+
+    <!-- Bottom Observation Strip -->
+    <rect x="36" y="516" width="968" height="36" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="520" y="538" text-anchor="middle" font-size="11.5" font-weight="600" fill="#435058">Observed in multi-day runs (Issue #54, #57): PR #81 injects multi-round history to damp oscillation; Human stops once only P2 items remain.</text>
   </g>
 </svg>

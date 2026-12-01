@@ -1,197 +1,213 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="584" viewBox="0 0 1080 584" role="img" aria-labelledby="title desc">
-  <title id="title">Humanize-Prover 四模块架构与四维挂谷猜想 94× 加速图</title>
-  <desc id="desc">左侧展示 Humanize-Prover 四模块协同：引理 AND 拆解、多路 OR 投机竞速（继续拆解对比 GPT-6.1-Sol 与 Fable 5.1 直接证明，胜出即取消其余分支）、350 万条引理实时检索（4.9 ms 至 4.3 s），以及 Master / Worker 调度与 Lean/Nanoda 并发内核重放。右侧展示四维挂谷猜想（OpenAI 问题 074）成绩：峰值 141 并发、40.6 小时、296 引理（241 通过）、138 万行 Lean（约 13.8 亿 Token），以及相对 Human 专家约 13 年和单 Opus 5.5 约 160 天的约 94 倍加速对比。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="632" viewBox="0 0 1040 632" role="img" aria-labelledby="title desc">
+  <title id="title">Humanize-Prover AND/OR Concurrent DAG and 4D Kakeya Conjecture Benchmark</title>
+  <desc id="desc">Left panel shows Humanize-Prover 4-module concurrent proving architecture: Module A AND lemma decomposition, Module B OR multi-model speculative racing (GPT-6.1-Sol and Fable 5.1) with instant sibling cancel, Module C 3.5M real-time lemma index (4.9ms to 4.3s latency), and Module D Master/Worker queue with single-load Lean and Nanoda parallel kernel replay. Right panel shows the 4D Kakeya Conjecture (OpenAI Problem 074) benchmark ledger: 141 peak agents, 40.6h wall-clock, 296 lemmas (241 proved), 1.38M Lean lines (~1.38B tokens), and ~94x speedup versus ~160d single Opus 5.5 and ~13y human expert.</desc>
   <defs>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
     </style>
-    <marker id="arrBlue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
-      <polygon points="0 0, 9 3.5, 0 7" fill="#2563eb"/>
+    <pattern id="hf-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
     </marker>
-    <marker id="arrRed" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
-      <polygon points="0 0, 9 3.5, 0 7" fill="#c84b28"/>
+    <marker id="arr-lav" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b72d6"/>
     </marker>
-    <marker id="arrTeal" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
-      <polygon points="0 0, 9 3.5, 0 7" fill="#0f766e"/>
-    </marker>
-    <marker id="arrPurple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
-      <polygon points="0 0, 9 3.5, 0 7" fill="#6d28d9"/>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
     </marker>
   </defs>
 
-  <!-- Canvas -->
-  <rect x="1" y="1" width="1078" height="582" rx="16" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Cool Paper Canvas & 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="632" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="632" fill="url(#hf-grid)"/>
 
-  <!-- Header -->
-  <g class="sans">
-    <text x="36" y="44" font-size="22" font-weight="700" fill="#1f2933">Humanize-Prover：四模块并发证明架构与四维挂谷猜想实绩</text>
-    <text x="36" y="68" font-size="13.5" fill="#52606d">数百 Session 动态 DAG 协同：AND 拆解 + OR 投机竞速 + 350 万引理实时检索 + 并发内核重放</text>
-  </g>
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Humanfia Header -->
+  <rect x="36" y="34" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="40" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 6.2 | HYPER-SCALE FORMAL VERIFICATION</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Humanize-Prover AND/OR DAG &amp; 4D Kakeya Benchmark</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Concurrent lemma decomposition, speculative multi-model racing, 3.5M live index, and single-load Lean/Nanoda replay</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
 
   <!-- ==================== LEFT PANEL: 4-MODULE ARCHITECTURE ==================== -->
   <g class="sans">
-    <rect x="36" y="88" width="592" height="476" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="54" y="116" font-size="15" font-weight="700" fill="#1f2933">四模块并发协同流程</text>
-    <rect x="460" y="98" width="150" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
-    <text x="535" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">动态 AND / OR DAG</text>
+    <rect x="36" y="118" width="572" height="480" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="36" y="118" width="572" height="3" fill="#1fb3c7"/>
 
-    <!-- MODULE A: AND Decomposition -->
-    <rect x="54" y="134" width="556" height="82" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
-    <circle cx="80" cy="160" r="14" fill="#2563eb"/>
-    <text x="80" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">A</text>
-    <text x="104" y="164" font-size="14.5" font-weight="700" fill="#2563eb">引理 AND 拆解</text>
-    <text x="218" y="164" font-size="12" fill="#52606d">主定理递归拆成子引理树，必需分支并发推进</text>
+    <text x="52" y="145" font-size="14.5" font-weight="700" fill="#141a1f">4-Module Concurrent Proving Pipeline</text>
+    <rect x="444" y="129" width="148" height="22" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="518" y="144" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">Dynamic AND / OR DAG</text>
+
+    <!-- MODULE A: AND Lemma Decomposition -->
+    <rect x="52" y="164" width="540" height="84" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="64" y="175" width="22" height="22" rx="2" fill="#1fb3c7"/>
+    <text x="75" y="191" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">A</text>
+    <text x="96" y="191" font-size="13.5" font-weight="700" fill="#0b7080">AND Lemma Decomposition</text>
+    <text x="580" y="191" text-anchor="end" font-size="11" fill="#435058">Split theorem into parallel sub-lemmas</text>
 
     <!-- Mini AND Tree Chips -->
-    <rect x="70" y="182" width="84" height="24" rx="5" fill="#2563eb"/>
-    <text x="112" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">主定理</text>
-    <line x1="154" y1="194" x2="180" y2="194" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arrBlue)"/>
+    <rect x="64" y="210" width="96" height="26" rx="2" fill="#141a1f"/>
+    <text x="112" y="227" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffffff">Main Theorem</text>
+    <line x1="160" y1="223" x2="180" y2="223" stroke="#141a1f" stroke-width="1.6" marker-end="url(#arr-ink)"/>
 
-    <rect x="184" y="182" width="112" height="24" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
-    <text x="240" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2933">子引理 L1</text>
-    <text x="314" y="198" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#2563eb">AND</text>
-    <rect x="332" y="182" width="112" height="24" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
-    <text x="388" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2933">子引理 L2</text>
-    <text x="462" y="198" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#2563eb">AND</text>
-    <rect x="480" y="182" width="114" height="24" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
-    <text x="537" y="198" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2933">子引理 L3 …</text>
+    <rect x="186" y="210" width="104" height="26" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="238" y="227" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">Sub-lemma L1</text>
+    <text x="307" y="227" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">AND</text>
+
+    <rect x="324" y="210" width="104" height="26" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="376" y="227" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">Sub-lemma L2</text>
+    <text x="445" y="227" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">AND</text>
+
+    <rect x="462" y="210" width="118" height="26" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="521" y="227" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">Sub-lemma L3...</text>
 
     <!-- Arrow A -> B -->
-    <line x1="216" y1="216" x2="216" y2="240" stroke="#2563eb" stroke-width="2" marker-end="url(#arrBlue)"/>
-    <text x="228" y="233" font-size="11.5" font-weight="600" fill="#2563eb">并发派发子引理</text>
+    <line x1="212" y1="248" x2="212" y2="268" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <text x="222" y="263" class="mono" font-size="10" font-weight="700" fill="#0b7080">Dispatch sub-lemmas</text>
 
-    <!-- MODULE B: OR Speculative Racing -->
-    <rect x="54" y="244" width="330" height="168" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.8"/>
-    <circle cx="80" cy="270" r="14" fill="#c84b28"/>
-    <text x="80" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">B</text>
-    <text x="104" y="274" font-size="14.5" font-weight="700" fill="#c84b28">多路 OR 投机竞速</text>
+    <!-- MODULE B: OR Multi-Model Speculative Racing -->
+    <rect x="52" y="274" width="322" height="172" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <rect x="64" y="285" width="22" height="22" rx="2" fill="#ec6fa3"/>
+    <text x="75" y="301" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">B</text>
+    <text x="96" y="301" font-size="13.5" font-weight="700" fill="#b83a72">OR Speculative Racing &amp; Cancel</text>
 
-    <!-- Racing Branches -->
-    <rect x="68" y="292" width="302" height="32" rx="6" fill="#ffffff" stroke="#f4b8a6" stroke-width="1.2"/>
-    <text x="80" y="312" font-size="11.5" font-weight="600" fill="#1f2933">路线 1：继续递归拆解 + 父定理提前起草</text>
+    <rect x="64" y="318" width="298" height="32" rx="2" fill="#ffffff" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="74" y="338" font-size="11" font-weight="600" fill="#141a1f">Path 1: Recursive split + parent pre-draft</text>
 
-    <rect x="68" y="332" width="302" height="32" rx="6" fill="#ffffff" stroke="#c84b28" stroke-width="1.4"/>
-    <text x="80" y="352" font-size="11.5" font-weight="700" fill="#c84b28">路线 2：<tspan class="mono">GPT-6.1-Sol</tspan> / <tspan class="mono">Fable 5.1</tspan> 直接证明</text>
+    <rect x="64" y="358" width="298" height="32" rx="2" fill="#ffffff" stroke="#b83a72" stroke-width="1.2"/>
+    <text x="74" y="378" font-size="11" font-weight="700" fill="#b83a72">Path 2: <tspan class="mono">GPT-6.1-Sol</tspan> / <tspan class="mono">Fable 5.1</tspan> direct</text>
 
-    <rect x="68" y="372" width="302" height="28" rx="6" fill="#c84b28"/>
-    <text x="219" y="390.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">首路通过校验即胜出 · 立即取消其余分支</text>
+    <rect x="64" y="400" width="298" height="32" rx="2" fill="#141a1f"/>
+    <text x="213" y="420" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#ffffff">First verified proof wins | Cancel siblings</text>
 
     <!-- Bidirectional Arrows B <-> C -->
-    <line x1="384" y1="308" x2="424" y2="308" stroke="#0f766e" stroke-width="2" marker-end="url(#arrTeal)"/>
-    <text x="404" y="299" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">检索</text>
-    <line x1="428" y1="348" x2="388" y2="348" stroke="#0f766e" stroke-width="2" marker-end="url(#arrTeal)"/>
-    <text x="408" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">复用</text>
+    <line x1="374" y1="336" x2="408" y2="336" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+    <text x="394" y="327" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0b7080">Query</text>
+    <line x1="414" y1="380" x2="380" y2="380" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+    <text x="394" y="396" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0b7080">Reuse</text>
 
-    <!-- MODULE C: Real-time Lemma Search -->
-    <rect x="428" y="244" width="182" height="168" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-    <circle cx="452" cy="270" r="14" fill="#0f766e"/>
-    <text x="452" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">C</text>
-    <text x="474" y="274" font-size="14" font-weight="700" fill="#0f766e">引理实时检索</text>
+    <!-- MODULE C: 3.5M Real-Time Lemma Index (Cyan, never solid green next to pink) -->
+    <rect x="414" y="274" width="178" height="172" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="426" y="285" width="22" height="22" rx="2" fill="#1fb3c7"/>
+    <text x="437" y="301" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">C</text>
+    <text x="458" y="301" font-size="13.5" font-weight="700" fill="#0b7080">Lemma Index</text>
 
-    <text x="519" y="310" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">350 万条</text>
-    <text x="519" y="328" text-anchor="middle" font-size="11" fill="#52606d">既有库与新证引理实时索引</text>
+    <text x="503" y="338" text-anchor="middle" class="mono" font-size="25" font-weight="700" fill="#0b7080">3.5M</text>
+    <text x="503" y="355" text-anchor="middle" font-size="10.5" fill="#435058">Library + newly proved</text>
 
-    <rect x="444" y="340" width="150" height="40" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2"/>
-    <text x="519" y="356" text-anchor="middle" font-size="10.5" fill="#52606d">五档响应延迟</text>
-    <text x="519" y="373" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0f766e">4.9 ms ~ 4.3 s</text>
+    <rect x="426" y="366" width="154" height="44" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="503" y="383" text-anchor="middle" font-size="10" fill="#5d6a72">5-tier latency modes</text>
+    <text x="503" y="401" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0b7080">4.9ms to 4.3s</text>
 
-    <text x="519" y="401" text-anchor="middle" font-size="11" font-weight="600" fill="#0f766e">刚证出即可全局复用</text>
+    <text x="503" y="432" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">Instant global reuse</text>
 
     <!-- Arrows B -> D and D -> C -->
-    <line x1="216" y1="412" x2="216" y2="438" stroke="#6d28d9" stroke-width="2" marker-end="url(#arrPurple)"/>
-    <text x="228" y="431" font-size="11.5" font-weight="600" fill="#6d28d9">候选证明送入校验</text>
+    <line x1="212" y1="446" x2="212" y2="470" stroke="#8b72d6" stroke-width="2" marker-end="url(#arr-lav)"/>
+    <text x="222" y="463" class="mono" font-size="10" font-weight="700" fill="#5c43a8">Candidate proofs</text>
 
-    <line x1="519" y1="442" x2="519" y2="416" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrTeal)"/>
-    <text x="508" y="432" text-anchor="end" font-size="11" font-weight="600" fill="#0f766e">回写新证引理</text>
+    <line x1="503" y1="476" x2="503" y2="452" stroke="#1fb3c7" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-cyan)"/>
+    <text x="494" y="465" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#0b7080">Index proved</text>
 
-    <!-- MODULE D: Master-Worker & Kernel Replay -->
-    <rect x="54" y="442" width="556" height="106" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.8"/>
-    <circle cx="80" cy="468" r="14" fill="#6d28d9"/>
-    <text x="80" y="473" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">D</text>
-    <text x="104" y="472" font-size="14.5" font-weight="700" fill="#6d28d9">Master / Worker 调度与 Lean / Nanoda 并发内核重放</text>
+    <!-- MODULE D: Master/Worker Queue & Single-Load Lean/Nanoda Replay -->
+    <rect x="52" y="476" width="540" height="106" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.5"/>
+    <rect x="64" y="487" width="22" height="22" rx="2" fill="#8b72d6"/>
+    <text x="75" y="503" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">D</text>
+    <text x="96" y="503" font-size="13.5" font-weight="700" fill="#5c43a8">Master / Worker Queue &amp; Single-Load Kernel Replay</text>
 
-    <rect x="68" y="486" width="170" height="48" rx="6" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
-    <text x="153" y="506" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2933">Master / Worker 队列</text>
-    <text x="153" y="524" text-anchor="middle" font-size="11" fill="#52606d">子树与链式合并调度</text>
+    <rect x="64" y="518" width="166" height="50" rx="2" fill="#ffffff" stroke="#8b72d6" stroke-width="1"/>
+    <text x="147" y="538" text-anchor="middle" font-size="11.5" font-weight="700" fill="#141a1f">Master / Worker</text>
+    <text x="147" y="556" text-anchor="middle" font-size="10.5" fill="#435058">Subtree &amp; chain merges</text>
 
-    <rect x="247" y="486" width="170" height="48" rx="6" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
-    <text x="332" y="506" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2933">编译缓存与常量账本</text>
-    <text x="332" y="524" text-anchor="middle" font-size="11" fill="#52606d">已验证模块零重复编译</text>
+    <rect x="240" y="518" width="166" height="50" rx="2" fill="#ffffff" stroke="#8b72d6" stroke-width="1"/>
+    <text x="323" y="538" text-anchor="middle" font-size="11.5" font-weight="700" fill="#141a1f">Compile Cache</text>
+    <text x="323" y="556" text-anchor="middle" font-size="10.5" fill="#435058">Verified constant ledger</text>
 
-    <rect x="426" y="486" width="170" height="48" rx="6" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
-    <text x="511" y="506" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9">Lean / Nanoda 重放</text>
-    <text x="511" y="524" text-anchor="middle" font-size="11" fill="#52606d">单次环境装载并发核验</text>
+    <rect x="416" y="518" width="166" height="50" rx="2" fill="#ffffff" stroke="#5c43a8" stroke-width="1.2"/>
+    <text x="499" y="538" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5c43a8">Lean / Nanoda</text>
+    <text x="499" y="556" text-anchor="middle" font-size="10.5" fill="#435058">Single-load replay</text>
   </g>
 
-  <!-- ==================== RIGHT PANEL: 4D KAKEYA BENCHMARK ==================== -->
+  <!-- ==================== RIGHT PANEL: 4D KAKEYA BENCHMARK LEDGER ==================== -->
   <g class="sans">
-    <rect x="646" y="88" width="398" height="476" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="664" y="116" font-size="15" font-weight="700" fill="#1f2933">四维挂谷猜想成绩卡</text>
-    <rect x="900" y="98" width="126" height="24" rx="12" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
-    <text x="963" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c84b28">OpenAI 问题 074</text>
+    <!-- Hero Benchmark Ledger Plate (+4,+4 hard offset shadow) -->
+    <rect x="628" y="122" width="380" height="480" rx="2" fill="#141a1f"/>
+    <rect x="624" y="118" width="380" height="480" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.8"/>
+    <rect x="624" y="118" width="380" height="4" fill="#76b900"/>
+
+    <text x="640" y="146" font-size="14.5" font-weight="700" fill="#141a1f">4D Kakeya Conjecture Ledger</text>
+    <rect x="886" y="130" width="102" height="22" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="937" y="145" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">OpenAI #074</text>
 
     <!-- 2x2 KPI Grid -->
-    <rect x="664" y="134" width="174" height="72" rx="8" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1.2"/>
-    <text x="678" y="156" font-size="11.5" fill="#52606d">峰值并发规模</text>
-    <text x="678" y="191" font-size="25" font-weight="700" fill="#c84b28">141<tspan dx="4" font-size="12.5" font-weight="600">并发 Agent</tspan></text>
+    <rect x="640" y="164" width="168" height="72" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="652" y="182" class="mono" font-size="9.5" font-weight="700" fill="#435058">PEAK CONCURRENCY</text>
+    <text x="652" y="214" class="mono" font-size="24" font-weight="700" fill="#0b7080">141<tspan dx="4" class="sans" font-size="12" font-weight="700">agents</tspan></text>
+    <text x="652" y="229" class="mono" font-size="9.5" fill="#435058">Host max tested: 194</text>
 
-    <rect x="852" y="134" width="174" height="72" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-    <text x="866" y="156" font-size="11.5" fill="#52606d">墙钟总耗时</text>
-    <text x="866" y="191" font-size="25" font-weight="700" fill="#0f766e">40.6<tspan dx="4" font-size="12.5" font-weight="600">小时</tspan></text>
+    <rect x="820" y="164" width="168" height="72" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
+    <text x="832" y="182" class="mono" font-size="9.5" font-weight="700" fill="#435058">WALL-CLOCK TIME</text>
+    <text x="832" y="214" class="mono" font-size="24" font-weight="700" fill="#4a7700">40.6h</text>
+    <text x="832" y="229" class="mono" font-size="9.5" fill="#435058">End-to-end Lean proof</text>
 
-    <rect x="664" y="218" width="174" height="72" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
-    <text x="678" y="240" font-size="11.5" fill="#52606d">拆解引理数量</text>
-    <text x="678" y="273" font-size="22" font-weight="700" fill="#2563eb">296<tspan dx="4" font-size="12" font-weight="600">（241 通过）</tspan></text>
+    <rect x="640" y="246" width="168" height="72" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="652" y="264" class="mono" font-size="9.5" font-weight="700" fill="#435058">LEMMAS</text>
+    <text x="652" y="295" class="mono" font-size="22" font-weight="700" fill="#5c43a8">296<tspan dx="5" class="sans" font-size="11.5" font-weight="700">total</tspan></text>
+    <text x="652" y="311" class="mono" font-size="10" font-weight="700" fill="#5c43a8">241 proved</text>
 
-    <rect x="852" y="218" width="174" height="72" rx="8" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2"/>
-    <text x="866" y="240" font-size="11.5" fill="#52606d">Lean 形式化规模</text>
-    <text x="866" y="266" font-size="19" font-weight="700" fill="#6d28d9">138 万行</text>
-    <text x="866" y="283" font-size="11.5" fill="#52606d">~13.8 亿 Token</text>
+    <rect x="820" y="246" width="168" height="72" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+    <text x="832" y="264" class="mono" font-size="9.5" font-weight="700" fill="#435058">FORMAL OUTPUT</text>
+    <text x="832" y="294" class="mono" font-size="20" font-weight="700" fill="#80590c">1.38M</text>
+    <text x="832" y="311" class="mono" font-size="9.5" fill="#435058">Lean lines (~1.38B tok)</text>
 
-    <!-- Speedup Comparison Box (Log10 scale: 1h..200,000h, 60px per decade from x=680) -->
-    <rect x="664" y="306" width="362" height="242" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
-    <text x="680" y="330" font-size="13" font-weight="700" fill="#1f2933">耗时对比（对数刻度 · 折合 ~13.8 亿 Token）</text>
+    <!-- Speedup Comparison Panel (Log10 scale: 56px per decade from x=656) -->
+    <rect x="640" y="332" width="348" height="250" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1.2"/>
+    <text x="656" y="354" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">WALL-CLOCK COMPARISON (LOG10 SCALE)</text>
 
-    <!-- Vertical Log Gridlines: 10^0=680, 10^1=740, 10^2=800, 10^3=860, 10^4=920, 10^5=980 -->
-    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3">
-      <line x1="680" y1="344" x2="680" y2="510"/>
-      <line x1="740" y1="344" x2="740" y2="510"/>
-      <line x1="800" y1="344" x2="800" y2="510"/>
-      <line x1="860" y1="344" x2="860" y2="510"/>
-      <line x1="920" y1="344" x2="920" y2="510"/>
-      <line x1="980" y1="344" x2="980" y2="510"/>
+    <!-- Vertical Log Gridlines: 10^0=656, 10^1=712, 10^2=768, 10^3=824, 10^4=880, 10^5=936 -->
+    <g stroke="#c7d3d7" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="656" y1="368" x2="656" y2="532"/>
+      <line x1="712" y1="368" x2="712" y2="532"/>
+      <line x1="768" y1="368" x2="768" y2="532"/>
+      <line x1="824" y1="368" x2="824" y2="532"/>
+      <line x1="880" y1="368" x2="880" y2="532"/>
+      <line x1="936" y1="368" x2="936" y2="532"/>
     </g>
 
-    <!-- Row 1: Domain Expert ~13 years (113,880h -> log10=5.056 -> w=303px) -->
-    <text x="680" y="360" font-size="12" font-weight="600" fill="#1f2933">Human 专家（200 Token/min 不停歇）</text>
-    <text x="1010" y="360" text-anchor="end" font-size="12.5" font-weight="700" fill="#475569">~13 年</text>
-    <rect x="680" y="368" width="303" height="22" rx="5" fill="#94a3b8"/>
+    <!-- Row 1: Human Expert ~13y (113,880h -> log10=5.056 -> w=283px) -->
+    <text x="656" y="384" font-size="11.5" font-weight="600" fill="#141a1f">Human Expert (200 tok/min)</text>
+    <text x="972" y="384" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#435058">~13y</text>
+    <rect x="656" y="392" width="283" height="22" rx="2" fill="#5d6a72"/>
 
-    <!-- Row 2: Single Opus 5.5 ~160 days (3,840h -> log10=3.584 -> w=215px) -->
-    <text x="680" y="414" font-size="12" font-weight="600" fill="#1f2933">单 Opus 5.5 Agent（100 Token/s）</text>
-    <text x="1010" y="414" text-anchor="end" font-size="12.5" font-weight="700" fill="#b45309">~160 天</text>
-    <rect x="680" y="422" width="215" height="22" rx="5" fill="#b45309"/>
+    <!-- Row 2: Single Opus 5.5 ~160d (3,840h -> log10=3.584 -> w=201px) -->
+    <text x="656" y="438" font-size="11.5" font-weight="600" fill="#141a1f">Single Opus 5.5 (100 tok/s)</text>
+    <text x="972" y="438" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#80590c">~160d</text>
+    <rect x="656" y="446" width="201" height="22" rx="2" fill="#d9a440"/>
 
-    <!-- Row 3: Humanize-Prover 40.6h (log10=1.609 -> w=97px) -->
-    <text x="680" y="468" font-size="12.5" font-weight="700" fill="#c84b28" class="mono">Humanize-Prover</text>
-    <text x="1010" y="468" text-anchor="end" font-size="13" font-weight="700" fill="#c84b28">40.6 小时</text>
-    <rect x="680" y="476" width="97" height="24" rx="5" fill="#c84b28"/>
+    <!-- Row 3: Humanize-Prover 40.6h (log10=1.609 -> w=90px) -->
+    <text x="656" y="492" class="mono" font-size="12" font-weight="700" fill="#4a7700">Humanize-Prover</text>
+    <text x="972" y="492" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#4a7700">40.6h</text>
+    <rect x="656" y="500" width="90" height="24" rx="2" fill="#76b900"/>
 
-    <!-- 94x Speedup Badge right beside the bar -->
-    <rect x="789" y="475" width="128" height="26" rx="13" fill="#fef2ee" stroke="#c84b28" stroke-width="1.4"/>
-    <text x="853" y="492.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c84b28">加速 ~94×</text>
+    <!-- ~94x Speedup Badge -->
+    <rect x="758" y="499" width="128" height="26" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.4"/>
+    <text x="822" y="516" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#4a7700">~94x Speedup</text>
 
     <!-- Log Axis Baseline & Ticks -->
-    <line x1="680" y1="510" x2="1010" y2="510" stroke="#94a3b8" stroke-width="1.2"/>
-    <g font-size="10" fill="#64748b" class="mono" text-anchor="middle">
-      <text x="680" y="525">1h</text>
-      <text x="740" y="525">10h</text>
-      <text x="800" y="525">10²h</text>
-      <text x="860" y="525">10³h</text>
-      <text x="920" y="525">10⁴h</text>
-      <text x="980" y="525">10⁵h</text>
+    <line x1="656" y1="532" x2="972" y2="532" stroke="#141a1f" stroke-width="1.2"/>
+    <g class="mono" font-size="9.5" fill="#435058" text-anchor="middle">
+      <text x="656" y="547">1h</text>
+      <text x="712" y="547">10h</text>
+      <text x="768" y="547">10^2h</text>
+      <text x="824" y="547">10^3h</text>
+      <text x="880" y="547">10^4h</text>
+      <text x="936" y="547">10^5h</text>
     </g>
-    <text x="845" y="542" text-anchor="middle" font-size="10.5" fill="#52606d">按单行含探索约 1,000 Token 折算，相对单 Opus 5.5 加速约 94 倍</text>
+    <text x="814" y="569" text-anchor="middle" class="mono" font-size="9.5" fill="#5d6a72">~1,000 tok/line incl. search | ~94x vs single Opus 5.5</text>
   </g>
 </svg>

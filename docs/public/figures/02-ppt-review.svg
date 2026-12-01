@@ -1,43 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
-  <title id="title">PPT 结构图在 RLCR 复核前后的变化</title>
-  <desc id="desc">左侧是未经检查的错位结构图，右侧是经过 Reviewer 检查后横平竖直、间距一致、箭头连接准确的结构图。</desc>
-  <rect width="1000" height="520" fill="#fbfaf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="576" viewBox="0 0 1040 576" role="img" aria-labelledby="title desc">
+  <title id="title">Slide Architecture Diagrams Before vs After RLCR Multi-Round Review</title>
+  <desc id="desc">Side-by-side comparison showing a raw single-pass diagram before RLCR with misaligned boxes, crooked arrows, uneven spacing, and overlapping labels versus an after-RLCR diagram with strict grid alignment, orthogonal connectors, balanced whitespace, and a verified checklist.</desc>
+
   <defs>
-    <marker id="grayArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#94a3b8"/></marker>
-    <marker id="greenArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-fail" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#cf3552"/>
+    </marker>
+    <marker id="arr-muted" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#5d6a72"/>
+    </marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-done" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a9468"/>
+    </marker>
   </defs>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="40" y="45" font-size="25" font-weight="650" fill="#1f2933">PPT 结构图：从“看起来差不多”到可验收</text>
-    <text x="40" y="74" font-size="15" fill="#68737d">Humanize 1.0 的 RLCR 把规整、连接和间距变成一轮轮可检查的问题</text>
 
-    <rect x="35" y="105" width="440" height="335" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="65" y="145" font-size="18" font-weight="bold" fill="#b91c1c">第一轮生成：结构未校验</text>
-    <text x="65" y="170" font-size="13" fill="#64748b">箭头、间距和层级关系都可能失真</text>
-    <rect x="85" y="215" width="120" height="55" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
-    <rect x="285" y="195" width="120" height="55" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
-    <rect x="160" y="335" width="120" height="55" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
-    <text x="145" y="248" text-anchor="middle" font-size="14" fill="#7f1d1d">输入</text>
-    <text x="345" y="228" text-anchor="middle" font-size="14" fill="#7f1d1d">处理</text>
-    <text x="220" y="368" text-anchor="middle" font-size="14" fill="#7f1d1d">输出</text>
-    <path d="M 205 238 L 280 212" stroke="#94a3b8" stroke-width="2" marker-end="url(#grayArrow)"/>
-    <path d="M 345 250 L 275 330" stroke="#94a3b8" stroke-width="2" marker-end="url(#grayArrow)"/>
-    <path d="M 160 335 L 125 275" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 4"/>
-    <text x="325" y="405" font-size="12" fill="#b91c1c">连线未接上 / 间距不一致</text>
+  <!-- Canvas & 40px construction grid -->
+  <rect width="1040" height="576" fill="#f4f8f9"/>
+  <rect width="1040" height="576" fill="url(#grid-40)"/>
 
-    <rect x="525" y="105" width="440" height="335" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="555" y="145" font-size="18" font-weight="bold" fill="#15803d">Review 后：结构清晰</text>
-    <text x="555" y="170" font-size="13" fill="#64748b">Builder 按检查结果逐项修正</text>
-    <rect x="595" y="215" width="120" height="55" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
-    <rect x="775" y="215" width="120" height="55" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
-    <rect x="685" y="335" width="120" height="55" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
-    <text x="655" y="248" text-anchor="middle" font-size="14" fill="#166534">输入</text>
-    <text x="835" y="248" text-anchor="middle" font-size="14" fill="#166534">处理</text>
-    <text x="745" y="368" text-anchor="middle" font-size="14" fill="#166534">输出</text>
-    <path d="M 715 242 L 770 242" stroke="#16a34a" stroke-width="2.5" marker-end="url(#greenArrow)"/>
-    <path d="M 835 270 L 770 330" stroke="#16a34a" stroke-width="2.5" marker-end="url(#greenArrow)"/>
-    <path d="M 685 330 L 650 275" stroke="#16a34a" stroke-width="2.5" marker-end="url(#greenArrow)"/>
-    <text x="555" y="405" font-size="12" fill="#166534">平齐、间隔、连接关系均可复核</text>
+  <!-- Top signature brand bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
 
-    <text x="500" y="485" text-anchor="middle" font-size="14" fill="#52606d">Review 把主观的“规整”拆成可以反复检查和修正的硬约束。</text>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 1.2 | VISUAL VERIFICATION VIA RLCR</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Slide Diagrams: From First-Pass Draft to Verified Layout</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Humanize 1.0 RLCR turns subjective visual polish into inspectable coordinate, spacing, and connector checks</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- ==================== LEFT PANEL: BEFORE RLCR ==================== -->
+    <rect x="36" y="120" width="452" height="376" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.4"/>
+    <rect x="36" y="120" width="452" height="4" fill="#cf3552"/>
+
+    <text x="52" y="146" font-size="15" font-weight="700" fill="#141a1f">Before RLCR: First-Pass Generation</text>
+    <text x="52" y="164" font-size="11.5" fill="#5d6a72">Single-shot output with unchecked coordinates and routing</text>
+    <rect x="382" y="132" width="90" height="22" rx="2" fill="#cf3552"/>
+    <text x="427" y="147" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">UNVERIFIED</text>
+
+    <!-- Left Preview Viewport -->
+    <rect x="52" y="178" width="420" height="210" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+
+    <!-- Misalignment reference lines -->
+    <line x1="68" y1="220" x2="452" y2="220" stroke="#cf3552" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+    <line x1="68" y1="196" x2="452" y2="196" stroke="#cf3552" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+    <text x="242" y="191" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#cf3552">Y-offset drift (24px)</text>
+
+    <!-- Crooked & detached arrows -->
+    <path d="M 192 238 L 288 210" fill="none" stroke="#5d6a72" stroke-width="2" marker-end="url(#arr-muted)"/>
+    <path d="M 366 254 L 278 324" fill="none" stroke="#5d6a72" stroke-width="2" marker-end="url(#arr-muted)"/>
+    <path d="M 150 326 L 116 278" fill="none" stroke="#cf3552" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-fail)"/>
+
+    <!-- Intentionally misaligned boxes -->
+    <rect x="76" y="220" width="116" height="46" rx="2" fill="#fce6f0" stroke="#cf3552" stroke-width="1.6"/>
+    <text x="134" y="248" text-anchor="middle" font-size="13.5" font-weight="600" fill="#141a1f">Input</text>
+
+    <rect x="296" y="196" width="136" height="52" rx="2" fill="#fce6f0" stroke="#cf3552" stroke-width="1.6"/>
+    <text x="364" y="227" text-anchor="middle" font-size="13.5" font-weight="600" fill="#141a1f">Process</text>
+
+    <rect x="148" y="318" width="122" height="48" rx="2" fill="#fce6f0" stroke="#cf3552" stroke-width="1.6"/>
+    <text x="209" y="347" text-anchor="middle" font-size="13.5" font-weight="600" fill="#141a1f">Output</text>
+
+    <!-- Deliberate label overlap defect illustration -->
+    <text x="244" y="232" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#cf3552">sync_data()</text>
+    <text x="372" y="302" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#cf3552">detached anchor</text>
+    <text x="104" y="306" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#cf3552">gap</text>
+
+    <!-- Left Defect Checklist -->
+    <rect x="52" y="398" width="420" height="84" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.2"/>
+    <text x="66" y="416" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">REVIEWER DEFECT LOG (REJECTED)</text>
+    <g font-size="11.5" fill="#435058">
+      <text x="66" y="436">[x] Misaligned nodes and inconsistent box dimensions</text>
+      <text x="66" y="454">[x] Crooked connectors and floating arrow endpoints</text>
+      <text x="66" y="472">[x] Uneven spacing and label colliding with connector</text>
+    </g>
+
+    <!-- ==================== CENTER TRANSITION ==================== -->
+    <text x="520" y="276" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0b7080">RLCR</text>
+    <text x="520" y="290" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#435058">ROUNDS</text>
+    <line x1="494" y1="306" x2="542" y2="306" stroke="#1fb3c7" stroke-width="2.4" marker-end="url(#arr-cyan)"/>
+
+    <!-- ==================== RIGHT PANEL: AFTER RLCR ==================== -->
+    <rect x="556" y="124" width="452" height="376" rx="2" fill="#141a1f"/>
+    <rect x="552" y="120" width="452" height="376" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="552" y="120" width="452" height="4" fill="#2a9468"/>
+
+    <text x="568" y="146" font-size="15" font-weight="700" fill="#141a1f">After RLCR: Multi-Round Review</text>
+    <text x="568" y="164" font-size="11.5" fill="#5d6a72">Builder fixes alignment and routing item-by-item per review</text>
+    <rect x="900" y="132" width="88" height="22" rx="2" fill="#2a9468"/>
+    <text x="944" y="147" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">VERIFIED</text>
+
+    <!-- Right Preview Viewport -->
+    <rect x="568" y="178" width="420" height="210" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+
+    <!-- Subtle alignment grid guides -->
+    <line x1="584" y1="208" x2="972" y2="208" stroke="#1fb3c7" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+    <line x1="584" y1="254" x2="972" y2="254" stroke="#1fb3c7" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+    <line x1="778" y1="190" x2="778" y2="376" stroke="#1fb3c7" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+    <text x="778" y="198" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#0b7080">Aligned grid | uniform 80px gap</text>
+
+    <!-- Clean Orthogonal Connectors -->
+    <line x1="738" y1="231" x2="814" y2="231" stroke="#2a9468" stroke-width="2.2" marker-end="url(#arr-done)"/>
+    <path d="M 878 254 L 878 337 L 842 337" fill="none" stroke="#2a9468" stroke-width="2.2" marker-end="url(#arr-done)"/>
+    <path d="M 718 337 L 678 337 L 678 258" fill="none" stroke="#2a9468" stroke-width="2.2" marker-end="url(#arr-done)"/>
+
+    <!-- Strictly Aligned Uniform Nodes -->
+    <rect x="618" y="208" width="120" height="46" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.8"/>
+    <text x="678" y="236" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b7080">Input</text>
+
+    <rect x="818" y="208" width="120" height="46" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.8"/>
+    <text x="878" y="236" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b7080">Process</text>
+
+    <rect x="718" y="314" width="120" height="46" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.8"/>
+    <text x="778" y="342" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b7080">Output</text>
+
+    <!-- Clean Non-Overlapping Connector Labels -->
+    <text x="778" y="222" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#2a9468">sync</text>
+    <text x="890" y="302" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#2a9468">emit</text>
+    <text x="666" y="302" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#2a9468">verify</text>
+
+    <!-- Right Verified Checklist -->
+    <rect x="568" y="398" width="420" height="84" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
+    <text x="582" y="416" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4a7700">VERIFIED CHECKLIST (PASSED)</text>
+    <g font-size="11.5" fill="#435058">
+      <text x="582" y="436">[v] Strict X/Y grid alignment and uniform node sizes</text>
+      <text x="582" y="454">[v] Clean orthogonal connectors anchored flush to edges</text>
+      <text x="582" y="472">[v] Balanced whitespace and zero overlapping labels</text>
+    </g>
+
+    <!-- Bottom Takeaway Bar -->
+    <rect x="36" y="514" width="968" height="32" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="520" y="534" text-anchor="middle" font-size="12" font-weight="600" fill="#435058">Independent Review decomposes subjective neatness into explicit, repeatable hard constraints.</text>
   </g>
 </svg>

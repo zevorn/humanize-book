@@ -1,26 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
-  <title id="title">Agent 的四个组成部分</title>
-  <desc id="desc">Agent 的行为由 Model、Tool、Action 和 Permission 共同决定，最终作用于具体产物和环境。</desc>
-  <rect width="900" height="520" fill="#fbfaf7"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="42" y="46" font-size="25" font-weight="650" fill="#1f2933">Agent = Model × Tool × Action × Permission</text>
-    <text x="42" y="75" font-size="15" fill="#68737d">同一个模型，换一组工具、动作或权限边界，也会变成不同的 Agent</text>
-    <line x1="450" y1="245" x2="450" y2="155" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="450" y1="245" x2="450" y2="335" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="450" y1="245" x2="280" y2="245" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="450" y1="245" x2="620" y2="245" stroke="#94a3b8" stroke-width="2"/>
-    <circle cx="450" cy="245" r="72" fill="#1f2933" stroke="#0f172a" stroke-width="3"/>
-    <text x="450" y="239" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">Agent</text>
-    <text x="450" y="263" text-anchor="middle" font-size="12" fill="#cbd5e1">行动单元</text>
-    <rect x="355" y="100" width="190" height="55" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
-    <text x="450" y="133" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Model</text>
-    <rect x="355" y="335" width="190" height="55" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <text x="450" y="368" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Tool</text>
-    <rect x="115" y="217" width="190" height="55" rx="10" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <text x="210" y="250" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Action</text>
-    <rect x="595" y="217" width="190" height="55" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
-    <text x="690" y="250" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Permission</text>
-    <rect x="285" y="445" width="330" height="42" rx="9" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
-    <text x="450" y="472" text-anchor="middle" font-size="14" fill="#166534">产物、环境、验证器与 Human 责任</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="548" viewBox="0 0 1040 548" role="img" aria-labelledby="title desc">
+  <title id="title">Agent = Model x Tool x Action x Permission</title>
+  <desc id="desc">Visual formula decomposing an Agent into four dimensions: Model and Tool define the capability ceiling, while Action and Permission define the security and action boundary, grounded in artifacts, environments, verifiers, and Human accountability.</desc>
+
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="548" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="548" fill="url(#grid-40)"/>
+
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header Grammar -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 2.1 | AGENT DECOMPOSITION</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Agent = Model x Tool x Action x Permission</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Swapping the tool surface, action set, or permission boundary turns the exact same model into a different Agent.</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- Hero Equation Bar -->
+    <rect x="40" y="122" width="968" height="52" rx="2" fill="#141a1f"/>
+    <rect x="36" y="118" width="968" height="52" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- Equation Chips -->
+    <rect x="56" y="128" width="144" height="32" rx="2" fill="#141a1f"/>
+    <text x="128" y="149" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.8" fill="#ffffff">AGENT</text>
+
+    <text x="224" y="150" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#141a1f">=</text>
+
+    <rect x="248" y="128" width="146" height="32" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <text x="321" y="149" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#0b7080">MODEL</text>
+
+    <text x="415" y="150" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#5d6a72">x</text>
+
+    <rect x="436" y="128" width="146" height="32" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.5"/>
+    <text x="509" y="149" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#5c43a8">TOOL</text>
+
+    <text x="603" y="150" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#5d6a72">x</text>
+
+    <rect x="624" y="128" width="146" height="32" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.5"/>
+    <text x="697" y="149" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#80590c">ACTION</text>
+
+    <text x="791" y="150" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#5d6a72">x</text>
+
+    <rect x="812" y="128" width="172" height="32" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <text x="898" y="149" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#b83a72">PERMISSION</text>
+
+    <!-- Overarching Grouping Headers -->
+    <rect x="36" y="192" width="472" height="28" rx="2" fill="#e8f0f2" stroke="#1fb3c7" stroke-width="1"/>
+    <rect x="36" y="192" width="5" height="28" fill="#1fb3c7"/>
+    <text x="272" y="210" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#0b7080">CAPABILITY CEILING | WHAT THE AGENT CAN DO</text>
+
+    <rect x="532" y="192" width="472" height="28" rx="2" fill="#e8f0f2" stroke="#141a1f" stroke-width="1"/>
+    <rect x="532" y="192" width="5" height="28" fill="#141a1f"/>
+    <text x="768" y="210" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#141a1f">SECURITY &amp; ACTION BOUNDARY | WHAT IT MAY DO</text>
+
+    <!-- ==================== PILLAR 1: MODEL ==================== -->
+    <rect x="36" y="232" width="224" height="202" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="232" width="224" height="5" fill="#1fb3c7"/>
+    <text x="52" y="258" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0b7080">01 | MODEL</text>
+    <text x="52" y="280" font-size="16" font-weight="700" fill="#141a1f">Reasoning Core</text>
+    <line x1="52" y1="292" x2="244" y2="292" stroke="#c7d3d7" stroke-width="1"/>
+    <g font-size="12" fill="#435058">
+      <text x="52" y="314">- Base weights &amp; priors</text>
+      <text x="52" y="336">- Context window &amp; recall</text>
+      <text x="52" y="358">- Thinking effort &amp; speed</text>
+    </g>
+    <rect x="52" y="384" width="192" height="34" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="148" y="405" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0b7080">Sets intelligence ceiling</text>
+
+    <!-- ==================== PILLAR 2: TOOL ==================== -->
+    <rect x="284" y="232" width="224" height="202" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="284" y="232" width="224" height="5" fill="#8b72d6"/>
+    <text x="300" y="258" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#5c43a8">02 | TOOL</text>
+    <text x="300" y="280" font-size="16" font-weight="700" fill="#141a1f">Interface Surface</text>
+    <line x1="300" y1="292" x2="492" y2="292" stroke="#c7d3d7" stroke-width="1"/>
+    <g font-size="12" fill="#435058">
+      <text x="300" y="314">- Shell, file edit &amp; git</text>
+      <text x="300" y="336">- Compilers &amp; test suites</text>
+      <text x="300" y="358">- Native CLIs &amp; verifiers</text>
+    </g>
+    <rect x="300" y="384" width="192" height="34" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="396" y="405" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5c43a8">Expands observation reach</text>
+
+    <!-- ==================== PILLAR 3: ACTION ==================== -->
+    <rect x="532" y="232" width="224" height="202" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="532" y="232" width="224" height="5" fill="#d9a440"/>
+    <text x="548" y="258" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#80590c">03 | ACTION</text>
+    <text x="548" y="280" font-size="16" font-weight="700" fill="#141a1f">Operation Set</text>
+    <line x1="548" y1="292" x2="740" y2="292" stroke="#c7d3d7" stroke-width="1"/>
+    <g font-size="12" fill="#435058">
+      <text x="548" y="314">- Edit code &amp; run builds</text>
+      <text x="548" y="336">- Spawn subagents &amp; loops</text>
+      <text x="548" y="358">- Alter plan or ask Human</text>
+    </g>
+    <rect x="548" y="384" width="192" height="34" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="644" y="405" text-anchor="middle" font-size="11.5" font-weight="600" fill="#80590c">Bounds state transitions</text>
+
+    <!-- ==================== PILLAR 4: PERMISSION ==================== -->
+    <rect x="780" y="232" width="224" height="202" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="780" y="232" width="224" height="5" fill="#ec6fa3"/>
+    <text x="796" y="258" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#b83a72">04 | PERMISSION</text>
+    <text x="796" y="280" font-size="16" font-weight="700" fill="#141a1f">Enforcement Gate</text>
+    <line x1="796" y1="292" x2="988" y2="292" stroke="#c7d3d7" stroke-width="1"/>
+    <g font-size="12" fill="#435058">
+      <text x="796" y="314">- OS sandbox (Fence) scope</text>
+      <text x="796" y="336">- Network &amp; write policies</text>
+      <text x="796" y="358">- Outworlder sign-off gate</text>
+    </g>
+    <rect x="796" y="384" width="192" height="34" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="892" y="405" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b83a72">Stops unauthorized impact</text>
+
+    <!-- Converging Connectors to Grounding Bar -->
+    <line x1="148" y1="434" x2="148" y2="450" stroke="#435058" stroke-width="1.5"/>
+    <line x1="396" y1="434" x2="396" y2="450" stroke="#435058" stroke-width="1.5"/>
+    <line x1="644" y1="434" x2="644" y2="450" stroke="#435058" stroke-width="1.5"/>
+    <line x1="892" y1="434" x2="892" y2="450" stroke="#435058" stroke-width="1.5"/>
+    <line x1="148" y1="450" x2="892" y2="450" stroke="#435058" stroke-width="1.5"/>
+    <line x1="520" y1="450" x2="520" y2="466" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+
+    <!-- Grounding Outcome Plate -->
+    <rect x="36" y="472" width="968" height="44" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="472" width="6" height="44" fill="#76b900"/>
+    <rect x="54" y="481" width="154" height="26" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="131" y="498" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#4a7700">RUNTIME GROUNDING</text>
+    <text x="226" y="499" font-size="13.5" font-weight="600" fill="#141a1f">Artifacts, Execution Environment, Objective Verifiers, and Human Accountability</text>
   </g>
 </svg>

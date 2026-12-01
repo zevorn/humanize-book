@@ -1,69 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560"
-     viewBox="0 0 1120 560" role="img"
-     aria-labelledby="title desc">
-    <title id="title">Agent 介入后的协作效率概念曲线</title>
-    <desc id="desc">
-        开发效率在直接引入 Agent 后短暂上升，随后因复杂度、返工和认知债下降；
-        当团队建立任务适配的 Harness 与以 Human 为核心的协作方式后，效率重新上升。
-    </desc>
-    <rect width="1120" height="560" fill="#fbfaf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="584" viewBox="0 0 1040 584" role="img" aria-labelledby="title desc">
+  <title id="title">Qualitative Conceptual Curve of Verified Maintainable Output vs. Agent Concurrency and Depth</title>
+  <desc id="desc">Three-stage qualitative conceptual curve plotting verified maintainable output per unit Human attention against Agent concurrency and autonomy depth: Stage 1 shows an initial productivity boost from direct Agent adoption; Stage 2 dips into a cognitive overload and slop plateau driven by rework, drift, and over-engineering; Stage 3 recovers onto a steeper sustainable slope once structured Harness verification, Outworlder gates, and Ai-chan supervision are added.</desc>
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="hf-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-axis" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+  </defs>
 
-    <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC',
-                    'Noto Sans CJK SC', sans-serif">
-        <text x="60" y="58" font-size="25" font-weight="650"
-              fill="#1f2933">Agent 介入后的协作效率：一条概念曲线</text>
-        <text x="60" y="88" font-size="15" fill="#68737d">
-            纵轴表达单位 Human 注意力下的可持续有效产出（概念趋势示意）
-        </text>
+  <!-- Cool Paper Canvas & 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="584" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="584" fill="url(#hf-grid)"/>
 
-        <line x1="92" y1="442" x2="1050" y2="442"
-              stroke="#7b8792" stroke-width="1.5"/>
-        <line x1="92" y1="442" x2="92" y2="116"
-              stroke="#7b8792" stroke-width="1.5"/>
-        <text x="28" y="132" font-size="15" fill="#52606d"
-              transform="rotate(-90 28 132)">可持续开发效率</text>
-        <text x="920" y="486" font-size="15" fill="#52606d">协作方式演进</text>
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
 
-        <line x1="92" y1="328" x2="1050" y2="328"
-              stroke="#b7bec5" stroke-width="1.5" stroke-dasharray="7 7"/>
-        <text x="100" y="316" font-size="14" fill="#7b8792">
-            传统开发基线（概念）
-        </text>
+  <!-- Standard Humanfia Header -->
+  <rect x="36" y="34" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="40" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 5.5 | QUALITATIVE CONCEPTUAL CURVE</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Verified Maintainable Output vs. Agent Concurrency &amp; Depth</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Three-stage conceptual trajectory: initial boost, cognitive overload / slop plateau, and structured Harness + Outworlder recovery</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
 
-        <path d="M 120 328
-                 C 220 326, 260 232, 350 220
-                 C 425 212, 455 382, 555 390
-                 C 650 396, 710 286, 790 228
-                 C 875 164, 948 128, 1028 116"
-              fill="none" stroke="#1f6f8b" stroke-width="6"
-              stroke-linecap="round"/>
+  <!-- Main Plot Plate -->
+  <rect x="36" y="118" width="968" height="430" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
 
-        <circle cx="120" cy="328" r="7" fill="#1f6f8b"/>
-        <circle cx="350" cy="220" r="7" fill="#1f6f8b"/>
-        <circle cx="555" cy="390" r="7" fill="#d97706"/>
-        <circle cx="790" cy="228" r="7" fill="#1f6f8b"/>
-        <circle cx="1028" cy="116" r="7" fill="#1f6f8b"/>
+  <!-- Qualitative Model Disclaimer Badge -->
+  <rect x="692" y="130" width="296" height="22" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+  <text x="840" y="145" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#80590c">QUALITATIVE CONCEPTUAL CURVE (UNSCALED)</text>
 
-        <line x1="350" y1="220" x2="350" y2="442"
-              stroke="#d3d8dd" stroke-width="1" stroke-dasharray="4 5"/>
-        <line x1="555" y1="390" x2="555" y2="442"
-              stroke="#d3d8dd" stroke-width="1" stroke-dasharray="4 5"/>
-        <line x1="790" y1="228" x2="790" y2="442"
-              stroke="#d3d8dd" stroke-width="1" stroke-dasharray="4 5"/>
+  <!-- Stage Background Bands (Plot Region: x=116..976, y=166..444) -->
+  <!-- Stage 1: Boost (Soft Cyan) -->
+  <rect x="116" y="166" width="286" height="278" fill="#dff4f7" opacity="0.40"/>
+  <!-- Stage 2: Cognitive Overload / Slop Plateau (Soft Gold) -->
+  <rect x="402" y="166" width="286" height="278" fill="#faf0d7" opacity="0.52"/>
+  <!-- Stage 3: Structured Harness + Outworlder Recovery (Soft Green) -->
+  <rect x="688" y="166" width="288" height="278" fill="#e5f2cc" opacity="0.45"/>
 
-        <g font-size="15" fill="#25313c">
-            <text x="105" y="468">传统开发</text>
-            <text x="292" y="468">直接使用 Agent</text>
-            <text x="496" y="468">复杂度反噬</text>
-            <text x="700" y="468">Human Harness 协同</text>
-            <text x="955" y="468">持续演进</text>
-        </g>
+  <!-- Stage Vertical Dividers & Top Labels -->
+  <line x1="402" y1="166" x2="402" y2="444" stroke="#c7d3d7" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="688" y1="166" x2="688" y2="444" stroke="#c7d3d7" stroke-width="1.2" stroke-dasharray="4 4"/>
 
-        <g font-size="14" fill="#52606d">
-            <text x="280" y="188">局部效率高峰</text>
-            <text x="468" y="420">返工、漂移、认知债</text>
-            <text x="710" y="198">建立责任与验证结构</text>
-            <text x="845" y="100">高于传统方式的增长斜率</text>
-        </g>
-    </g>
+  <g class="mono" font-size="10.5" font-weight="700">
+    <text x="259" y="184" text-anchor="middle" fill="#0b7080">STAGE 1 | BOOST</text>
+    <text x="545" y="184" text-anchor="middle" fill="#80590c">STAGE 2 | COGNITIVE OVERLOAD</text>
+    <text x="832" y="184" text-anchor="middle" fill="#4a7700">STAGE 3 | HARNESS RECOVERY</text>
+  </g>
+
+  <!-- Horizontal Reference Gridlines -->
+  <g stroke="rgba(20,26,31,0.08)" stroke-width="1">
+    <line x1="116" y1="224" x2="976" y2="224"/>
+    <line x1="116" y1="284" x2="976" y2="284"/>
+    <line x1="116" y1="404" x2="976" y2="404"/>
+  </g>
+
+  <!-- Traditional Human-Only Baseline -->
+  <line x1="116" y1="344" x2="976" y2="344" stroke="#5d6a72" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <rect x="132" y="354" width="244" height="20" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="254" y="368" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#5d6a72">Traditional manual baseline (conceptual)</text>
+
+  <!-- Axes -->
+  <line x1="116" y1="444" x2="984" y2="444" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-axis)"/>
+  <line x1="116" y1="444" x2="116" y2="158" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-axis)"/>
+
+  <!-- Axis Titles -->
+  <text x="74" y="306" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#141a1f" transform="rotate(-90 74 306)">Verified Maintainable Output / Human Attention</text>
+  <text x="976" y="498" text-anchor="end" class="sans" font-size="12.5" font-weight="700" fill="#141a1f">Agent Concurrency &amp; Autonomy Depth -&gt;</text>
+
+  <!-- Vertical Drop Lines from Key Inflection Points -->
+  <g stroke="#5d6a72" stroke-width="1" stroke-dasharray="3 4" opacity="0.65">
+    <line x1="344" y1="252" x2="344" y2="444"/>
+    <line x1="546" y1="398" x2="546" y2="444"/>
+    <line x1="748" y1="264" x2="748" y2="444"/>
+  </g>
+
+  <!-- Main Conceptual Trajectory Curve -->
+  <path d="M 142 344
+           C 220 342, 266 262, 344 252
+           C 424 242, 456 392, 546 398
+           C 634 404, 682 316, 748 264
+           C 818 208, 886 196, 954 192"
+        fill="none" stroke="#141a1f" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Stage Segment Highlight Overlays -->
+  <path d="M 142 344 C 220 342, 266 262, 344 252" fill="none" stroke="#1fb3c7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 344 252 C 424 242, 456 392, 546 398" fill="none" stroke="#d9a440" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 546 398 C 634 404, 682 316, 748 264 C 818 208, 886 196, 954 192" fill="none" stroke="#76b900" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Milestone Nodes -->
+  <circle cx="142" cy="344" r="6" fill="#5d6a72" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="344" cy="252" r="6.5" fill="#1fb3c7" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="546" cy="398" r="6.5" fill="#cf3552" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="748" cy="264" r="6.5" fill="#76b900" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="954" cy="192" r="9" fill="#e5f2cc" stroke="#76b900" stroke-width="2"/>
+  <circle cx="954" cy="192" r="4.5" fill="#76b900"/>
+
+  <!-- Stage 1 Callout Card -->
+  <g class="sans">
+    <rect x="136" y="198" width="234" height="44" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="148" y="216" font-size="11.5" font-weight="700" fill="#0b7080">Local Efficiency Peak</text>
+    <text x="148" y="233" font-size="10.5" fill="#435058">Single-task coding speeds up rapidly</text>
+    <line x1="344" y1="242" x2="344" y2="246" stroke="#1fb3c7" stroke-width="1.5"/>
+
+    <!-- Stage 2 Callout Card (above trough, zero curve overlap) -->
+    <rect x="434" y="218" width="236" height="62" rx="2" fill="#ffffff" stroke="#cf3552" stroke-width="1.4"/>
+    <text x="446" y="237" font-size="11.5" font-weight="700" fill="#cf3552">Cognitive Overload &amp; Slop Plateau</text>
+    <text x="446" y="254" font-size="10.5" fill="#141a1f">Rework loops, drift &amp; over-engineering</text>
+    <text x="446" y="270" font-size="10.5" fill="#435058">Reviewing branches bottlenecks Human</text>
+    <line x1="546" y1="280" x2="546" y2="390" stroke="#cf3552" stroke-width="1.3" stroke-dasharray="3 3"/>
+
+    <!-- Stage 3 Callout Card (below recovery curve, clean open zone) -->
+    <rect x="708" y="354" width="256" height="78" rx="2" fill="#ffffff" stroke="#76b900" stroke-width="1.4"/>
+    <rect x="708" y="354" width="256" height="3" fill="#76b900"/>
+    <text x="720" y="375" font-size="11.5" font-weight="700" fill="#4a7700">Structured Harness + Outworlder</text>
+    <text x="720" y="393" font-size="10.5" fill="#141a1f">Matched Flow, Fence sandbox &amp; test gates</text>
+    <text x="720" y="409" font-size="10.5" fill="#141a1f">Human diff control + Ai-chan supervision</text>
+    <text x="720" y="424" class="mono" font-size="9.5" fill="#5d6a72">KPI: Accepted changes / human-hour</text>
+    <line x1="836" y1="354" x2="836" y2="226" stroke="#76b900" stroke-width="1.3" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- X-Axis Milestone Labels -->
+  <g class="sans" font-size="11.5" font-weight="600" fill="#141a1f" text-anchor="middle">
+    <text x="142" y="468">Manual Dev</text>
+    <text x="344" y="468">Ad-hoc Agent</text>
+    <text x="546" y="468" fill="#cf3552">Unbounded Scale</text>
+    <text x="748" y="468" fill="#4a7700">Harness + Outworlder</text>
+    <text x="942" y="468" fill="#4a7700">Sustained Growth</text>
+  </g>
+
+  <!-- Bottom Footnote Bar -->
+  <rect x="52" y="512" width="936" height="24" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="520" y="528" text-anchor="middle" class="mono" font-size="10" fill="#435058">Note: Qualitative methodological curve synthesizing community field patterns (not a controlled numeric benchmark).</text>
 </svg>

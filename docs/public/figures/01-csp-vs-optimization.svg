@@ -1,147 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
-  <title id="title">RLCR 约束满足与 Flame-Chase 最优化双范式对照</title>
-  <desc id="desc">左右双栏对照图。左栏展示 RLCR 约束满足问题范式，经 gen-idea、gen-plan 进入 Builder（Claude）与独立 Reviewer（Codex）循环并在验收达标后停止，适用于从零搭建功能软件；右栏展示 Flame-Chase 最优化问题范式，由 Claude Fable 5 大刀阔斧重构与 GPT-5.6 Sol 精细扣周期交替作用于共享代码库与真实硬件评测，只提交更优版本，适用于 CUDA 算子与极限性能；底部双箭头汇聚至统一的 Humanize 2.0 Flow 运行时。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="628" viewBox="0 0 1040 628" role="img" aria-labelledby="title desc">
+  <title id="title">Constraint Satisfaction (RLCR) vs Scalar Optimization (Flame-Chase)</title>
+  <desc id="desc">Side-by-side comparison of Constraint Satisfaction (find x s.t. x in C) using RLCR with Claude Builder, independent Codex Text Reviewer, and read-only Plan versus Scalar Optimization (min f(x)) using Flame-Chase with heterogeneous model relay between Claude Fable 5 and GPT-5.6 Sol over a real hardware and benchmark gate with no text reviewer, converging into the unified Humanize 2.0 Flow Runtime.</desc>
 
   <defs>
-    <marker id="arr-blue" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#2563eb"/>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
     </marker>
-    <marker id="arr-slate" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#64748b"/>
+    <marker id="arr-pink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#ec6fa3"/>
     </marker>
-    <marker id="arr-red" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#c84b28"/>
+    <marker id="arr-done" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a9468"/>
     </marker>
-    <marker id="arr-amber" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#b45309"/>
-    </marker>
-    <marker id="arr-teal" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#0f766e"/>
+    <marker id="arr-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d9a440"/>
     </marker>
   </defs>
 
-  <!-- Canvas background -->
-  <rect x="0.5" y="0.5" width="1079" height="559" rx="14" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Canvas & 40px construction grid -->
+  <rect width="1040" height="628" fill="#f4f8f9"/>
+  <rect width="1040" height="628" fill="url(#grid-40)"/>
 
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
+  <!-- Top signature brand bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
     <!-- Header -->
-    <text x="44" y="46" font-size="22.5" font-weight="700" fill="#1f2933">Humanize 1 双范式对照：RLCR（约束满足）与 Flame-Chase（最优化）</text>
-    <text x="44" y="72" font-size="13.5" fill="#52606d">两种互补的多 Agent 协作结构，分别解决“按规格把软件做对”与“持续把性能指标压到极限”</text>
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 1.5 | HUMANIZE 1.0 DUAL PARADIGMS</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Constraint Satisfaction (RLCR) vs. Scalar Optimization (Flame-Chase)</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Two distinct mathematical structures require distinct multi-agent loops and converge into one Flow Runtime</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
 
     <!-- ==================== LEFT COLUMN: RLCR (CSP) ==================== -->
-    <rect x="40" y="96" width="476" height="320" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
-    <!-- Top header band -->
-    <path d="M 54 96 L 502 96 Q 516 96 516 110 L 516 154 L 40 154 L 40 110 Q 40 96 54 96 Z" fill="#eff6ff"/>
-    <line x1="40" y1="154" x2="516" y2="154" stroke="#bfdbfe" stroke-width="1"/>
-    <text x="60" y="123" font-size="17.5" font-weight="700" fill="#1e40af">RLCR · 约束满足问题</text>
-    <text x="60" y="143" font-size="12" fill="#3b82f6">Constraint Satisfaction Problem · 达标即终止</text>
-    <rect x="424" y="111" width="74" height="26" rx="13" fill="#2563eb"/>
-    <text x="461" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">CSP</text>
+    <rect x="36" y="118" width="466" height="356" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.8"/>
+    <rect x="36" y="118" width="466" height="56" rx="2" fill="#dff4f7"/>
+    <line x1="36" y1="174" x2="502" y2="174" stroke="#1fb3c7" stroke-width="1.2"/>
 
-    <!-- Row 1: gen-idea -> gen-plan -> 验收规格 -->
-    <rect x="60" y="168" width="120" height="36" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
-    <text x="120" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">gen-idea</text>
+    <text x="52" y="142" font-size="16" font-weight="700" fill="#141a1f">RLCR | Constraint Satisfaction</text>
+    <text x="52" y="161" font-size="11.5" fill="#0b7080">Satisfy specification &amp; stop immediately on pass</text>
+    <rect x="342" y="126" width="146" height="24" rx="2" fill="#0b7080"/>
+    <text x="415" y="142" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#ffffff">find x s.t. x in C</text>
 
-    <line x1="180" y1="186" x2="214" y2="186" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <!-- Row 1: gen-idea -> gen-plan -> Plan & Spec -->
+    <rect x="52" y="188" width="116" height="36" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.3"/>
+    <text x="110" y="211" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0b7080">gen-idea</text>
 
-    <rect x="218" y="168" width="120" height="36" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
-    <text x="278" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">gen-plan</text>
+    <line x1="168" y1="206" x2="194" y2="206" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <line x1="338" y1="186" x2="372" y2="186" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <rect x="198" y="188" width="116" height="36" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.3"/>
+    <text x="256" y="211" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0b7080">gen-plan</text>
 
-    <rect x="376" y="168" width="120" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-    <text x="436" y="191" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">规格与基线</text>
+    <line x1="314" y1="206" x2="340" y2="206" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <!-- Arrow down from gen-plan (centered at x=278) to Loop Frame -->
-    <line x1="278" y1="204" x2="278" y2="226" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <rect x="344" y="188" width="142" height="36" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1.3"/>
+    <text x="415" y="211" text-anchor="middle" font-size="12" font-weight="600" fill="#141a1f">Read-Only Plan</text>
 
-    <!-- Core Builder <-> Reviewer Loop Frame -->
-    <rect x="60" y="230" width="436" height="82" rx="10" fill="#f8fafc" stroke="#93c5fd" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <!-- Arrow down to Loop Frame -->
+    <line x1="256" y1="224" x2="256" y2="244" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <!-- Builder box -->
-    <rect x="76" y="245" width="144" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
-    <text x="148" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">Builder</text>
-    <text x="148" y="287" text-anchor="middle" font-size="12" fill="#334155">(Claude)</text>
+    <!-- Core Builder <-> Text Reviewer Loop -->
+    <rect x="52" y="248" width="434" height="96" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1.4" stroke-dasharray="5 4"/>
 
-    <!-- Bidirectional arrows between Builder and Reviewer -->
-    <text x="278" y="255" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">提交实现</text>
-    <line x1="224" y1="262" x2="328" y2="262" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <rect x="66" y="266" width="144" height="60" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.6"/>
+    <text x="138" y="291" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b7080">Builder</text>
+    <text x="138" y="311" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#141a1f">Claude</text>
 
-    <line x1="332" y1="284" x2="228" y2="284" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-slate)"/>
-    <text x="278" y="301" text-anchor="middle" font-size="11" fill="#52606d">独立审查反馈</text>
+    <text x="268" y="276" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0b7080">Diff &amp; Tests</text>
+    <line x1="214" y1="283" x2="320" y2="283" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <!-- Reviewer box -->
-    <rect x="334" y="245" width="146" height="52" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
-    <text x="407" y="267" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">独立 Reviewer</text>
-    <text x="407" y="287" text-anchor="middle" font-size="12" fill="#334155">(Codex)</text>
+    <line x1="324" y1="307" x2="218" y2="307" stroke="#ec6fa3" stroke-width="1.8" marker-end="url(#arr-pink)"/>
+    <text x="268" y="325" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#b83a72">Text Review</text>
 
-    <!-- Arrow down to stop pill (22px clear shaft) -->
-    <line x1="278" y1="312" x2="278" y2="334" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+    <rect x="326" y="266" width="146" height="60" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.6"/>
+    <text x="399" y="291" text-anchor="middle" font-size="13" font-weight="700" fill="#b83a72">Text Reviewer</text>
+    <text x="399" y="311" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#141a1f">Codex</text>
 
-    <!-- Stop condition pill -->
-    <rect x="114" y="338" width="328" height="28" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.3"/>
-    <text x="278" y="357" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">全部约束与测试验收达标 → 立即停止</text>
+    <!-- Arrow down to Stop Condition -->
+    <line x1="269" y1="344" x2="269" y2="366" stroke="#2a9468" stroke-width="1.8" marker-end="url(#arr-done)"/>
 
-    <!-- Applicability footer inside Left Card -->
-    <rect x="56" y="376" width="444" height="28" rx="7" fill="#eff6ff"/>
-    <text x="278" y="394" text-anchor="middle" font-size="12" font-weight="600" fill="#1e40af">适用：从零搭建功能软件、工程模块与完整应用</text>
+    <!-- Stop Condition Bar -->
+    <rect x="52" y="370" width="434" height="32" rx="2" fill="#e5f2cc" stroke="#2a9468" stroke-width="1.4"/>
+    <text x="269" y="390" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2a9468">All constraints &amp; tests pass -&gt; Stop immediately</text>
+
+    <!-- Left Applicability Footer -->
+    <rect x="52" y="414" width="434" height="46" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="64" y="430" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#435058">BEST FOR</text>
+    <text x="64" y="448" font-size="11.5" fill="#141a1f">Greenfield software, multi-module apps &amp; engineering delivery</text>
 
     <!-- ==================== CENTER VS BADGE ==================== -->
-    <circle cx="540" cy="256" r="18" fill="#fbfaf7" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="540" y="261" text-anchor="middle" font-size="12" font-weight="700" fill="#52606d">VS</text>
+    <rect x="505" y="282" width="30" height="28" rx="2" fill="#141a1f"/>
+    <text x="520" y="300" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#ffffff">VS</text>
 
     <!-- ==================== RIGHT COLUMN: FLAME-CHASE ==================== -->
-    <rect x="564" y="96" width="476" height="320" rx="14" fill="#ffffff" stroke="#c84b28" stroke-width="1.8"/>
-    <!-- Top header band -->
-    <path d="M 578 96 L 1026 96 Q 1040 96 1040 110 L 1040 154 L 564 154 L 564 110 Q 564 96 578 96 Z" fill="#fef2ee"/>
-    <line x1="564" y1="154" x2="1040" y2="154" stroke="#f4b5a2" stroke-width="1"/>
-    <text x="584" y="123" font-size="17.5" font-weight="700" fill="#9a3412">Flame-Chase · 最优化问题</text>
-    <text x="584" y="143" font-size="12" fill="#c84b28">Continuous Optimization · 持续刷新最优解</text>
-    <rect x="926" y="111" width="96" height="26" rx="13" fill="#c84b28"/>
-    <text x="974" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">min f(x)</text>
+    <rect x="538" y="118" width="466" height="356" rx="2" fill="#ffffff" stroke="#d9a440" stroke-width="1.8"/>
+    <rect x="538" y="118" width="466" height="56" rx="2" fill="#faf0d7"/>
+    <line x1="538" y1="174" x2="1004" y2="174" stroke="#d9a440" stroke-width="1.2"/>
 
-    <!-- Top Agent 1: Claude Fable 5 -->
-    <rect x="584" y="168" width="206" height="60" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.6"/>
-    <text x="687" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">Claude Fable 5</text>
-    <text x="687" y="214" text-anchor="middle" font-size="12" fill="#52606d">大刀阔斧重构算法与结构</text>
+    <text x="554" y="142" font-size="16" font-weight="700" fill="#141a1f">Flame-Chase | Scalar Optimization</text>
+    <text x="554" y="161" font-size="11.5" fill="#80590c">No text reviewer | Optimize toward unknown lower bound</text>
+    <rect x="896" y="126" width="92" height="24" rx="2" fill="#80590c"/>
+    <text x="942" y="142" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#ffffff">min f(x)</text>
 
-    <!-- Top Agent 2: GPT-5.6 Sol -->
-    <rect x="814" y="168" width="206" height="60" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.6"/>
-    <text x="917" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">GPT-5.6 Sol</text>
-    <text x="917" y="214" text-anchor="middle" font-size="12" fill="#52606d">精细调优并逐周期扣性能</text>
+    <!-- Heterogeneous Model Relay Row -->
+    <rect x="554" y="188" width="206" height="64" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.6"/>
+    <text x="657" y="209" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b7080">Claude Fable 5</text>
+    <text x="657" y="225" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#435058">Claude Code</text>
+    <text x="657" y="242" text-anchor="middle" font-size="11" fill="#141a1f">Bold structural rewrites</text>
 
-    <!-- Bidirectional vertical arrows to Shared Repo & Benchmark -->
-    <line x1="675" y1="228" x2="675" y2="262" stroke="#c84b28" stroke-width="1.8" marker-end="url(#arr-red)"/>
-    <line x1="699" y1="266" x2="699" y2="232" stroke="#c84b28" stroke-width="1.8" marker-end="url(#arr-red)"/>
+    <rect x="782" y="188" width="206" height="64" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.6"/>
+    <text x="885" y="209" text-anchor="middle" font-size="13.5" font-weight="700" fill="#80590c">GPT-5.6 Sol</text>
+    <text x="885" y="225" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#435058">Codex CLI</text>
+    <text x="885" y="242" text-anchor="middle" font-size="11" fill="#141a1f">Cycle-level micro-tuning</text>
 
-    <text x="802" y="253" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c84b28">跨模型轮替接力</text>
+    <!-- Bidirectional Vertical Relay Arrows -->
+    <line x1="646" y1="252" x2="646" y2="290" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+    <line x1="668" y1="294" x2="668" y2="256" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <line x1="905" y1="228" x2="905" y2="262" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
-    <line x1="929" y1="266" x2="929" y2="232" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+    <text x="771" y="278" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#80590c">HETEROGENEOUS RELAY</text>
 
-    <!-- Shared Repo + Real Hardware Eval Hub -->
-    <rect x="584" y="268" width="436" height="44" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
-    <text x="802" y="295" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">共享代码库 + 真实硬件评测（Benchmark / Profiler）</text>
+    <line x1="874" y1="252" x2="874" y2="290" stroke="#d9a440" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+    <line x1="896" y1="294" x2="896" y2="256" stroke="#d9a440" stroke-width="1.8" marker-end="url(#arr-gold)"/>
 
-    <!-- Arrow down to commit gate (22px clear shaft) -->
-    <line x1="802" y1="312" x2="802" y2="334" stroke="#c84b28" stroke-width="1.8" marker-end="url(#arr-red)"/>
+    <!-- Shared Repo + Real Hardware / Benchmark Gate -->
+    <rect x="554" y="296" width="434" height="48" rx="2" fill="#e8f0f2" stroke="#141a1f" stroke-width="1.6"/>
+    <text x="771" y="316" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">Shared Repo + Real Hardware / Benchmark Gate</text>
+    <text x="771" y="334" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" fill="#435058">Compile | Precision Check | Cycle Profiler | No Text Reviewer</text>
 
-    <!-- Selection gate pill -->
-    <rect x="614" y="338" width="376" height="28" rx="14" fill="#fef2ee" stroke="#c84b28" stroke-width="1.3"/>
-    <text x="802" y="357" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">只提交更优版本（指标提升保留，性能退化回滚）</text>
+    <!-- Arrow down to Selection Gate -->
+    <line x1="771" y1="344" x2="771" y2="366" stroke="#d9a440" stroke-width="1.8" marker-end="url(#arr-gold)"/>
 
-    <!-- Applicability footer inside Right Card -->
-    <rect x="580" y="376" width="444" height="28" rx="7" fill="#fef2ee"/>
-    <text x="802" y="394" text-anchor="middle" font-size="12" font-weight="600" fill="#9a3412">适用：CUDA 算子优化、VLIW 赛题与极限系统性能</text>
+    <!-- Selection Gate Bar -->
+    <rect x="554" y="370" width="434" height="32" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.4"/>
+    <text x="771" y="390" text-anchor="middle" font-size="11.5" font-weight="700" fill="#80590c">Commit strictly faster verified builds; revert regressions</text>
+
+    <!-- Right Applicability Footer -->
+    <rect x="554" y="414" width="434" height="46" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="566" y="430" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#435058">BEST FOR</text>
+    <text x="566" y="448" font-size="11.5" fill="#141a1f">CUDA kernels, VLIW/SIMD benchmarks &amp; extreme system perf</text>
 
     <!-- ==================== CONVERGING ARROWS ==================== -->
-    <path d="M 278 416 L 278 436 Q 278 446 288 446 L 520 446 Q 530 446 530 456 L 530 462" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-blue)"/>
-    <path d="M 802 416 L 802 436 Q 802 446 792 446 L 560 446 Q 550 446 550 456 L 550 462" fill="none" stroke="#c84b28" stroke-width="2" marker-end="url(#arr-red)"/>
-    <text x="540" y="437" text-anchor="middle" font-size="11.5" font-weight="600" fill="#52606d">双范式并行演化</text>
+    <path d="M 269 474 L 269 496 L 508 496 L 508 516" fill="none" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <path d="M 771 474 L 771 496 L 532 496 L 532 516" fill="none" stroke="#d9a440" stroke-width="2" marker-end="url(#arr-gold)"/>
+    <text x="520" y="490" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#435058">DUAL PARADIGMS CONVERGE</text>
 
-    <!-- ==================== BOTTOM UNIFIED BANNER ==================== -->
-    <rect x="110" y="468" width="860" height="70" rx="14" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.8"/>
-    <text x="540" y="497" text-anchor="middle" font-size="16.5" font-weight="700" fill="#4c1d95">双范式并行 → 催生统一 Flow 运行时（Humanize 2.0）</text>
-    <text x="540" y="522" text-anchor="middle" font-size="12.5" fill="#52606d">同一套原生异步 Python 编排底座，同时承载“约束验收回路”与“多模型最优化接力回路”</text>
+    <!-- ==================== BOTTOM UNIFIED RUNTIME BANNER ==================== -->
+    <rect x="90" y="524" width="868" height="68" rx="2" fill="#141a1f"/>
+    <rect x="86" y="520" width="868" height="68" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="2"/>
+    <text x="520" y="548" text-anchor="middle" font-size="15.5" font-weight="700" fill="#5c43a8">Unified Flow Runtime: Humanize 2.0 (hmz)</text>
+    <text x="520" y="571" text-anchor="middle" font-size="12" fill="#435058">Native async Python orchestration supporting both CSP review loops and heterogeneous optimization relays</text>
   </g>
 </svg>

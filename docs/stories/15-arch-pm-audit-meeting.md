@@ -29,7 +29,7 @@
 > “我的核心想法很简单：让一个 Agent 只做一个最窄的事。这样我就可以全天候一直和 Arch 开会、一直做设计，不用等 Agent 干完。”
 > （刘思皓，2026 年 7 月 18 日）
 
-![Arch、PM、Audit 与多模型子代理协作流程](/figures/12-arch-pm-audit.png)
+![Arch、PM、Audit 与多模型子代理协作流程](/figures/12-arch-pm-audit.svg)
 
 *7 月 18 日至 25 日演进出的多角色协作示意图：图中“工作审计.md”对应群聊里的“会议缺陷”文件，右侧 `Contractor` 用于临时拉起处理急活。*
 

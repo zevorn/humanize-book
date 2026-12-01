@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="752" viewBox="0 0 1040 752" role="img" aria-labelledby="title desc">
+  <title id="title">Arch, PM, and Audit Multi-Role Collaboration Topology</title>
+  <desc id="desc">Three-pane tmux multi-role topology from July 18 to 25, 2026: Arch (gpt-5.6-sol max) collaborates with Human and writes meeting-notes.md; Audit (gpt-5.6-sol max) reads meeting-notes.md, scans PM session.jsonl traces, and delivers work-audit.md to Human; PM + /goal (gpt-5.6-sol ultra) fans out to 3 Sub-Reviewer and 3 Kimi K3 Worker lanes while skipping contradictory meeting notes; Contractor (gpt-5.6-sol ultra) handles urgent Human requests with 1 Sub-Reviewer and 1 Kimi K3 Worker lane; all 4 Kimi K3 Workers converge into PM + /goal to merge worktrees back to main.</desc>
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="hf-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-cyan-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d9a440"/>
+    </marker>
+    <marker id="arr-lav" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b72d6"/>
+    </marker>
+    <marker id="arr-lav-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#8b72d6"/>
+    </marker>
+    <marker id="arr-pink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#ec6fa3"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#4a7700"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas & 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="752" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="752" fill="url(#hf-grid)"/>
+
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Humanfia Header -->
+  <rect x="36" y="34" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="40" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 5.3 | HUMAN-IN-THE-LOOP &amp; GRAPH ENGINEERING</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Arch, PM, and Audit Multi-Role Topology</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Three-pane tmux separation (Jul 18 to 25, 2026): design authority, worktree dispatch, trace audit, and cross-model routing</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- ==================== ROW 1: ARCH -> HUMAN <- WORK AUDIT ==================== -->
+  <g class="sans">
+    <!-- Arch -> Human Top Orthogonal Rail (ZERO crossings over Work Audit) -->
+    <path d="M 146 146 L 146 118 L 646 118 L 646 140" fill="none" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <rect x="288" y="107" width="234" height="20" rx="2" fill="#f4f8f9" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="405" y="121" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">95% Human focus: design &amp; Q&amp;A</text>
+
+    <!-- Node: Arch (gpt-5.6-sol max) -->
+    <rect x="36" y="146" width="220" height="68" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="36" y="146" width="220" height="4" fill="#1fb3c7"/>
+    <text x="50" y="170" font-size="14" font-weight="700" fill="#141a1f">Arch</text>
+    <rect x="116" y="156" width="128" height="19" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="180" y="169" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">gpt-5.6-sol max</text>
+    <text x="50" y="191" font-size="11.5" fill="#435058">Design &amp; brainstorming session</text>
+    <text x="50" y="206" class="mono" font-size="10" fill="#5d6a72">No build | Writes SSOT notes</text>
+
+    <!-- Node: Work Audit (work-audit.md) -->
+    <rect x="296" y="146" width="220" height="68" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.5"/>
+    <rect x="296" y="146" width="220" height="4" fill="#d9a440"/>
+    <text x="310" y="170" font-size="14" font-weight="700" fill="#80590c">Work Audit</text>
+    <rect x="398" y="156" width="106" height="19" rx="2" fill="#ffffff" stroke="#d9a440" stroke-width="1"/>
+    <text x="451" y="169" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#80590c">work-audit.md</text>
+    <text x="310" y="191" font-size="11.5" fill="#435058">Meeting defects &amp; skipped slices</text>
+    <text x="310" y="206" class="mono" font-size="10" fill="#80590c">Returned for next Arch cycle</text>
+
+    <!-- Arrow: Work Audit -> Human -->
+    <line x1="516" y1="180" x2="552" y2="180" stroke="#d9a440" stroke-width="2" marker-end="url(#arr-gold)"/>
+
+    <!-- Hero Focal Node: Human (with +4,+4 hard offset shadow) -->
+    <rect x="562" y="150" width="180" height="68" rx="2" fill="#141a1f"/>
+    <rect x="558" y="146" width="180" height="68" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="2"/>
+    <rect x="558" y="146" width="180" height="4" fill="#ec6fa3"/>
+    <text x="648" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#141a1f">Human</text>
+    <text x="648" y="190" text-anchor="middle" font-size="11.5" fill="#435058">Design &amp; Defect Authority</text>
+    <text x="648" y="205" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#b83a72">Pre-move control loop</text>
+
+    <!-- Bidirectional Connector: Human <-> Contractor -->
+    <path d="M 744 180 L 884 180 L 884 246" fill="none" stroke="#8b72d6" stroke-width="2" marker-start="url(#arr-lav-start)" marker-end="url(#arr-lav)"/>
+    <rect x="760" y="156" width="112" height="19" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="816" y="169" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#5c43a8">Urgent ad-hoc</text>
+  </g>
+
+  <!-- ==================== ROW 2: MEETING NOTES -> AUDIT -> WORK AUDIT & CONTRACTOR ==================== -->
+  <g class="sans">
+    <!-- Arrow: Arch -> Meeting Notes -->
+    <line x1="146" y1="214" x2="146" y2="246" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <text x="156" y="234" class="mono" font-size="10" fill="#0b7080">writes</text>
+
+    <!-- Node: Meeting Notes (meeting-notes.md) -->
+    <rect x="36" y="252" width="220" height="68" rx="2" fill="#e8f0f2" stroke="#141a1f" stroke-width="1.5"/>
+    <text x="48" y="275" font-size="13" font-weight="700" fill="#141a1f">Meeting Notes</text>
+    <rect x="148" y="261" width="100" height="19" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="198" y="274" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#141a1f">meeting-notes.md</text>
+    <text x="50" y="296" font-size="11.5" fill="#435058">Authoritative spec (SSOT)</text>
+    <text x="50" y="311" class="mono" font-size="10" fill="#5d6a72">Shared read-only contract</text>
+
+    <!-- Arrow: Meeting Notes -> Audit -->
+    <line x1="256" y1="286" x2="290" y2="286" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+
+    <!-- Node: Audit (gpt-5.6-sol max) -->
+    <rect x="296" y="252" width="220" height="68" rx="2" fill="#ffffff" stroke="#d9a440" stroke-width="1.5"/>
+    <rect x="296" y="252" width="220" height="4" fill="#d9a440"/>
+    <text x="310" y="275" font-size="14" font-weight="700" fill="#141a1f">Audit</text>
+    <rect x="376" y="261" width="128" height="19" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="440" y="274" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#80590c">gpt-5.6-sol max</text>
+    <text x="310" y="296" font-size="11.5" fill="#435058">Audits PM traces &amp; contradictions</text>
+    <text x="310" y="311" class="mono" font-size="10" fill="#80590c">No business code | Diffs intent</text>
+
+    <!-- Arrow: Audit -> Work Audit (straight up) -->
+    <line x1="406" y1="252" x2="406" y2="220" stroke="#d9a440" stroke-width="2" marker-end="url(#arr-gold)"/>
+    <text x="416" y="239" class="mono" font-size="10" fill="#80590c">writes defects</text>
+
+    <!-- Callout Card: Audit scans PM traces -->
+    <rect x="538" y="252" width="204" height="68" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="550" y="271" class="mono" font-size="10" font-weight="700" fill="#80590c">AUDIT RULE</text>
+    <text x="550" y="289" font-size="11.5" font-weight="600" fill="#141a1f">Audit scans PM session.jsonl</text>
+    <text x="550" y="305" font-size="11" fill="#435058">Flags skipped specs &amp; repo drift</text>
+    <line x1="516" y1="286" x2="538" y2="286" stroke="#d9a440" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+    <!-- Node: Contractor (gpt-5.6-sol ultra) -->
+    <rect x="764" y="252" width="240" height="68" rx="2" fill="#ffffff" stroke="#8b72d6" stroke-width="1.5"/>
+    <rect x="764" y="252" width="240" height="4" fill="#8b72d6"/>
+    <text x="778" y="275" font-size="14" font-weight="700" fill="#141a1f">Contractor</text>
+    <rect x="862" y="261" width="130" height="19" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="927" y="274" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#5c43a8">gpt-5.6-sol ultra</text>
+    <text x="778" y="296" font-size="11.5" fill="#435058">On-demand urgent task lane</text>
+    <text x="778" y="311" class="mono" font-size="10" fill="#5c43a8">Direct Human &lt;-&gt; Contractor</text>
+  </g>
+
+  <!-- ==================== ROW 3: PM + /goal & CALLOUTS ==================== -->
+  <g class="sans">
+    <!-- Arrow: Meeting Notes -> PM + /goal -->
+    <line x1="146" y1="320" x2="146" y2="358" stroke="#141a1f" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <text x="156" y="344" class="mono" font-size="10" fill="#435058">picks clear slices</text>
+
+    <!-- Arrows: Audit <-> PM + /goal (Feedback down + Trace scan up) -->
+    <line x1="366" y1="320" x2="366" y2="358" stroke="#d9a440" stroke-width="1.8" marker-end="url(#arr-gold)"/>
+    <text x="358" y="344" text-anchor="end" class="mono" font-size="10" fill="#80590c">audit input</text>
+
+    <line x1="446" y1="364" x2="446" y2="326" stroke="#d9a440" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    <text x="454" y="344" class="mono" font-size="10" fill="#80590c">session.jsonl</text>
+
+    <!-- Node: PM + /goal (gpt-5.6-sol ultra) -->
+    <rect x="36" y="364" width="480" height="64" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.8"/>
+    <rect x="36" y="364" width="480" height="4" fill="#141a1f"/>
+    <text x="52" y="391" font-size="15" font-weight="700" fill="#141a1f">PM + /goal</text>
+    <rect x="148" y="376" width="136" height="20" rx="2" fill="#e8f0f2" stroke="#141a1f" stroke-width="1"/>
+    <text x="216" y="390" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">gpt-5.6-sol ultra</text>
+    <rect x="296" y="376" width="206" height="20" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="399" y="390" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">Orchestration &amp; merge (no build)</text>
+    <text x="52" y="415" font-size="11" fill="#435058">Picks clear slices from meeting-notes.md &amp; fans out to 3 review/build lanes</text>
+
+    <!-- Callout Card: PM skips contradictory meeting notes -->
+    <rect x="538" y="364" width="204" height="64" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="550" y="383" class="mono" font-size="10" font-weight="700" fill="#b83a72">PM GUARDRAIL</text>
+    <text x="550" y="401" font-size="11.5" font-weight="600" fill="#141a1f">Skips contradictory notes</text>
+    <text x="550" y="417" font-size="11" fill="#435058">Never guesses ambiguous specs</text>
+    <line x1="516" y1="396" x2="538" y2="396" stroke="#ec6fa3" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+    <!-- Vertical Lane Separator between PM Lanes (1-3) and Contractor Lane (4) -->
+    <line x1="750" y1="350" x2="750" y2="610" stroke="#c7d3d7" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+    <!-- Contractor -> Sub-Reviewer #4 direct line -->
+    <line x1="884" y1="320" x2="884" y2="462" stroke="#8b72d6" stroke-width="2" marker-end="url(#arr-lav)"/>
+    <rect x="812" y="384" width="144" height="22" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="884" y="399" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#5c43a8">1 urgent review lane</text>
+  </g>
+
+  <!-- ==================== ROW 4 & 5: 4 SUB-REVIEWER -> 4 KIMI K3 WORKER LANES ==================== -->
+  <g class="sans">
+    <!-- Fan-out bus from PM + /goal to Lanes 1, 2, 3 -->
+    <line x1="276" y1="428" x2="276" y2="446" stroke="#141a1f" stroke-width="1.8"/>
+    <line x1="146" y1="446" x2="626" y2="446" stroke="#141a1f" stroke-width="1.8"/>
+    <line x1="146" y1="446" x2="146" y2="462" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="386" y1="446" x2="386" y2="462" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="626" y1="446" x2="626" y2="462" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+
+    <!-- Sub-Reviewer Row (Pink Reviewer Lanes) -->
+    <!-- Lane 1 Sub-Reviewer -->
+    <rect x="36" y="468" width="220" height="54" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <text x="146" y="490" text-anchor="middle" font-size="13" font-weight="700" fill="#b83a72">Sub-Reviewer #1</text>
+    <text x="146" y="509" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">gpt-5.6-sol | Code gate</text>
+
+    <!-- Lane 2 Sub-Reviewer -->
+    <rect x="276" y="468" width="220" height="54" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <text x="386" y="490" text-anchor="middle" font-size="13" font-weight="700" fill="#b83a72">Sub-Reviewer #2</text>
+    <text x="386" y="509" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">gpt-5.6-sol | Code gate</text>
+
+    <!-- Lane 3 Sub-Reviewer -->
+    <rect x="516" y="468" width="220" height="54" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <text x="626" y="490" text-anchor="middle" font-size="13" font-weight="700" fill="#b83a72">Sub-Reviewer #3</text>
+    <text x="626" y="509" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">gpt-5.6-sol | Code gate</text>
+
+    <!-- Lane 4 Sub-Reviewer (Contractor) -->
+    <rect x="764" y="468" width="240" height="54" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.5"/>
+    <text x="884" y="490" text-anchor="middle" font-size="13" font-weight="700" fill="#b83a72">Sub-Reviewer #4</text>
+    <text x="884" y="509" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">gpt-5.6-sol | Contractor gate</text>
+
+    <!-- Sub-Reviewer -> Kimi K3 Worker Arrows -->
+    <line x1="146" y1="522" x2="146" y2="544" stroke="#ec6fa3" stroke-width="1.8" marker-end="url(#arr-pink)"/>
+    <line x1="386" y1="522" x2="386" y2="544" stroke="#ec6fa3" stroke-width="1.8" marker-end="url(#arr-pink)"/>
+    <line x1="626" y1="522" x2="626" y2="544" stroke="#ec6fa3" stroke-width="1.8" marker-end="url(#arr-pink)"/>
+    <line x1="884" y1="522" x2="884" y2="544" stroke="#ec6fa3" stroke-width="1.8" marker-end="url(#arr-pink)"/>
+
+    <!-- Kimi K3 Worker Row (Cyan Builder Lanes) -->
+    <!-- Lane 1 Worker -->
+    <rect x="36" y="550" width="220" height="56" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <text x="146" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b7080">Kimi K3 Worker #1</text>
+    <text x="146" y="592" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">git worktree | Build</text>
+
+    <!-- Lane 2 Worker -->
+    <rect x="276" y="550" width="220" height="56" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <text x="386" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b7080">Kimi K3 Worker #2</text>
+    <text x="386" y="592" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">git worktree | Build</text>
+
+    <!-- Lane 3 Worker -->
+    <rect x="516" y="550" width="220" height="56" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <text x="626" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b7080">Kimi K3 Worker #3</text>
+    <text x="626" y="592" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">git worktree | Build</text>
+
+    <!-- Lane 4 Worker -->
+    <rect x="764" y="550" width="240" height="56" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.5"/>
+    <text x="884" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b7080">Kimi K3 Worker #4</text>
+    <text x="884" y="592" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">git worktree | Urgent build</text>
+  </g>
+
+  <!-- ==================== BOTTOM CONVERGENCE: ALL 4 WORKERS -> PM + /goal ==================== -->
+  <g class="sans">
+    <!-- Convergence bus from all 4 Workers into bottom PM + /goal -->
+    <line x1="146" y1="606" x2="146" y2="624" stroke="#1fb3c7" stroke-width="1.8"/>
+    <line x1="386" y1="606" x2="386" y2="624" stroke="#1fb3c7" stroke-width="1.8"/>
+    <line x1="626" y1="606" x2="626" y2="624" stroke="#1fb3c7" stroke-width="1.8"/>
+    <line x1="884" y1="606" x2="884" y2="624" stroke="#1fb3c7" stroke-width="1.8"/>
+    <line x1="146" y1="624" x2="884" y2="624" stroke="#1fb3c7" stroke-width="1.8"/>
+    <line x1="520" y1="624" x2="520" y2="642" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+    <!-- Hero Bottom Convergence Plate (+4,+4 hard offset shadow) -->
+    <rect x="40" y="652" width="968" height="68" rx="2" fill="#141a1f"/>
+    <rect x="36" y="648" width="968" height="68" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="2"/>
+    <rect x="36" y="648" width="968" height="4" fill="#76b900"/>
+
+    <text x="54" y="677" font-size="15" font-weight="700" fill="#141a1f">PM + /goal</text>
+    <rect x="148" y="662" width="136" height="20" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="216" y="676" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">gpt-5.6-sol ultra</text>
+
+    <!-- Required Callout Box -->
+    <rect x="304" y="660" width="444" height="24" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="526" y="676" text-anchor="middle" font-size="12" font-weight="700" fill="#141a1f">PM dispatches subagents to worktrees and merges back to main</text>
+
+    <rect x="766" y="660" width="222" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="877" y="676" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">4 worktrees -> main branch</text>
+
+    <text x="54" y="704" class="mono" font-size="10.5" fill="#5d6a72">Cross-model routing: GPT-5.6-sol leads design, dispatch, review &amp; merge | Kimi K3 / Claude / GLM execute builds at lower cost</text>
+  </g>
+</svg>
