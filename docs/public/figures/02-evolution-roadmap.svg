@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-labelledby="title desc">
+  <title id="title">2026.01 至 12 Humanize 演进与大减法路线图</title>
+  <desc id="desc">四阶段横向演进路线图：阶段 1（2026.01 至 04）Humanize 1 建立 RLCR 与 Flame-Chase 双范式；阶段 2（2026.04 至 07）探索 h2-dev HTML PoC 与 oh-my-humanize 并在 10 月归档；阶段 3（2026.07 至 11）Humanize 2.0 放弃自造 DSL 与底层循环，转向原生异步 Python、13 款黑箱 CLI 与 Flowverse；阶段 4（2026.10 至未来）Humanize NEXT 布局 Exomyth、CogAnchor、Fence 与 Humanize-Prover（从 141 并发迈向百万级）。</desc>
+
+  <defs>
+    <marker id="arr-gray" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#64748b"/>
+    </marker>
+    <marker id="arr-red" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#c84b28"/>
+    </marker>
+    <marker id="arr-purple" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.5" y="0.5" width="1079" height="539" rx="14" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
+    <!-- Header -->
+    <text x="44" y="46" font-size="22.5" font-weight="700" fill="#1f2933">2026.01 至 12 Humanize 演进与“大减法”路线图</text>
+    <text x="44" y="72" font-size="13.5" fill="#52606d">从脚本拼装的双范式原型，经试错收束到原生 Python 编排运行时，再迈向大规模并发基础设施</text>
+
+    <!-- ==================== HORIZONTAL TIMELINE RAIL ==================== -->
+    <line x1="221" y1="120" x2="335" y2="120" stroke="#64748b" stroke-width="2" marker-end="url(#arr-gray)"/>
+    <line x1="479" y1="120" x2="593" y2="120" stroke="#c84b28" stroke-width="2.2" marker-end="url(#arr-red)"/>
+    <line x1="737" y1="120" x2="851" y2="120" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+    <!-- Date pills + vertical drops to cards -->
+    <!-- Stage 1 pill (cx=153) -->
+    <rect x="85" y="105" width="136" height="30" rx="15" fill="#2563eb"/>
+    <text x="153" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2026.01 ~ 04</text>
+    <line x1="153" y1="135" x2="153" y2="158" stroke="#2563eb" stroke-width="1.8"/>
+
+    <!-- Stage 2 pill (cx=411) -->
+    <rect x="343" y="105" width="136" height="30" rx="15" fill="#b45309"/>
+    <text x="411" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2026.04 ~ 07</text>
+    <line x1="411" y1="135" x2="411" y2="158" stroke="#b45309" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+    <!-- Stage 3 pill (cx=669) -->
+    <rect x="601" y="105" width="136" height="30" rx="15" fill="#c84b28"/>
+    <text x="669" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2026.07 ~ 11</text>
+    <line x1="669" y1="135" x2="669" y2="158" stroke="#c84b28" stroke-width="2"/>
+
+    <!-- Stage 4 pill (cx=927) -->
+    <rect x="859" y="105" width="136" height="30" rx="15" fill="#6d28d9"/>
+    <text x="927" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">2026.10 至未来</text>
+    <line x1="927" y1="135" x2="927" y2="158" stroke="#6d28d9" stroke-width="1.8"/>
+
+    <!-- ==================== STAGE 1 CARD ==================== -->
+    <rect x="36" y="158" width="234" height="296" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+    <path d="M 50 158 L 256 158 Q 270 158 270 172 L 270 218 L 36 218 L 36 172 Q 36 158 50 158 Z" fill="#eff6ff"/>
+    <line x1="36" y1="218" x2="270" y2="218" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="54" y="180" font-size="11.5" font-weight="700" fill="#2563eb">阶段 1 · 双范式确立</text>
+    <text x="54" y="205" font-size="17" font-weight="700" fill="#1e3a8a">Humanize 1</text>
+
+    <rect x="52" y="230" width="202" height="26" rx="6" fill="#f1f5f9"/>
+    <text x="153" y="247" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">PolyArch/humanize</text>
+
+    <g font-size="12.5" fill="#1f2933">
+      <text x="54" y="280">• RLCR 约束满足循环</text>
+      <text x="54" y="304">• Flame-Chase 交替最优化</text>
+      <text x="54" y="328">• v1.0.0 至 1.16 持续迭代</text>
+      <text x="54" y="352">• 118 个脚本与提示词模板</text>
+    </g>
+
+    <rect x="52" y="374" width="202" height="64" rx="9" fill="#eff6ff"/>
+    <text x="68" y="394" font-size="11" font-weight="700" fill="#2563eb">阶段意义</text>
+    <text x="68" y="413" font-size="11.5" fill="#334155">验证多 Agent 协作实效，</text>
+    <text x="68" y="429" font-size="11.5" fill="#334155">跨进程胶水维护逼近上限</text>
+
+    <!-- ==================== STAGE 2 CARD ==================== -->
+    <rect x="294" y="158" width="234" height="296" rx="14" fill="#ffffff" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/>
+    <path d="M 308 158 L 514 158 Q 528 158 528 172 L 528 218 L 294 218 L 294 172 Q 294 158 308 158 Z" fill="#fffbeb"/>
+    <line x1="294" y1="218" x2="528" y2="218" stroke="#fde68a" stroke-width="1"/>
+    <text x="312" y="180" font-size="11.5" font-weight="700" fill="#b45309">阶段 2 · 探索与试错</text>
+    <text x="312" y="205" font-size="17" font-weight="700" fill="#92400e">PoC 与 OMP Fork</text>
+
+    <rect x="310" y="230" width="202" height="26" rx="6" fill="#fef3c7"/>
+    <text x="411" y="247" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">h2-dev <tspan font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif">→</tspan> oh-my-humanize</text>
+
+    <g font-size="12.5" fill="#1f2933">
+      <text x="312" y="280">• 05-17：h2-dev HTML PoC</text>
+      <text x="312" y="304">• 06-19：oh-my-humanize</text>
+      <text x="312" y="328">• 基于 OMP Fork 自建循环</text>
+      <text x="312" y="352">• 10-05：停止维护并归档</text>
+    </g>
+
+    <rect x="310" y="374" width="202" height="64" rx="9" fill="#fffbeb"/>
+    <text x="326" y="394" font-size="11" font-weight="700" fill="#b45309">关键教训</text>
+    <text x="326" y="413" font-size="11.5" fill="#334155">模型与 CLI 换代节奏极快，</text>
+    <text x="326" y="429" font-size="11.5" fill="#334155">重造底层循环与 DSL 过重</text>
+
+    <!-- ==================== STAGE 3 CARD (PRIMARY EMPHASIS) ==================== -->
+    <rect x="552" y="158" width="234" height="296" rx="14" fill="#ffffff" stroke="#c84b28" stroke-width="2.2"/>
+    <path d="M 566 158 L 772 158 Q 786 158 786 172 L 786 218 L 552 218 L 552 172 Q 552 158 566 158 Z" fill="#fef2ee"/>
+    <line x1="552" y1="218" x2="786" y2="218" stroke="#f4b5a2" stroke-width="1"/>
+    <text x="570" y="180" font-size="11.5" font-weight="700" fill="#c84b28">阶段 3 · 架构大减法</text>
+    <text x="570" y="205" font-size="17" font-weight="700" fill="#9a3412">Humanize 2.0 (hmz)</text>
+
+    <rect x="568" y="230" width="202" height="26" rx="6" fill="#fee2e2"/>
+    <text x="669" y="247" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9a3412" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">humanfia/humanize</text>
+
+    <g font-size="12.5" fill="#1f2933">
+      <text x="570" y="280">• 放弃自造 DSL 与底层循环</text>
+      <text x="570" y="304">• 原生异步 Python 编排</text>
+      <text x="570" y="328">• 封装 13 款原生黑箱 CLI</text>
+      <text x="570" y="352">• Flowverse 锁 commit 分发</text>
+    </g>
+
+    <rect x="568" y="374" width="202" height="64" rx="9" fill="#fef2ee"/>
+    <text x="584" y="394" font-size="11" font-weight="700" fill="#c84b28">核心转向</text>
+    <text x="584" y="413" font-size="11.5" fill="#334155">118 文件压缩至 7 文件，</text>
+    <text x="584" y="429" font-size="11.5" fill="#334155">聚焦编排层与统一运行时</text>
+
+    <!-- ==================== STAGE 4 CARD ==================== -->
+    <rect x="810" y="158" width="234" height="296" rx="14" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+    <path d="M 824 158 L 1030 158 Q 1044 158 1044 172 L 1044 218 L 810 218 L 810 172 Q 810 158 824 158 Z" fill="#f5f3ff"/>
+    <line x1="810" y1="218" x2="1044" y2="218" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="828" y="180" font-size="11.5" font-weight="700" fill="#6d28d9">阶段 4 · 大规模扩展</text>
+    <text x="828" y="205" font-size="17" font-weight="700" fill="#4c1d95">Humanize NEXT</text>
+
+    <rect x="826" y="230" width="202" height="26" rx="6" fill="#ede9fe"/>
+    <text x="927" y="247" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5b21b6">141 → 百万级并发目标</text>
+
+    <g font-size="12.5" fill="#1f2933">
+      <text x="828" y="280">• Exomyth 四层火焰图观测</text>
+      <text x="828" y="304">• CogAnchor 跨环境迁移</text>
+      <text x="828" y="328">• Fence OS 级并发沙箱</text>
+      <text x="828" y="352">• Humanize-Prover 证明引擎</text>
+    </g>
+
+    <rect x="826" y="374" width="202" height="64" rx="9" fill="#f5f3ff"/>
+    <text x="842" y="394" font-size="11" font-weight="700" fill="#6d28d9">演进方向</text>
+    <text x="842" y="413" font-size="11.5" fill="#334155">从单机多 Agent 编排，</text>
+    <text x="842" y="429" font-size="11.5" fill="#334155">升级为可扩展 Flow 基础设施</text>
+
+    <!-- ==================== FOOTER RIBBON ==================== -->
+    <rect x="36" y="474" width="1008" height="44" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="540" y="501" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">演进主线：脚本验证范式 → 试错排除重造底层 → 原生 Python 做减法 → 迈向可观测、强隔离、高并发基础设施</text>
+  </g>
+</svg>

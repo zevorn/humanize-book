@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="title desc">
+  <title id="title">Outworlder 与 Ai-chan 的 Human 与 Agent 协同控制回路图</title>
+  <desc id="desc">展示两类 Human 与 Agent 协同原语的配合：上方回路内部由 Coder Agent 在架构分叉或关键审查点调用 Outworlder，推送 Markdown、Diff、Table 与 Pydantic output_schema 给 Human 确认或驳回后回到 Flow；下方回路侧翼由 Human 通过 Ai-chan 携带 Read only 或 Full access 以及 Daemon、Workspace、Epic 权限边界，经 Daemon 异步巡检与操控多个并行运行中的 Epic 与 Worker Session。</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+    <marker id="arrBlue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="arrRed" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#c84b28"/>
+    </marker>
+    <marker id="arrTeal" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#0f766e"/>
+    </marker>
+    <marker id="arrPurple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrSlate" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1078" height="558" rx="16" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g class="sans">
+    <text x="36" y="44" font-size="22" font-weight="700" fill="#1f2933">Outworlder 与 Ai-chan：同步门控与异步巡检双回路</text>
+    <text x="36" y="68" font-size="13.5" fill="#52606d">在 Flow 内部把 Human 编排为同步审批角色，在 Flow 侧翼由带权限边界的操作员 Agent 异步巡检并行任务</text>
+  </g>
+
+  <!-- ==================== ZONE 1: INNER LOOP (OUTWORLDER) ==================== -->
+  <g class="sans">
+    <rect x="36" y="92" width="742" height="218" rx="12" fill="#ffffff" stroke="#f4b8a6" stroke-width="1.5"/>
+    <rect x="52" y="106" width="246" height="26" rx="6" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="175" y="123.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c84b28">① 回路内部 · 同步门控（Outworlder）</text>
+    <text x="310" y="123.5" font-size="12" fill="#52606d">Flow 执行至分叉或关键审查点时暂停等待 Human 决策</text>
+
+    <!-- Node 1: Coder Agent -->
+    <rect x="52" y="144" width="170" height="106" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+    <text x="137" y="168" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2563eb">Coder Agent</text>
+    <text x="137" y="188" text-anchor="middle" font-size="12" fill="#1f2933">持续编码与跑自检</text>
+    <line x1="68" y1="198" x2="206" y2="198" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="137" y="218" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2933">遇架构分叉 / 关键审查</text>
+    <text x="137" y="236" text-anchor="middle" font-size="11" fill="#52606d">挂起当前分支请求确认</text>
+
+    <!-- Arrow 1: Coder -> Outworlder -->
+    <line x1="222" y1="197" x2="258" y2="197" stroke="#2563eb" stroke-width="2" marker-end="url(#arrBlue)"/>
+    <text x="240" y="188" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">调用</text>
+
+    <!-- Node 2: Outworlder -->
+    <rect x="262" y="140" width="242" height="114" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.8"/>
+    <text x="276" y="164" font-size="14.5" font-weight="700" fill="#c84b28">Outworlder</text>
+    <text x="490" y="164" text-anchor="end" class="mono" font-size="11" fill="#c84b28">human.run(...)</text>
+
+    <!-- Structured Context Pills -->
+    <rect x="276" y="176" width="76" height="24" rx="5" fill="#ffffff" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="314" y="192" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2933">Markdown</text>
+
+    <rect x="360" y="176" width="58" height="24" rx="5" fill="#ffffff" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="389" y="192" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2933">Diff</text>
+
+    <rect x="426" y="176" width="64" height="24" rx="5" fill="#ffffff" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="458" y="192" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2933">Table</text>
+
+    <!-- Pydantic output_schema Pill -->
+    <rect x="276" y="208" width="214" height="32" rx="6" fill="#ffffff" stroke="#c84b28" stroke-width="1.2"/>
+    <text x="383" y="228" text-anchor="middle" font-size="11.5" font-weight="600" fill="#c84b28">Pydantic <tspan class="mono">output_schema</tspan></text>
+
+    <!-- Arrow 2: Outworlder -> Waiting Gate -->
+    <line x1="504" y1="197" x2="536" y2="197" stroke="#c84b28" stroke-width="2" marker-end="url(#arrRed)"/>
+
+    <!-- Node 3: Daemon Validation & Waiting State -->
+    <rect x="540" y="144" width="222" height="106" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.6"/>
+    <text x="651" y="168" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b45309">Epic 状态：<tspan class="mono">waiting</tspan></text>
+    <text x="651" y="190" text-anchor="middle" font-size="12" fill="#1f2933">推送结构化表单卡片</text>
+    <text x="651" y="210" text-anchor="middle" font-size="11.5" fill="#52606d">按 Schema 校验返回字段</text>
+    <text x="651" y="230" text-anchor="middle" font-size="11" fill="#b45309">离线时返回安全默认值 / Away</text>
+
+    <!-- Arrow 3: Waiting Gate -> Developer Top -->
+    <line x1="762" y1="186" x2="862" y2="186" stroke="#c84b28" stroke-width="2.2" marker-end="url(#arrRed)"/>
+    <text x="822" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c84b28">推送审批</text>
+
+    <!-- Return Arrow: Developer Top -> Coder Agent (clean horizontal channel at y=282) -->
+    <path d="M 866 282 L 137 282 L 137 254" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+    <rect x="294" y="268" width="356" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+    <text x="472" y="285.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">确认合入 或 附修改意见驳回 → 回到 Flow 继续执行</text>
+  </g>
+
+  <!-- ==================== ZONE 2: SIDE-CHANNEL (AI-CHAN) ==================== -->
+  <g class="sans">
+    <rect x="36" y="328" width="742" height="212" rx="12" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5"/>
+    <rect x="52" y="342" width="242" height="26" rx="6" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="173" y="359.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#6d28d9">② 回路侧翼 · 异步巡检（Ai-chan）</text>
+    <text x="308" y="359.5" font-size="12" fill="#52606d">不阻塞正在运行的任务，按权限边界随时盘点、引导与启停</text>
+
+    <!-- Left Box: Parallel Epics & Worker Sessions -->
+    <rect x="52" y="380" width="210" height="144" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+    <text x="157" y="402" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">并行运行中的多路任务</text>
+
+    <rect x="64" y="412" width="186" height="28" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1"/>
+    <circle cx="76" cy="426" r="4" fill="#0f766e"/>
+    <text x="87" y="430" class="mono" font-size="11" font-weight="600" fill="#1f2933">Epic #1 · Worker A</text>
+    <text x="241" y="430" text-anchor="end" font-size="10.5" fill="#0f766e">运行</text>
+
+    <rect x="64" y="446" width="186" height="28" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1"/>
+    <circle cx="76" cy="460" r="4" fill="#0f766e"/>
+    <text x="87" y="464" class="mono" font-size="11" font-weight="600" fill="#1f2933">Epic #2 · Worker B</text>
+    <text x="241" y="464" text-anchor="end" font-size="10.5" fill="#0f766e">运行</text>
+
+    <rect x="64" y="480" width="186" height="28" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <circle cx="76" cy="494" r="4" fill="#b45309"/>
+    <text x="87" y="498" class="mono" font-size="11" font-weight="600" fill="#1f2933">Epic #3 · Worker C</text>
+    <text x="241" y="498" text-anchor="end" font-size="10.5" fill="#b45309">等待</text>
+
+    <!-- Bidirectional Arrows: Epics <-> Daemon -->
+    <line x1="326" y1="436" x2="266" y2="436" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSlate)"/>
+    <text x="294" y="427" text-anchor="middle" font-size="10" fill="#475569">巡检/启停</text>
+    <line x1="262" y1="472" x2="322" y2="472" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arrTeal)"/>
+    <text x="294" y="488" text-anchor="middle" font-size="10" fill="#0f766e">日志/状态</text>
+
+    <!-- Center Box: Daemon Gatekeeper -->
+    <rect x="326" y="388" width="140" height="128" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+    <text x="396" y="414" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#1f2933">hmz Daemon</text>
+    <text x="396" y="434" text-anchor="middle" font-size="11.5" font-weight="600" fill="#52606d">统一权限鉴权器</text>
+    <line x1="342" y1="446" x2="450" y2="446" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="396" y="468" text-anchor="middle" font-size="11.5" fill="#0f766e">逐次核验工具调用</text>
+    <text x="396" y="488" text-anchor="middle" font-size="11.5" fill="#c84b28">越权操作当场拒绝</text>
+    <text x="396" y="505" text-anchor="middle" font-size="10.5" fill="#64748b">全链路记录审计日志</text>
+
+    <!-- Bidirectional Arrows: Daemon <-> Ai-chan -->
+    <line x1="514" y1="436" x2="470" y2="436" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arrPurple)"/>
+    <text x="490" y="427" text-anchor="middle" font-size="10.5" fill="#6d28d9">调用</text>
+    <line x1="466" y1="472" x2="510" y2="472" stroke="#475569" stroke-width="1.8" marker-end="url(#arrSlate)"/>
+    <text x="490" y="488" text-anchor="middle" font-size="10.5" fill="#475569">返回</text>
+
+    <!-- Right Box: Ai-chan + Permission Boundaries -->
+    <rect x="514" y="380" width="248" height="144" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.8"/>
+    <text x="528" y="403" font-size="15" font-weight="700" fill="#6d28d9">Ai-chan</text>
+    <text x="748" y="403" text-anchor="end" font-size="11.5" font-weight="600" fill="#52606d">操作员 Agent</text>
+    <text x="528" y="421" font-size="11.5" fill="#1f2933">读取进度 · 提问会话 · 启动 / 引导 / 停止</text>
+
+    <!-- Permission Boundary Inner Box -->
+    <rect x="528" y="432" width="220" height="82" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
+    <text x="538" y="449" font-size="11" font-weight="700" fill="#6d28d9">权限边界（创建会话时锁定）</text>
+
+    <!-- Preset row -->
+    <text x="538" y="473" font-size="11" fill="#52606d">模式</text>
+    <rect x="568" y="458" width="76" height="21" rx="4" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="606" y="472.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0f766e">Read only</text>
+    <rect x="652" y="458" width="88" height="21" rx="4" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="696" y="472.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c84b28">Full access</text>
+
+    <!-- Scope row -->
+    <text x="538" y="501" font-size="11" fill="#52606d">范围</text>
+    <rect x="568" y="486" width="52" height="21" rx="4" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="594" y="500.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#6d28d9">Daemon</text>
+    <rect x="626" y="486" width="68" height="21" rx="4" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="660" y="500.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#6d28d9">Workspace</text>
+    <rect x="700" y="486" width="40" height="21" rx="4" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="720" y="500.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#6d28d9">Epic</text>
+
+    <!-- Bidirectional Arrows: Ai-chan <-> Developer Bottom -->
+    <line x1="866" y1="428" x2="766" y2="428" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arrPurple)"/>
+    <text x="822" y="418" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">自然语言指令</text>
+
+    <line x1="762" y1="472" x2="862" y2="472" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrPurple)"/>
+    <text x="822" y="490" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6d28d9">汇总与回执</text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: DEVELOPER CONTROL HUB ==================== -->
+  <g class="sans">
+    <rect x="866" y="92" width="178" height="448" rx="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+    <path d="M 866 104 Q 866 92 878 92 L 1032 92 Q 1044 92 1044 104 L 1044 142 L 866 142 Z" fill="#1f2933"/>
+    <text x="955" y="116" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">Human · 开发者</text>
+    <text x="955" y="134" text-anchor="middle" font-size="11" fill="#cbd5e1">Desktop / TUI / CLI 前端</text>
+
+    <!-- Upper Half: Sync Approval -->
+    <rect x="878" y="156" width="154" height="146" rx="8" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1.2"/>
+    <text x="955" y="179" text-anchor="middle" font-size="13" font-weight="700" fill="#c84b28">同步审批卡片</text>
+    <text x="955" y="201" text-anchor="middle" font-size="11.5" fill="#1f2933">查看 Diff 与检验表</text>
+    <text x="955" y="220" text-anchor="middle" font-size="11.5" fill="#1f2933">填写强类型决策表单</text>
+    <text x="955" y="239" text-anchor="middle" font-size="11" fill="#52606d">聚焦关键方向判断</text>
+
+    <rect x="889" y="256" width="60" height="28" rx="6" fill="#0f766e"/>
+    <text x="919" y="274.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">确认</text>
+    <rect x="961" y="256" width="60" height="28" rx="6" fill="#c84b28"/>
+    <text x="991" y="274.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">驳回</text>
+
+    <!-- Middle Separator -->
+    <line x1="882" y1="319" x2="1028" y2="319" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="955" y="335" text-anchor="middle" font-size="11" fill="#64748b">同一工作台按需切换</text>
+
+    <!-- Lower Half: Async Chat -->
+    <rect x="878" y="348" width="154" height="176" rx="8" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.2"/>
+    <text x="955" y="372" text-anchor="middle" font-size="13" font-weight="700" fill="#6d28d9">异步巡检抽屉</text>
+    <text x="955" y="396" text-anchor="middle" font-size="11.5" fill="#1f2933">随时问：各 Epic 进度？</text>
+    <text x="955" y="418" text-anchor="middle" font-size="11.5" fill="#1f2933">下达纠偏或停止指令</text>
+    <text x="955" y="440" text-anchor="middle" font-size="11.5" fill="#1f2933">同时照看多个并行流</text>
+    <text x="955" y="462" text-anchor="middle" font-size="11" fill="#52606d">退出后后台照常推进</text>
+
+    <rect x="892" y="482" width="126" height="26" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1"/>
+    <text x="955" y="499.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#6d28d9">hmz ai / /ai</text>
+  </g>
+</svg>

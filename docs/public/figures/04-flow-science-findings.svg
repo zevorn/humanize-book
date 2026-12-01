@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc">
+  <title id="title">Flow 科学三大实证对照面板图</title>
+  <desc id="desc">基于 Anthropic 性能优化基准的三组消融实验对照：面板 A 展示异构 Flame-Chase 相比单模型 Ralph 降至约 1,000 周期并减少 Token 与耗时；面板 B 展示 12 小时窗口内 Parallel FC Git/PR Lite 以实测门控合入下探至 985 周期；面板 C 展示渐进式目标相比固定大目标降至 1,000 周期且成本与耗时更低。</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1078" height="548" rx="16" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g class="sans">
+    <text x="36" y="44" font-size="22" font-weight="700" fill="#1f2933">Flow 科学三大实证：多样性、门控并行与渐进式目标</text>
+    <text x="36" y="68" font-size="13.5" fill="#52606d">Anthropic VLIW 性能优化基准消融实验 · 指标为时钟周期数（越低性能越优）</text>
+    <rect x="892" y="28" width="152" height="28" rx="14" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
+    <text x="968" y="47" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f766e">↓ 周期越低性能越优</text>
+  </g>
+
+  <!-- ==================== PANEL A: 多样性收益 ==================== -->
+  <g class="sans">
+    <rect x="36" y="92" width="324" height="390" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="54" y="108" width="144" height="26" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="126" y="125.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">面板 A · 多样性收益</text>
+    <text x="54" y="152" font-size="12" fill="#52606d">单模型循环 vs 异构模型交替接力</text>
+
+    <!-- Chart Grid (scale: 940..1080 -> y=332..192, 1px/cycle) -->
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="88" y1="212" x2="342" y2="212"/>
+      <line x1="88" y1="252" x2="342" y2="252"/>
+      <line x1="88" y1="292" x2="342" y2="292"/>
+    </g>
+    <line x1="88" y1="332" x2="342" y2="332" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="88" y1="186" x2="88" y2="332" stroke="#94a3b8" stroke-width="1.2"/>
+    <!-- Truncated axis mark -->
+    <path d="M 83 324 L 93 319 M 83 329 L 93 324" stroke="#64748b" stroke-width="1.2" fill="none"/>
+
+    <g font-size="10.5" fill="#64748b" text-anchor="end">
+      <text x="82" y="216">1,060</text>
+      <text x="82" y="256">1,020</text>
+      <text x="82" y="296">980</text>
+      <text x="82" y="335">940</text>
+    </g>
+    <text x="54" y="182" font-size="10.5" fill="#64748b">周期</text>
+
+    <!-- Bar A1: Ralph ~1,050 (range 1040-1060) -->
+    <rect x="114" y="222" width="76" height="110" rx="6" fill="#94a3b8"/>
+    <!-- Range whisker 1040 (y=232) to 1060 (y=212) -->
+    <line x1="152" y1="212" x2="152" y2="232" stroke="#1f2933" stroke-width="1.6"/>
+    <line x1="142" y1="212" x2="162" y2="212" stroke="#1f2933" stroke-width="1.6"/>
+    <line x1="142" y1="232" x2="162" y2="232" stroke="#1f2933" stroke-width="1.6"/>
+    <text x="152" y="203" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2933">~1,050</text>
+
+    <!-- Bar A2: Flame-Chase ~1,000 -->
+    <rect x="234" y="272" width="76" height="60" rx="6" fill="#0f766e"/>
+    <text x="272" y="263" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">~1,000</text>
+
+    <!-- Delta Pill -->
+    <rect x="201" y="218" width="142" height="24" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1"/>
+    <text x="272" y="234" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f766e">降 ~50 周期 · 省 Token</text>
+
+    <!-- X Labels -->
+    <text x="152" y="352" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2933">单模型 Ralph</text>
+    <text x="152" y="368" text-anchor="middle" font-size="11" fill="#52606d">约 1,040~1,060</text>
+    <text x="272" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">异构 Flame-Chase</text>
+    <text x="272" y="368" text-anchor="middle" font-size="11" fill="#52606d">多模型轮替接力</text>
+
+    <!-- Metrics Box A -->
+    <rect x="54" y="384" width="288" height="82" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="66" y="405" font-size="11" font-weight="600" fill="#64748b">方案</text>
+    <text x="242" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#64748b">输出 Token</text>
+    <text x="330" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#64748b">耗时</text>
+    <line x1="66" y1="413" x2="330" y2="413" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="66" y="432" font-size="12" fill="#1f2933">单模型 Ralph</text>
+    <text x="242" y="432" text-anchor="end" font-size="12" fill="#52606d">3.4~4.1M</text>
+    <text x="330" y="432" text-anchor="end" font-size="12" fill="#52606d">28~29h</text>
+    <line x1="66" y1="440" x2="330" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="66" y="458" font-size="12" font-weight="700" fill="#0f766e">Flame-Chase</text>
+    <text x="242" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#0f766e">2.7M</text>
+    <text x="330" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#0f766e">24h</text>
+  </g>
+
+  <!-- ==================== PANEL B: 协作模式 12h 窗口 ==================== -->
+  <g class="sans">
+    <rect x="378" y="92" width="324" height="390" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="396" y="108" width="186" height="26" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="489" y="125.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">面板 B · 协作模式（12h 窗口）</text>
+    <text x="396" y="152" font-size="12" fill="#52606d">报告互通并行 vs 实测门控 Git/PR 合入</text>
+
+    <!-- Chart Grid -->
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="430" y1="212" x2="684" y2="212"/>
+      <line x1="430" y1="252" x2="684" y2="252"/>
+      <line x1="430" y1="292" x2="684" y2="292"/>
+    </g>
+    <line x1="430" y1="332" x2="684" y2="332" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="430" y1="186" x2="430" y2="332" stroke="#94a3b8" stroke-width="1.2"/>
+    <path d="M 425 324 L 435 319 M 425 329 L 435 324" stroke="#64748b" stroke-width="1.2" fill="none"/>
+
+    <g font-size="10.5" fill="#64748b" text-anchor="end">
+      <text x="424" y="216">1,060</text>
+      <text x="424" y="256">1,020</text>
+      <text x="424" y="296">980</text>
+      <text x="424" y="335">940</text>
+    </g>
+    <text x="396" y="182" font-size="10.5" fill="#64748b">周期</text>
+
+    <!-- Bar B1: 单路 FC 1,012 (y=260, h=72) -->
+    <rect x="448" y="260" width="54" height="72" rx="6" fill="#94a3b8"/>
+    <text x="475" y="251" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2933">1,012</text>
+
+    <!-- Bar B2: 报告式并行 1,005 (y=267, h=65) -->
+    <rect x="530" y="267" width="54" height="65" rx="6" fill="#b45309"/>
+    <text x="557" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">1,005</text>
+    <rect x="520" y="220" width="74" height="22" rx="11" fill="#fffbeb" stroke="#b45309" stroke-width="1"/>
+    <text x="557" y="235" text-anchor="middle" font-size="11" font-weight="600" fill="#b45309">3×+ 消耗</text>
+
+    <!-- Bar B3: Parallel FC Git/PR Lite 985 (y=287, h=45) -->
+    <rect x="612" y="287" width="54" height="45" rx="6" fill="#2563eb"/>
+    <text x="639" y="278" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">985</text>
+    <rect x="602" y="242" width="74" height="22" rx="11" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+    <text x="639" y="257" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">实测门控</text>
+
+    <!-- X Labels -->
+    <text x="475" y="352" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">单路 FC</text>
+    <text x="475" y="368" text-anchor="middle" font-size="10.5" fill="#52606d">轮流接力</text>
+    <text x="557" y="352" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">报告式并行</text>
+    <text x="557" y="368" text-anchor="middle" font-size="10.5" fill="#52606d">文本互通</text>
+    <text x="639" y="352" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">Git/PR Lite</text>
+    <text x="639" y="368" text-anchor="middle" font-size="10.5" fill="#52606d">Parallel FC</text>
+
+    <!-- Metrics Box B -->
+    <rect x="396" y="384" width="288" height="82" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="408" y="405" font-size="11.5" fill="#1f2933">单路 FC</text>
+    <text x="582" y="405" text-anchor="end" font-size="11.5" fill="#52606d">1.5M Token</text>
+    <text x="672" y="405" text-anchor="end" font-size="11.5" fill="#52606d">1,012 周期</text>
+    <line x1="408" y1="414" x2="672" y2="414" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="408" y="433" font-size="11.5" font-weight="600" fill="#b45309">报告式并行</text>
+    <text x="582" y="433" text-anchor="end" font-size="11.5" font-weight="600" fill="#b45309">4.9M (3×+)</text>
+    <text x="672" y="433" text-anchor="end" font-size="11.5" fill="#b45309">1,005 周期</text>
+    <line x1="408" y1="441" x2="672" y2="441" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="408" y="459" font-size="11.5" font-weight="700" fill="#2563eb">Git/PR Lite</text>
+    <text x="582" y="459" text-anchor="end" font-size="11.5" font-weight="600" fill="#2563eb">实测提升方合入</text>
+    <text x="672" y="459" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563eb">985 周期</text>
+  </g>
+
+  <!-- ==================== PANEL C: 渐进式目标 ==================== -->
+  <g class="sans">
+    <rect x="720" y="92" width="324" height="390" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="738" y="108" width="144" height="26" rx="6" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="810" y="125.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c84b28">面板 C · 渐进式目标</text>
+    <text x="738" y="152" font-size="12" fill="#52606d">一步冲顶固定目标 vs 分阶段递增门槛</text>
+
+    <!-- Chart Grid -->
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="772" y1="212" x2="1026" y2="212"/>
+      <line x1="772" y1="252" x2="1026" y2="252"/>
+      <line x1="772" y1="292" x2="1026" y2="292"/>
+    </g>
+    <line x1="772" y1="332" x2="1026" y2="332" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="772" y1="186" x2="772" y2="332" stroke="#94a3b8" stroke-width="1.2"/>
+    <path d="M 767 324 L 777 319 M 767 329 L 777 324" stroke="#64748b" stroke-width="1.2" fill="none"/>
+
+    <g font-size="10.5" fill="#64748b" text-anchor="end">
+      <text x="766" y="216">1,060</text>
+      <text x="766" y="256">1,020</text>
+      <text x="766" y="296">980</text>
+      <text x="766" y="335">940</text>
+    </g>
+    <text x="738" y="182" font-size="10.5" fill="#64748b">周期</text>
+
+    <!-- Bar C1: 固定目标 1,060 (y=212, h=120) -->
+    <rect x="798" y="212" width="76" height="120" rx="6" fill="#94a3b8"/>
+    <text x="836" y="203" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2933">1,060</text>
+
+    <!-- Bar C2: 渐进目标 1,000 (y=272, h=60) -->
+    <rect x="918" y="272" width="76" height="60" rx="6" fill="#c84b28"/>
+    <text x="956" y="263" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c84b28">1,000</text>
+
+    <!-- Delta Pill -->
+    <rect x="894" y="218" width="124" height="24" rx="12" fill="#fef2ee" stroke="#c84b28" stroke-width="1"/>
+    <text x="956" y="234" text-anchor="middle" font-size="11.5" font-weight="600" fill="#c84b28">降 60 周期 · 省 $75</text>
+
+    <!-- X Labels -->
+    <text x="836" y="352" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2933">固定目标</text>
+    <text x="836" y="368" text-anchor="middle" font-size="11" fill="#52606d">直接冲 1,000</text>
+    <text x="956" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c84b28">渐进目标</text>
+    <text x="956" y="368" text-anchor="middle" font-size="11" fill="#52606d">1500→1300→…</text>
+
+    <!-- Metrics Box C -->
+    <rect x="738" y="384" width="288" height="82" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="750" y="405" font-size="11" font-weight="600" fill="#64748b">目标策略</text>
+    <text x="896" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#64748b">Token</text>
+    <text x="956" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#64748b">成本</text>
+    <text x="1014" y="405" text-anchor="end" font-size="11" font-weight="600" fill="#64748b">耗时</text>
+    <line x1="750" y1="413" x2="1014" y2="413" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="750" y="432" font-size="12" fill="#1f2933">固定目标</text>
+    <text x="896" y="432" text-anchor="end" font-size="12" fill="#52606d">3.45M</text>
+    <text x="956" y="432" text-anchor="end" font-size="12" fill="#52606d">$400</text>
+    <text x="1014" y="432" text-anchor="end" font-size="12" fill="#52606d">28.7h</text>
+    <line x1="750" y1="440" x2="1014" y2="440" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="750" y="458" font-size="12" font-weight="700" fill="#c84b28">渐进目标</text>
+    <text x="896" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#c84b28">2.3M</text>
+    <text x="956" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#c84b28">$325</text>
+    <text x="1014" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#c84b28">24h</text>
+  </g>
+
+  <!-- Bottom Synthesis Strip -->
+  <g class="sans">
+    <rect x="36" y="496" width="1008" height="36" rx="8" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="540" y="519" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2933">实证规律：异构交替打破单模型盲区，指标门控 PR 让多路探索真正叠加，分阶段目标防止中途放弃有效改进。</text>
+  </g>
+</svg>
