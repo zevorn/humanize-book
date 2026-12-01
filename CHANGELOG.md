@@ -1,6 +1,6 @@
 # 更新日志（Changelog）
 
-本文件按大版本与阶段性迭代记录《Humanize Book》的每次结构调整、新增内容、术语校准与精简淘汰事项。按照[序言](docs/chapters/00-preface.md)的约定，全书预计每两个月左右迭代更新一轮，每次发布的独立变更均单独记为一节。
+本文件按大版本与阶段性迭代记录《Humanize Book》的每次结构调整、新增内容、术语校准与精简淘汰事项。按照[写在前面](docs/chapters/00-preface.md)的约定，全书预计每两个月左右迭代更新一轮，每次发布的独立变更均单独记为一节。
 
 ---
 
@@ -10,8 +10,8 @@
 
 ### 新增内容
 - **双轨电子书站点架构**：引入 `VitePress` 与 `vitepress-plugin-mermaid`，配置左侧分章导航、右侧目录大纲、本地全文搜索、深浅色外观切换与 GitHub Pages 自动构建工作流（`.github/workflows/deploy-docs.yml`）。
-- **正文扩展至序言 + 九章 + 双附录**：
-  - [序言｜从单次对话走向 Agent Flow](docs/chapters/00-preface.md)：阐明项目规模放大后单次 Prompt 对话的四重制约、走向 Agent Flow 的目标与两月迭代精简原则。
+- **正文扩展至写在前面 + 九章 + 双附录**：
+  - [写在前面｜从单次对话走向 Agent Flow](docs/chapters/00-preface.md)：阐明项目规模放大后单次 Prompt 对话的四重制约、走向 Agent Flow 的目标与两月迭代精简原则。
   - [第三章｜Humanize 2.0：统一 Agent Flow 运行时与实战](docs/chapters/03-humanize-2-runtime.md)：完整拆解 `humanfia/humanize`（`hmz`）三层架构、核心词表（`Flow`、`Flowverse`、`Epic`、`Nous`、`Daemon`、`Outworlder`、`Ai-chan`）、从 118 个胶水文件压缩至 7 个文件的减法实践、13 款原生 CLI 五步实战代码与四大前沿领域实绩（含 `QDA`）。
   - [第四章｜Flow 科学：Agent 的管理学与五大实证规律](docs/chapters/04-flow-science.md)：补充任务六类数学归约、六大消融维度与五大实证规律（四基准消融、异构多样性、Git/PR 实测门控并行、渐进目标与 `fixed_interrupt`、6 款模型长程思考预算缩水 29.8% 到 45.0%）。
   - [第五章｜把 Human 接回 Loop](docs/chapters/05-human-in-the-loop.md)：将既有 `Coach Mode`、`Monitor Loop`、`Arch / PM / Audit` 与 Humanize 2.0 原生原语 `Outworlder`（附真实异步 Python 示例）和 `Ai-chan` 衔接成完整演进脉络。

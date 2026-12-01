@@ -110,7 +110,7 @@ export default withMermaid(
             '/chapters/': [
               {
                 items: [
-                  { text: '序言', link: '/chapters/00-preface' },
+                  { text: '写在前面', link: '/chapters/00-preface' },
                   { text: 'Humanize 1 与双范式', link: '/chapters/01-humanize-1' },
                   { text: '通往 2.0 的减法', link: '/chapters/02-road-to-runtime' },
                   { text: 'Humanize 2.0 运行时', link: '/chapters/03-humanize-2-runtime' },
@@ -125,7 +125,7 @@ export default withMermaid(
               {
                 text: '延伸与归档',
                 items: [
-                  { text: '社区故事（26 篇）', link: '/stories/' },
+                  { text: '社区故事', link: '/stories/' },
                   { text: '论文与仓库索引', link: '/appendix/a-resources' },
                   { text: '史料核查与勘误', link: '/appendix/b-errata-and-archive' },
                   { text: '更新日志', link: '/changelog' },
@@ -144,14 +144,14 @@ export default withMermaid(
               {
                 text: '返回主线',
                 items: [
-                  { text: '正文（序言）', link: '/chapters/00-preface' },
+                  { text: '正文（写在前面）', link: '/chapters/00-preface' },
                   { text: '社区故事', link: '/stories/' },
                 ],
               },
             ],
             '/stories/': [
               {
-                text: '社区故事（26 篇）',
+                text: '社区故事',
                 items: [{ text: '故事总览｜Humanize 社群纪事', link: '/stories/' }],
               },
               {
@@ -270,7 +270,7 @@ export default withMermaid(
               {
                 text: 'Archive & Reference',
                 items: [
-                  { text: 'Community Stories (26)', link: '/en/stories/' },
+                  { text: 'Community Stories', link: '/en/stories/' },
                   { text: 'Papers & Repo Index', link: '/en/appendix/a-resources' },
                   { text: 'Sources & Errata', link: '/en/appendix/b-errata-and-archive' },
                   { text: 'Changelog', link: '/en/changelog' },
@@ -296,7 +296,7 @@ export default withMermaid(
             ],
             '/en/stories/': [
               {
-                text: 'Community Stories (26)',
+                text: 'Community Stories',
                 items: [{ text: 'Stories Overview', link: '/en/stories/' }],
               },
               {
