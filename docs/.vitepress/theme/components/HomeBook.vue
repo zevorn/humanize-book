@@ -1,7 +1,36 @@
 <script setup lang="ts">
-import { withBase } from 'vitepress'
+import { useData, withBase } from 'vitepress'
+import { computed } from 'vue'
+
+const { lang } = useData()
+const isEn = computed(() => lang.value.startsWith('en'))
+
+const copy = computed(() =>
+  isEn.value
+    ? {
+        tagline:
+          'An engineering chronicle from single loops to unified Agent Flow runtimes, Flow Science, and large-scale collaboration infrastructure.',
+        read: 'Start Reading',
+        readHref: '/en/chapters/00-preface',
+        stories: 'Community Stories (26)',
+        storiesHref: '/en/stories/',
+        star: 'Star on GitHub',
+        website: 'Humanize Website',
+      }
+    : {
+        tagline:
+          '从单一循环到统一 Agent Flow 运行时、Flow 科学与大规模协作基础设施的一线工程实录。',
+        read: '开始阅读',
+        readHref: '/chapters/00-preface',
+        stories: '社区故事（26 篇）',
+        storiesHref: '/stories/',
+        star: '点亮 Star',
+        website: 'Humanize 官网',
+      },
+)
 
 const ARROW = 'M2.5 8h10M8.5 4l4 4-4 4'
+const STAR = 'M8 1.6l1.95 3.95 4.35.63-3.15 3.07.74 4.34L8 11.54l-3.89 2.05.74-4.34L1.7 6.18l4.35-.63L8 1.6Z'
 const OUT = 'M4.5 11.5l7-7M6 4.5h5.5V10'
 </script>
 
@@ -17,27 +46,32 @@ const OUT = 'M4.5 11.5l7-7M6 4.5h5.5V10'
           </svg>
           Humanize Book
         </h1>
-        <p class="hm-banner">从单一循环到统一 Agent Flow 运行时、Flow 科学与大规模协作基础设施的一线工程实录。</p>
+        <p class="hm-banner">{{ copy.tagline }}</p>
 
         <div class="hm-get">
-          <a class="hm-btn go" :href="withBase('/chapters/00-preface')">
-            开始阅读
+          <a class="hm-btn go" :href="withBase(copy.readHref)">
+            {{ copy.read }}
             <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="ARROW" /></svg>
           </a>
-          <a class="hm-btn" :href="withBase('/stories/')">
-            社区故事（26 篇）
+          <a class="hm-btn" :href="withBase(copy.storiesHref)">
+            {{ copy.stories }}
             <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="ARROW" /></svg>
           </a>
-          <a class="hm-btn" :href="withBase('/appendix/a-resources')">
-            附录与资源
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="ARROW" /></svg>
+          <a
+            class="hm-btn"
+            href="https://github.com/zevorn/humanize-book"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="STAR" /></svg>
+            {{ copy.star }}
           </a>
         </div>
 
         <ul class="hm-out">
           <li>
             <a href="https://humanfia.ai/humanize/" target="_blank" rel="noreferrer">
-              Humanize 官网
+              {{ copy.website }}
               <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="OUT" /></svg>
             </a>
           </li>
