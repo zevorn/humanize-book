@@ -1,4 +1,4 @@
-# 第五章｜把 Human 接回 Loop：从 Human Harness 到 Outworlder 与 Ai-chan
+# 第五章｜把 Human 接回 Loop
 
 当 Flame-Chase、并发 Worktree 再加上长程模型把代码产出速度拉高十倍甚至上百倍之后，几乎所有重度使用 Agent 写代码的开发者，在 2026 年春夏都陆续遇到了同一个问题：Agent 还在不停往前跑，但真正要对架构和线上事故负责的 Human，反而先掉出了循环。
 

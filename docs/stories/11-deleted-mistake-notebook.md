@@ -7,7 +7,7 @@
   <span class="story-tag">#探索剪枝</span>
   <div class="story-meta-links">
 
-关联正篇：[第四章](/chapters/04-flow-science)
+关联章节：[第四章](/chapters/04-flow-science)
 
   </div>
 </div>

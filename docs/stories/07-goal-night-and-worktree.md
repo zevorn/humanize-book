@@ -7,7 +7,7 @@
   <span class="story-tag">#约束求解</span>
   <div class="story-meta-links">
 
-关联正篇：[第二章](/chapters/02-road-to-runtime)
+关联章节：[第二章](/chapters/02-road-to-runtime)
 
   </div>
 </div>

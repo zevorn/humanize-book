@@ -7,7 +7,7 @@
   <span class="story-tag">#权限隔离</span>
   <div class="story-meta-links">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
   </div>
 </div>

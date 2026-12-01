@@ -1,10 +1,10 @@
 # 附录 A｜论文、仓库与实践资源索引
 
-正篇和[社区故事集](/stories/)里提到的一手仓库、论文、演讲与社区工具，我都逐条核对到 2026 年 12 月 1 日，直接按入口列在下面。
+正文和[社区故事](/stories/)里提到的一手仓库、论文、演讲与社区工具，我都逐条核对到 2026 年 12 月 1 日，直接按入口列在下面。
 
 ## 一、官方仓库与文档入口
 
-| 仓库 / 入口 | 开源协议 / 状态 | 核心定位与关键事实 | 关联正篇与故事 |
+| 仓库 / 入口 | 开源协议 / 状态 | 核心定位与关键事实 | 关联章节与故事 |
 | --- | --- | --- | --- |
 | [`humanfia/humanize`](https://github.com/humanfia/humanize) | Apache-2.0 · 活跃 | Humanize 2.0 统一 Agent Flow 运行时（`hmz` CLI、守护进程、Humanize Desktop 与 Web UI），2026-07-24 建仓，支持 13 款原生 CLI 与 `Outworlder`、`Ai-chan`、`Exomyth`、`CogAnchor`、`Fence` 沙箱；运行时本体不捆绑任何 Flow。 | [第三章](/chapters/03-humanize-2-runtime) · [第五章](/chapters/05-human-in-the-loop) · [第六章](/chapters/06-humanize-next) |
 | [`humanfia/flowverse`](https://github.com/humanfia/flowverse) | Apache-2.0 · 活跃 | 官方与社区 Flow 清单索引库（2026-08-12 建仓），按 SemVer 与精确 Git `commit` 锁定 `flow.yaml` 版本，收录基础循环、Humanize 1 三阶段、Flame-Chase 变体与元工作流。 | [第三章](/chapters/03-humanize-2-runtime) |
@@ -73,5 +73,5 @@
 | **`Pi` 与 `Oh My Pi`** | [`earendil-works/pi`](https://github.com/earendil-works/pi) · [`can1357/oh-my-pi`](https://github.com/can1357/oh-my-pi) | Mario Zechner 的轻量 Agent 核心工具包，以及在其上扩展的终端编程 Agent（OMP）。 | 2026 年 6 月 `oh-my-humanize` 的起点，也是[故事 13](/stories/13-lobster-and-bare-pi)与[故事 16](/stories/16-starship-and-fill-in-blank)中极简“裸 Pi”实验的载体。 |
 
 ::: info 访问提示
-微信公众号（`mp.weixin.qq.com`）与知乎专栏链接在自动化抓取或部分网络环境下可能触发访问验证，需要在常规浏览器中手动打开阅读。全书正篇引用的工程指标、架构语义与竞赛排名，均已通过公开 GitHub 仓库、Pull Request 与 arXiv 预印本交叉核验。
+微信公众号（`mp.weixin.qq.com`）与知乎专栏链接在自动化抓取或部分网络环境下可能触发访问验证，需要在常规浏览器中手动打开阅读。全书正文引用的工程指标、架构语义与竞赛排名，均已通过公开 GitHub 仓库、Pull Request 与 arXiv 预印本交叉核验。
 :::

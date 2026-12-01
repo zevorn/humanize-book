@@ -1,4 +1,4 @@
-# 序言｜从单次对话走向 Agent Flow
+# 序言｜走向 Agent Flow
 
 现有的 Agent 工具在进行 Coding 和处理个人事务场景中，已经展现出了很不错的工程能力和一定的审美水准。然而，在面对项目规模不断扩大，业务场景日趋复杂的情况下，单纯依靠 Human 编写 Prompt 与 Agent 进行对话，或在单个 Session 内通过 Human in the Loop 进行短周期迭代，已经很难满足大规模工业级软件开发的实际需求。
 
@@ -22,11 +22,19 @@
 
 每一轮更新都会刻意控制篇幅，及时精简并淘汰已经过时或无需再耗费注意力的内容，力求把社区最新的观察、Agent 使用方法论、面向核心目标的解决方案，连同最新研究特性与一线实践成果，完整清晰地呈现给大家。
 
+## 本书的行文风格
+
+全书暂时按照线性时间序进行讲述。后面随着记录的内容越来越多，我会对已有内容做进一步压缩，提炼真正重要的部分，并及时剔除已经过时的内容。
+
+另外，为了保护隐私，本书会对社区记录里的人名进行匿名化或隐去，但会在公开信息有效范围内保留 Humanize 相关核心作者的真实姓名。
+
+同时，为了能够流畅推进全书章节的叙事，正文中会以思皓（Humanize 作者）一些比较有意思或重要的讨论作为引子，借此引出各阶段的关键内容。
+
 ## 阅读导览
 
 全书分为相互呼应的两条阅读线索：
 
-- **技术正篇（[第一章](/chapters/01-humanize-1)至[第九章](/chapters/09-economics-infra-and-topologies)）**：沿着 `Humanize 1` 双范式、通往 `2.0` 的架构减法、`Humanize 2.0` 统一运行时与实战、`Flow 科学` 五大实证规律、把 Human 接回 Loop（`Coach Mode` → `Outworlder` / `Ai-chan`）、`Humanize NEXT` 大规模基础设施、多模型分化与异构分工、编程范式转向与上下文治理及形式化门禁，以及算力经济学、基础设施演进与多 Agent 拓扑依次展开；论文、仓库与史料勘误集中收录在[附录 A](/appendix/a-resources)与[附录 B](/appendix/b-errata-and-archive)。
-- **[社区故事集](/stories/)（26 篇关键节点纪事，分五辑）**：将 2026 年 3 月至 12 月间社群里的真实实验、争论、翻车与高光改写为每篇约三分钟可读完的独立小故事，并与正篇章节双向互链。
+- **正文（[第一章](/chapters/01-humanize-1)至[第九章](/chapters/09-economics-infra-and-topologies)）**：沿着 `Humanize 1` 双范式、通往 `2.0` 的架构减法、`Humanize 2.0` 运行时、`Flow 科学`、把 Human 接回 Loop（`Coach Mode` → `Outworlder` / `Ai-chan`）、`Humanize NEXT`、多模型分化与分工、范式与上下文治理及形式化门禁，以及算力经济学、基础设施演进与多 Agent 拓扑依次展开；论文、仓库与史料勘误集中收录在[附录 A](/appendix/a-resources)与[附录 B](/appendix/b-errata-and-archive)。
+- **[社区故事](/stories/)（26 篇关键节点纪事，分五辑）**：将 2026 年 3 月至 12 月间社群里的真实实验、争论、翻车与高光改写为每篇约三分钟可读完的独立小故事，并与各章节双向互链。
 
-接下来进入[第一章｜Humanize 1：从 Vibe Coding 到双范式演进 →](/chapters/01-humanize-1)。
+接下来进入[第一章｜Humanize 1 与双范式 →](/chapters/01-humanize-1)。

@@ -1,4 +1,4 @@
-# 第一章｜Humanize 1：从 Vibe Coding 到双范式演进
+# 第一章｜Humanize 1 与双范式
 
 2026 年初，当大家聊起编程的时候，嘴边挂着的都是 Vibe Coding。它的典型特点是：Human 提出需求，然后让 Agent 来编写代码。
 

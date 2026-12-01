@@ -7,7 +7,7 @@
   <span class="story-tag">#Harness回归</span>
   <div class="story-meta-links">
 
-关联正篇：[第二章](/chapters/02-road-to-runtime) · [第五章](/chapters/05-human-in-the-loop)
+关联章节：[第二章](/chapters/02-road-to-runtime) · [第五章](/chapters/05-human-in-the-loop)
 
   </div>
 </div>

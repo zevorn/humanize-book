@@ -9,7 +9,7 @@
 
 <div class="story-meta-links">
 
-关联正篇：[第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 

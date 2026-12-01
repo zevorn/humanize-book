@@ -1,17 +1,20 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
+const base = process.env.DOCS_BASE ?? '/humanize-book/'
+
 export default withMermaid(
   defineConfig({
     lang: 'zh-CN',
     title: 'Humanize Book',
     description: '从单一循环到统一 Agent Flow 运行时、Flow 科学与大规模协作基础设施的一线工程实录',
-    base: process.env.DOCS_BASE ?? '/humanize-book/',
+    base,
     cleanUrls: true,
     lastUpdated: true,
 
     head: [
-      ['meta', { name: 'theme-color', content: '#d95d39' }],
+      ['link', { rel: 'icon', href: `${base}favicon.svg`, type: 'image/svg+xml' }],
+      ['meta', { name: 'theme-color', content: '#141a1f' }],
       ['meta', { property: 'og:title', content: 'Humanize Book' }],
       [
         'meta',
@@ -61,12 +64,12 @@ export default withMermaid(
 
       nav: [
         { text: '首页', link: '/' },
-        { text: '技术正篇', link: '/chapters/00-preface', activeMatch: '^/chapters/' },
-        { text: '社区故事集', link: '/stories/', activeMatch: '^/stories/' },
-        { text: '附录与资源', link: '/appendix/a-resources', activeMatch: '^/appendix/' },
+        { text: '正文', link: '/chapters/00-preface', activeMatch: '^/chapters/' },
+        { text: '社区故事', link: '/stories/', activeMatch: '^/stories/' },
+        { text: '附录', link: '/appendix/a-resources', activeMatch: '^/appendix/' },
         { text: '更新日志', link: '/changelog' },
         {
-          text: '生态入口',
+          text: '生态',
           items: [
             { text: 'Humanize 2.0 (hmz)', link: 'https://github.com/humanfia/humanize' },
             { text: 'Flowverse 索引', link: 'https://github.com/humanfia/flowverse' },
@@ -79,27 +82,27 @@ export default withMermaid(
       sidebar: {
         '/chapters/': [
           {
-            text: '技术正篇',
+            text: '正文',
             items: [
-              { text: '序言｜从单次对话走向 Agent Flow', link: '/chapters/00-preface' },
-              { text: '第一章｜Humanize 1：双范式演进', link: '/chapters/01-humanize-1' },
-              { text: '第二章｜通往 2.0 的弯路与减法', link: '/chapters/02-road-to-runtime' },
-              { text: '第三章｜Humanize 2.0：统一运行时与实战', link: '/chapters/03-humanize-2-runtime' },
-              { text: '第四章｜Flow 科学：五大实证规律', link: '/chapters/04-flow-science' },
-              { text: '第五章｜把 Human 接回 Loop：Outworlder 与 Ai-chan', link: '/chapters/05-human-in-the-loop' },
-              { text: '第六章｜Humanize NEXT：大规模基础设施', link: '/chapters/06-humanize-next' },
-              { text: '第七章｜多模型分化与异构分工', link: '/chapters/07-model-differentiation' },
-              { text: '第八章｜范式转向、上下文与形式化门禁', link: '/chapters/08-paradigm-context-and-formal-gates' },
-              { text: '第九章｜算力经济学、基础设施与多 Agent 拓扑', link: '/chapters/09-economics-infra-and-topologies' },
+              { text: '序言｜走向 Agent Flow', link: '/chapters/00-preface' },
+              { text: '第一章｜Humanize 1 与双范式', link: '/chapters/01-humanize-1' },
+              { text: '第二章｜通往 2.0 的减法', link: '/chapters/02-road-to-runtime' },
+              { text: '第三章｜Humanize 2.0 运行时', link: '/chapters/03-humanize-2-runtime' },
+              { text: '第四章｜Flow 科学', link: '/chapters/04-flow-science' },
+              { text: '第五章｜把 Human 接回 Loop', link: '/chapters/05-human-in-the-loop' },
+              { text: '第六章｜Humanize NEXT', link: '/chapters/06-humanize-next' },
+              { text: '第七章｜多模型分化与分工', link: '/chapters/07-model-differentiation' },
+              { text: '第八章｜范式、上下文与形式化', link: '/chapters/08-paradigm-context-and-formal-gates' },
+              { text: '第九章｜算力、基建与多 Agent 拓扑', link: '/chapters/09-economics-infra-and-topologies' },
             ],
           },
           {
             text: '延伸与归档',
             items: [
-              { text: '社区故事集（26 篇）', link: '/stories/' },
-              { text: '附录 A｜论文、仓库与资源索引', link: '/appendix/a-resources' },
-              { text: '附录 B｜史料核查与版本勘误', link: '/appendix/b-errata-and-archive' },
-              { text: '更新日志｜大版本变更记录', link: '/changelog' },
+              { text: '社区故事（26 篇）', link: '/stories/' },
+              { text: '附录 A｜论文与仓库索引', link: '/appendix/a-resources' },
+              { text: '附录 B｜史料核查与勘误', link: '/appendix/b-errata-and-archive' },
+              { text: '更新日志', link: '/changelog' },
             ],
           },
         ],
@@ -108,23 +111,23 @@ export default withMermaid(
           {
             text: '附录与归档',
             items: [
-              { text: '附录 A｜论文、仓库与资源索引', link: '/appendix/a-resources' },
-              { text: '附录 B｜史料核查与版本勘误', link: '/appendix/b-errata-and-archive' },
-              { text: '更新日志｜大版本变更记录', link: '/changelog' },
+              { text: '附录 A｜论文与仓库索引', link: '/appendix/a-resources' },
+              { text: '附录 B｜史料核查与勘误', link: '/appendix/b-errata-and-archive' },
+              { text: '更新日志', link: '/changelog' },
             ],
           },
           {
             text: '返回主线',
             items: [
-              { text: '技术正篇（序言）', link: '/chapters/00-preface' },
-              { text: '社区故事集', link: '/stories/' },
+              { text: '正文（序言）', link: '/chapters/00-preface' },
+              { text: '社区故事', link: '/stories/' },
             ],
           },
         ],
 
         '/stories/': [
           {
-            text: '社区故事集（26 篇）',
+            text: '社区故事（26 篇）',
             items: [{ text: '故事总览｜Humanize 社群纪事', link: '/stories/' }],
           },
           {

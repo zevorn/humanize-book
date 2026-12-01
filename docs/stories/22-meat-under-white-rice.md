@@ -7,7 +7,7 @@
   <span class="story-tag">#酒香巷子深</span>
   <div class="story-meta-links">
 
-关联正篇：[第三章](/chapters/03-humanize-2-runtime) · [第九章](/chapters/09-economics-infra-and-topologies)
+关联章节：[第三章](/chapters/03-humanize-2-runtime) · [第九章](/chapters/09-economics-infra-and-topologies)
 
   </div>
 </div>
