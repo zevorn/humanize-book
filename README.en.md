@@ -27,7 +27,7 @@
 </div>
 
 > [!NOTE]
-> *Humanize Book* documents community discussions, technical evolution, hands-on engineering practice, and research reflections around the **Humanize** ecosystem, updated roughly every two months while continuously pruning outdated material. Maintained in both Chinese and English, the book pairs 20 standalone English SVG diagrams with 26 community stories.
+> *Humanize Book* documents community discussions, technical evolution, hands-on engineering practice, and research reflections around the **Humanize** ecosystem, updated roughly every two months while continuously pruning outdated material.
 
 ## Core Topics
 
