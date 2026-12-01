@@ -1,7 +1,7 @@
 # Humanize Book 编辑材料
 
 这里存放《Humanize Book》正文之外的时间线、史料核查、参考资料卡和检索工具。
-根目录 [README](../README.md) 是小册子正文入口。
+根目录 [README](../README.md) 是全书封面与导航入口，技术正篇与社区故事集位于 [`docs/`](../docs/)。
 
 ## 目录结构
 

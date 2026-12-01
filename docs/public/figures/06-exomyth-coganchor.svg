@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="616" viewBox="0 0 1080 616" role="img" aria-labelledby="title desc">
+  <title id="title">Exomyth 四层火焰图与 CogAnchor 跨环境迁移双面板图</title>
+  <desc id="desc">上半面板展示 Exomyth 四层跨层时间轴：EPIC 到 SESSION（Builder 与 Reviewer）到 LANE（思考、Bash、Edit）再到 SPAN（pytest -q 与 bench.py 真实子进程），流畅渲染 50,000 span，一键定位空转与阻塞。下半面板展示 CogAnchor 透明远程执行：本地或云端 Harness 经 CogAnchor Hook 映射并在多核大机编译构建与 FPGA 开发板或内网机实测验证两台远程 CogAnchor Worker 之间实现同一 Session 无缝往返。</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+    <marker id="arrBlue" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="arrRed" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#c84b28"/>
+    </marker>
+    <marker id="arrTeal" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#0f766e"/>
+    </marker>
+    <marker id="arrAmber" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#b45309"/>
+    </marker>
+    <marker id="arrPurple" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1078" height="614" rx="16" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g class="sans">
+    <text x="36" y="42" font-size="22" font-weight="700" fill="#1f2933">Exomyth 四层时间轴与 CogAnchor 跨环境透明执行</text>
+    <text x="36" y="65" font-size="13.5" fill="#52606d">全链路可观测火焰图与远程执行解耦：先看见瓶颈在哪里，再让同一会话在异构机器间无缝往返</text>
+  </g>
+
+  <!-- ==================== UPPER PANEL: EXOMYTH ==================== -->
+  <g class="sans">
+    <rect x="36" y="84" width="1008" height="256" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <!-- Panel Header -->
+    <rect x="52" y="98" width="214" height="26" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="159" y="115.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">面板 A · Exomyth 四层时间轴</text>
+
+    <rect x="646" y="98" width="382" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.1"/>
+    <text x="837" y="115.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">流畅渲染 50,000 span · 一键定位空转与阻塞</text>
+
+    <!-- Time Ruler (x=172..1026, w=854) -->
+    <line x1="172" y1="142" x2="1026" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+    <g font-size="10.5" fill="#64748b" class="mono">
+      <text x="172" y="137">00:00</text>
+      <text x="343" y="137" text-anchor="middle">02:00</text>
+      <text x="514" y="137" text-anchor="middle">04:00</text>
+      <text x="685" y="137" text-anchor="middle">06:00</text>
+      <text x="856" y="137" text-anchor="middle">08:00</text>
+      <text x="1026" y="137" text-anchor="end">10:00</text>
+    </g>
+    <g stroke="#f1f5f9" stroke-width="1">
+      <line x1="343" y1="143" x2="343" y2="314"/>
+      <line x1="514" y1="143" x2="514" y2="314"/>
+      <line x1="685" y1="143" x2="685" y2="314"/>
+      <line x1="856" y1="143" x2="856" y2="314"/>
+    </g>
+
+    <!-- Layer 1: EPIC -->
+    <rect x="52" y="152" width="108" height="32" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="64" y="172" class="mono" font-size="11.5" font-weight="700" fill="#2563eb">EPIC</text>
+    <text x="150" y="172" text-anchor="end" font-size="10.5" fill="#52606d">顶层流</text>
+    <rect x="172" y="152" width="854" height="32" rx="6" fill="#2563eb"/>
+    <text x="188" y="172.5" font-size="12.5" font-weight="600" fill="#ffffff">epic: flame-chase-kernel · 顶层 Flow 调度与全周期时间轴</text>
+
+    <!-- Layer 2: SESSION -->
+    <rect x="52" y="192" width="108" height="32" rx="6" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="64" y="212" class="mono" font-size="11" font-weight="700" fill="#c84b28">SESSION</text>
+    <text x="150" y="212" text-anchor="end" font-size="10.5" fill="#52606d">会话</text>
+
+    <rect x="172" y="192" width="356" height="32" rx="6" fill="#c84b28"/>
+    <text x="350" y="212.5" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">Builder Session · Claude Code（实现与调优）</text>
+
+    <rect x="540" y="192" width="234" height="32" rx="6" fill="#6d28d9"/>
+    <text x="657" y="212.5" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">Reviewer Session · Codex（审查）</text>
+
+    <rect x="786" y="192" width="240" height="32" rx="6" fill="#c84b28"/>
+    <text x="906" y="212.5" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">Builder Session · 修补与回归</text>
+
+    <!-- Layer 3: LANE -->
+    <rect x="52" y="232" width="108" height="32" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="64" y="252" class="mono" font-size="11.5" font-weight="700" fill="#0f766e">LANE</text>
+    <text x="150" y="252" text-anchor="end" font-size="10.5" fill="#52606d">动作</text>
+
+    <!-- Builder 1 Lanes -->
+    <rect x="172" y="232" width="68" height="32" rx="5" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+    <text x="206" y="252" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6d28d9">思考</text>
+
+    <rect x="244" y="232" width="76" height="32" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+    <text x="282" y="252" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#2563eb">Edit</text>
+
+    <rect x="324" y="232" width="156" height="32" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4"/>
+    <text x="402" y="252" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0f766e">Bash</text>
+
+    <rect x="484" y="232" width="44" height="32" rx="5" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+    <text x="506" y="252" text-anchor="middle" font-size="11" font-weight="600" fill="#6d28d9">思考</text>
+
+    <!-- Reviewer Lanes -->
+    <rect x="540" y="232" width="76" height="32" rx="5" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+    <text x="578" y="252" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6d28d9">思考</text>
+
+    <rect x="620" y="232" width="90" height="32" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4"/>
+    <text x="665" y="252" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0f766e">Bash</text>
+
+    <rect x="714" y="232" width="60" height="32" rx="5" fill="#fffbeb" stroke="#b45309" stroke-width="1.4" stroke-dasharray="4 2"/>
+    <text x="744" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">空转</text>
+
+    <!-- Builder 2 Lanes -->
+    <rect x="786" y="232" width="70" height="32" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+    <text x="821" y="252" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#2563eb">Edit</text>
+
+    <rect x="860" y="232" width="114" height="32" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4"/>
+    <text x="917" y="252" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0f766e">Bash</text>
+
+    <rect x="978" y="232" width="48" height="32" rx="5" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+    <text x="1002" y="252" text-anchor="middle" font-size="11" font-weight="600" fill="#6d28d9">思考</text>
+
+    <!-- Layer 4: SPAN -->
+    <rect x="52" y="272" width="108" height="32" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+    <text x="64" y="292" class="mono" font-size="11.5" font-weight="700" fill="#b45309">SPAN</text>
+    <text x="150" y="292" text-anchor="end" font-size="10.5" fill="#52606d">子进程</text>
+
+    <!-- Real Subprocess Spans aligned under Bash -->
+    <rect x="324" y="272" width="76" height="32" rx="5" fill="#0f766e"/>
+    <text x="362" y="292" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ffffff">pytest -q</text>
+
+    <rect x="404" y="272" width="76" height="32" rx="5" fill="#b45309"/>
+    <text x="442" y="292" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ffffff">bench.py</text>
+
+    <rect x="620" y="272" width="90" height="32" rx="5" fill="#0f766e"/>
+    <text x="665" y="292" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ffffff">pytest -q</text>
+
+    <!-- Idle Bottleneck Callout right under 空转 -->
+    <line x1="744" y1="265" x2="744" y2="275" stroke="#b45309" stroke-width="1.4" stroke-dasharray="2 2"/>
+    <rect x="722" y="276" width="124" height="26" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+    <text x="784" y="293" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">定位阻塞 / 空转段</text>
+
+    <rect x="860" y="272" width="114" height="32" rx="5" fill="#b45309"/>
+    <text x="917" y="292" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ffffff">bench.py</text>
+
+    <!-- Footer caption -->
+    <text x="52" y="328" font-size="11.5" fill="#52606d">支持缩放、平移与按名检索 · 顶层调度、模型推理、工具调用与真实 OS 子进程在同一根时间轴展开</text>
+  </g>
+
+  <!-- ==================== LOWER PANEL: COGANCHOR ==================== -->
+  <g class="sans">
+    <rect x="36" y="356" width="1008" height="244" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <!-- Panel Header -->
+    <rect x="52" y="370" width="228" height="26" rx="6" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="166" y="387.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c84b28">面板 B · CogAnchor 透明远程执行</text>
+
+    <rect x="662" y="370" width="366" height="26" rx="13" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.1"/>
+    <text x="845" y="387.5" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9">同一 Session 跨环境无缝往返 · 解耦 Harness 与执行机</text>
+
+    <!-- Left Box: Local/Cloud Harness -->
+    <rect x="52" y="416" width="204" height="132" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+    <text x="154" y="438" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">本地 / 云端宿主机</text>
+    <text x="154" y="460" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">Harness (Agent CLI)</text>
+    <text x="154" y="479" text-anchor="middle" class="mono" font-size="11" fill="#2563eb">claude / codex / opencode</text>
+    <rect x="66" y="492" width="176" height="44" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="154" y="510" text-anchor="middle" font-size="11.5" fill="#1f2933">保持同一 Session 上下文</text>
+    <text x="154" y="527" text-anchor="middle" font-size="11" fill="#52606d">感知如同坐在目标机本机调试</text>
+
+    <!-- Bidirectional Arrows: Harness <-> Hook -->
+    <line x1="256" y1="466" x2="306" y2="466" stroke="#2563eb" stroke-width="2" marker-end="url(#arrBlue)"/>
+    <text x="281" y="457" text-anchor="middle" font-size="11" font-weight="600" fill="#2563eb">行为</text>
+    <line x1="310" y1="504" x2="260" y2="504" stroke="#c84b28" stroke-width="2" marker-end="url(#arrRed)"/>
+    <text x="285" y="522" text-anchor="middle" font-size="11" font-weight="600" fill="#c84b28">观测</text>
+
+    <!-- Middle Box: CogAnchor Hook -->
+    <rect x="310" y="416" width="184" height="132" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.8"/>
+    <text x="402" y="438" text-anchor="middle" font-size="11" font-weight="600" fill="#c84b28">环境抽象接管层</text>
+    <text x="402" y="460" text-anchor="middle" font-size="15" font-weight="700" fill="#c84b28">CogAnchor Hook</text>
+    <line x1="326" y1="474" x2="478" y2="474" stroke="#f4b8a6" stroke-width="1"/>
+    <text x="402" y="494" text-anchor="middle" font-size="11.5" fill="#1f2933">拦截命令与文件系统操作</text>
+    <text x="402" y="514" text-anchor="middle" font-size="11.5" fill="#1f2933">透明转发并动态切换目标</text>
+    <text x="402" y="534" text-anchor="middle" font-size="11" fill="#52606d">执行输出原样回传给 CLI</text>
+
+    <!-- Right Container: Remote Workers -->
+    <rect x="560" y="408" width="468" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="576" y="428" font-size="11.5" font-weight="700" fill="#52606d">远程目标环境（目标机无需安装 Agent Harness）</text>
+
+    <!-- Worker 1: 多核大机 -->
+    <rect x="576" y="440" width="194" height="104" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+    <rect x="588" y="450" width="128" height="20" rx="4" fill="#ffffff" stroke="#99f6e4" stroke-width="1"/>
+    <text x="652" y="464" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0f766e">CogAnchor Worker</text>
+    <text x="588" y="489" font-size="14.5" font-weight="700" fill="#1f2933">多核大机</text>
+    <text x="588" y="509" font-size="12" font-weight="600" fill="#0f766e">编译构建 · 高并发综合</text>
+    <text x="588" y="530" font-size="11" fill="#52606d">① 完成工程编译与产物生成</text>
+
+    <!-- Worker 2: FPGA / 内网机 -->
+    <rect x="818" y="440" width="194" height="104" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
+    <rect x="830" y="450" width="128" height="20" rx="4" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+    <text x="894" y="464" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#b45309">CogAnchor Worker</text>
+    <text x="830" y="489" font-size="14" font-weight="700" fill="#1f2933">FPGA 开发板 / 内网机</text>
+    <text x="830" y="509" font-size="12" font-weight="600" fill="#b45309">实测验证 · 硬件调试</text>
+    <text x="830" y="530" font-size="11" fill="#52606d">② 上板运行采集真实反馈</text>
+
+    <!-- Bidirectional Migration Arrows between Worker 1 and Worker 2 -->
+    <line x1="770" y1="482" x2="814" y2="482" stroke="#6d28d9" stroke-width="2" marker-end="url(#arrPurple)"/>
+    <line x1="818" y1="506" x2="774" y2="506" stroke="#6d28d9" stroke-width="2" marker-end="url(#arrPurple)"/>
+    <text x="794" y="472" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6d28d9">迁移</text>
+    <text x="794" y="524" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6d28d9">往返</text>
+
+    <!-- Routing Arrow 1: Hook -> Worker 1 (solid teal) -->
+    <line x1="494" y1="482" x2="572" y2="482" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+    <text x="530" y="472" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">① 映射</text>
+
+    <!-- Routing Arrow 2: Hook -> Worker 2 cleanly routed underneath Worker 1 -->
+    <path d="M 494 522 L 522 522 L 522 576 L 915 576 L 915 548" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#arrAmber)"/>
+    <rect x="546" y="563" width="352" height="24" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1"/>
+    <text x="722" y="579" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b45309">② 同一 Session 切换至 FPGA / 内网实测，完成后切回修改</text>
+  </g>
+</svg>

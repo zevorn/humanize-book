@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-labelledby="title desc">
+  <title id="title">从单次 /goal 到 Flow：Anthropic 性能赛题周期演进（越低越快）</title>
+  <desc id="desc">横向柱状对比图，展示 original_performance_takehome 赛题从纯 API 的 2,401 周期、Anthropic 1,487 周期面试及格线，经简单 /goal 与 Humanize 1.0 至 2.5，一路演进至社区最佳 864 周期（快于及格线 1.72 倍，并列榜首 9 席占 5 席）。</desc>
+
+  <defs>
+    <marker id="arrow-red-l" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#c84b28"/>
+    </marker>
+    <marker id="arrow-red-r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#c84b28"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.5" y="0.5" width="1079" height="579" rx="14" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
+    <!-- Header -->
+    <text x="44" y="46" font-size="22.5" font-weight="700" fill="#1f2933">从单次 /goal 到 Flow：Anthropic 性能赛题周期演进（越低越快）</text>
+    <text x="44" y="72" font-size="13.5" fill="#52606d">基准：original_performance_takehome（越靠左代表执行周期越少、优化代码越快）</text>
+
+    <!-- Legend -->
+    <g font-size="11.5" fill="#52606d">
+      <rect x="44" y="92" width="11" height="11" rx="3" fill="#64748b"/>
+      <text x="60" y="102">纯 API / 单工具</text>
+
+      <rect x="156" y="92" width="11" height="11" rx="3" fill="#b45309"/>
+      <text x="172" y="102">Anthropic 及格线</text>
+
+      <rect x="280" y="92" width="11" height="11" rx="3" fill="#2563eb"/>
+      <text x="296" y="102">单循环与 H1.0</text>
+
+      <rect x="388" y="92" width="11" height="11" rx="3" fill="#0f766e"/>
+      <text x="404" y="102">H1.5 至 H2.5</text>
+
+      <rect x="488" y="92" width="11" height="11" rx="3" fill="#c84b28"/>
+      <text x="504" y="102">社区最佳纪录</text>
+    </g>
+
+    <!-- Plot subtle row highlight bands (drawn behind gridlines & bars) -->
+    <rect x="36" y="206" width="1008" height="39" rx="7" fill="#fffbeb"/>
+    <rect x="36" y="454" width="1008" height="45" rx="8" fill="#fef2ee" stroke="#f4b5a2" stroke-width="1"/>
+
+    <!-- Vertical gridlines (x0=358, scale=0.224 px/cycle => 2500 at 918) -->
+    <g stroke="#e2e8f0" stroke-width="1">
+      <line x1="358" y1="122" x2="358" y2="508" stroke="#94a3b8" stroke-width="1.4"/>
+      <line x1="470" y1="122" x2="470" y2="508" stroke-dasharray="3 4"/>
+      <line x1="582" y1="122" x2="582" y2="508" stroke-dasharray="3 4"/>
+      <line x1="694" y1="122" x2="694" y2="508" stroke-dasharray="3 4" stroke="#eef2f6"/>
+      <line x1="806" y1="122" x2="806" y2="508" stroke-dasharray="3 4"/>
+      <line x1="918" y1="122" x2="918" y2="508" stroke-dasharray="3 4"/>
+    </g>
+
+    <!-- Horizontal axis bottom line -->
+    <line x1="358" y1="508" x2="1036" y2="508" stroke="#cbd5e1" stroke-width="1.2"/>
+
+    <!-- Anthropic 1,487 pass-line vertical dashed ruler (x = 358 + 1487 * 0.224 = 691.1) -->
+    <line x1="691" y1="115" x2="691" y2="508" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <rect x="631" y="88" width="120" height="24" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+    <text x="691" y="104" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b45309">及格线 1,487</text>
+
+    <!-- Row 1: DeepSeek-V4-Pro (2,401 -> w = 537.8) -->
+    <text x="346" y="149" text-anchor="end" font-size="13" fill="#1f2933">DeepSeek-V4-Pro（纯 API）</text>
+    <rect x="358" y="130" width="538" height="28" rx="6" fill="#64748b"/>
+    <text x="884" y="149" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">2,401</text>
+
+    <!-- Row 2: GPT-5.3-Codex (1,711 -> w = 383.3) -->
+    <text x="346" y="190" text-anchor="end" font-size="13" fill="#1f2933">GPT-5.3-Codex（单工具）</text>
+    <rect x="358" y="171" width="383" height="28" rx="6" fill="#64748b"/>
+    <text x="729" y="190" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1,711</text>
+
+    <!-- Row 3: Anthropic pass line (1,487 -> w = 333.1) -->
+    <text x="346" y="230" text-anchor="end" font-size="13" font-weight="700" fill="#92400e">Anthropic 面试及格线（Opus 4.5, 11.5h）</text>
+    <rect x="358" y="211" width="333" height="28" rx="6" fill="#b45309"/>
+    <text x="679" y="230" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1,487</text>
+    <text x="708" y="230" font-size="12" font-weight="600" fill="#b45309">官方 Harness 长跑基准线</text>
+
+    <!-- Row 4: 简单 /goal (1,311 -> w = 293.7) -->
+    <text x="346" y="271" text-anchor="end" font-size="13" fill="#1f2933">简单 /goal</text>
+    <rect x="358" y="252" width="294" height="28" rx="6" fill="#3b82f6"/>
+    <text x="640" y="271" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1,311</text>
+
+    <!-- Row 5: Humanize 1.0 (1,250 -> w = 280.0) -->
+    <text x="346" y="312" text-anchor="end" font-size="13" font-weight="600" fill="#1f2933">Humanize 1.0</text>
+    <rect x="358" y="293" width="280" height="28" rx="6" fill="#2563eb"/>
+    <text x="626" y="312" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1,250</text>
+
+    <!-- Annotation card for Rows 4-5 -->
+    <rect x="708" y="258" width="324" height="56" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="726" y="281" font-size="12" font-weight="700" fill="#1e40af">单循环向多轮审查切换</text>
+    <text x="726" y="301" font-size="11.5" fill="#52606d">引入 Ralph Loop / ARAR，同周期省近 75% Token</text>
+
+    <!-- Row 6: Humanize 1.5 (1,001 -> w = 224.2) -->
+    <text x="346" y="353" text-anchor="end" font-size="13" font-weight="600" fill="#1f2933">Humanize 1.5</text>
+    <rect x="358" y="334" width="224" height="28" rx="6" fill="#0d9488"/>
+    <text x="570" y="353" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1,001</text>
+
+    <!-- Row 7: Humanize 2.0 (994 -> w = 222.7) -->
+    <text x="346" y="394" text-anchor="end" font-size="13" font-weight="600" fill="#1f2933">Humanize 2.0</text>
+    <rect x="358" y="375" width="223" height="28" rx="6" fill="#0f766e"/>
+    <text x="569" y="394" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">994</text>
+
+    <!-- Row 8: Humanize 2.5 (979 -> w = 219.3) -->
+    <text x="346" y="435" text-anchor="end" font-size="13" font-weight="600" fill="#1f2933">Humanize 2.5</text>
+    <rect x="358" y="416" width="219" height="28" rx="6" fill="#115e59"/>
+    <text x="565" y="435" text-anchor="end" font-size="13" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">979</text>
+
+    <!-- Annotation card for Rows 6-8 -->
+    <rect x="708" y="346" width="324" height="82" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="720" y="371" font-size="12" font-weight="700" fill="#0f766e">跨模型 Flow 持续压低千周期线</text>
+    <text x="720" y="393" font-size="11" fill="#52606d">Flame-Chase 交替重构与微调，同预算再压约 70 周期</text>
+    <text x="720" y="413" font-size="11" fill="#52606d">多代 Flow 持续迭代，由 1.5（1,001）稳步下探至 2.5（979）</text>
+
+    <!-- Row 9: Humanize 社区最佳 (864 -> w = 193.5) -->
+    <text x="346" y="481" text-anchor="end" font-size="14" font-weight="700" fill="#c84b28">Humanize 社区最佳</text>
+    <rect x="358" y="462" width="194" height="30" rx="6" fill="#c84b28"/>
+    <text x="540" y="482" text-anchor="end" font-size="14" font-weight="700" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">864</text>
+
+    <!-- Speedup gap indicator between 864 (x=552) and 1,487 (x=691) -->
+    <line x1="560" y1="477" x2="683" y2="477" stroke="#c84b28" stroke-width="1.6" marker-start="url(#arrow-red-l)" marker-end="url(#arrow-red-r)"/>
+    <rect x="588" y="465" width="67" height="22" rx="4" fill="#fef2ee"/>
+    <text x="621" y="480" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c84b28">-623 周期</text>
+
+    <!-- Community best highlight pill right of dashed ruler -->
+    <rect x="708" y="461" width="324" height="32" rx="8" fill="#c84b28"/>
+    <text x="870" y="482" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">1.72× 快于及格线 · 并列榜首 9 席占 5 席</text>
+
+    <!-- X-axis tick labels -->
+    <g font-size="11.5" fill="#52606d" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+      <text x="358" y="528">0</text>
+      <text x="470" y="528">500</text>
+      <text x="582" y="528">1,000</text>
+      <text x="694" y="528">1,500</text>
+      <text x="806" y="528">2,000</text>
+      <text x="918" y="528">2,500</text>
+    </g>
+    <text x="1036" y="528" text-anchor="end" font-size="11.5" fill="#52606d">周期 (Cycles)</text>
+
+    <!-- Footnote -->
+    <text x="44" y="558" font-size="11.5" fill="#64748b">数据来源：Anthropic original_performance_takehome 基准与 vliw-challenge.fly.dev（Without Indices 赛道，截至 2026-11-07）。</text>
+  </g>
+</svg>

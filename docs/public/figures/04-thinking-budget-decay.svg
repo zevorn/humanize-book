@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-labelledby="title desc">
+  <title id="title">长程会话思考预算缩水实证图</title>
+  <desc id="desc">左侧展示 6 款模型（GPT-5.6-sol、Claude Opus 5、DeepSeek V4 Flash、Kimi K3、GLM-5.3、DeepSeek V4.1 Flash）在 0 到 2 小时与 3 到 5 小时之间单次回复输出 Token 缩水 29.8% 到 45.0% 的实测区间与趋势示意；右侧对比单会话 /goal 仅保留 60.7% 与上下文重置策略 HMA 保留 86.4%。</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+    <linearGradient id="decayBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fef2ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f4b8a6" stop-opacity="0.65"/>
+    </linearGradient>
+    <marker id="arrowTeal" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1078" height="538" rx="16" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g class="sans">
+    <text x="36" y="44" font-size="22" font-weight="700" fill="#1f2933">长程会话思考预算缩水：6 款模型趋势与上下文重置收益</text>
+    <text x="36" y="68" font-size="13.5" fill="#52606d">30 分钟滑动窗口单次回复平均输出 Token 留存变化（相对 0~2h 初始基线 = 100%）</text>
+  </g>
+
+  <!-- ==================== LEFT PANEL: 6 MODELS DECAY BAND ==================== -->
+  <g class="sans">
+    <rect x="36" y="90" width="612" height="378" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="56" y="120" font-size="15" font-weight="700" fill="#1f2933">单会话输出缩水实测（0~2h → 3~5h）</text>
+    <rect x="466" y="102" width="164" height="26" rx="13" fill="#fef2ee" stroke="#c84b28" stroke-width="1.2"/>
+    <text x="548" y="119.5" text-anchor="middle" font-size="12" font-weight="700" fill="#c84b28">缩水区间 29.8%~45.0%</text>
+
+    <!-- Axes & Grid (y: 100%=162, 80%=206, 60%=250, 40%=294 -> 2.2px per %) -->
+    <!-- Check values: 70.2% -> 162 + 29.8*2.2 = 227.6; 55.0% -> 162 + 45.0*2.2 = 261.0 -->
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="108" y1="162" x2="444" y2="162"/>
+      <line x1="108" y1="206" x2="444" y2="206"/>
+      <line x1="108" y1="250" x2="444" y2="250"/>
+      <line x1="108" y1="294" x2="444" y2="294"/>
+    </g>
+    <line x1="108" y1="148" x2="108" y2="306" stroke="#94a3b8" stroke-width="1.4"/>
+    <line x1="108" y1="306" x2="448" y2="306" stroke="#94a3b8" stroke-width="1.4"/>
+
+    <!-- Y Labels -->
+    <g font-size="11" fill="#64748b" text-anchor="end">
+      <text x="100" y="166">100%</text>
+      <text x="100" y="210">80%</text>
+      <text x="100" y="254">60%</text>
+      <text x="100" y="298">40%</text>
+    </g>
+    <text x="64" y="148" font-size="11" fill="#52606d">相对输出</text>
+
+    <!-- Vertical Window Markers -->
+    <line x1="138" y1="150" x2="138" y2="306" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="286" y1="150" x2="286" y2="306" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="432" y1="150" x2="432" y2="306" stroke="#c84b28" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.6"/>
+
+    <!-- Shaded Decay Envelope Polygon (from x=138 y=162 to x=432 y=227.6..261.0) -->
+    <path d="M 138 162 C 225 168, 315 204, 432 227.6 L 432 261.0 C 315 245, 225 190, 138 162 Z" fill="url(#decayBand)"/>
+
+    <!-- 6 Illustrative Model Trend Curves inside the measured envelope -->
+    <g fill="none" stroke-width="1.6" stroke-linecap="round" opacity="0.72">
+      <path d="M 138 162 C 220 170, 310 207, 432 230" stroke="#2563eb"/>
+      <path d="M 138 162 C 222 174, 314 214, 432 236" stroke="#0f766e"/>
+      <path d="M 138 162 C 218 176, 312 222, 432 243" stroke="#6d28d9"/>
+      <path d="M 138 162 C 225 180, 316 229, 432 249" stroke="#b45309"/>
+      <path d="M 138 162 C 220 184, 315 236, 432 254" stroke="#475569"/>
+      <path d="M 138 162 C 224 188, 318 242, 432 259" stroke="#c84b28"/>
+    </g>
+
+    <!-- Upper & Lower Boundary Dashed Strokes -->
+    <path d="M 138 162 C 225 168, 315 204, 432 227.6" fill="none" stroke="#c84b28" stroke-width="2" stroke-dasharray="5 3"/>
+    <path d="M 138 162 C 225 190, 315 245, 432 261.0" fill="none" stroke="#c84b28" stroke-width="2" stroke-dasharray="5 3"/>
+
+    <!-- Anchor Dots -->
+    <circle cx="138" cy="162" r="4.5" fill="#1f2933"/>
+    <circle cx="432" cy="227.6" r="4" fill="#c84b28"/>
+    <circle cx="432" cy="261.0" r="4" fill="#c84b28"/>
+
+    <!-- Right Bracket Annotation for 29.8%-45.0% Decay -->
+    <path d="M 442 227.6 L 452 227.6 L 452 261.0 L 442 261.0 M 452 244.3 L 464 244.3" fill="none" stroke="#c84b28" stroke-width="1.6"/>
+    <rect x="466" y="200" width="164" height="88" rx="8" fill="#fef2ee" stroke="#f4b8a6" stroke-width="1.2"/>
+    <text x="548" y="222" text-anchor="middle" font-size="11.5" font-weight="600" fill="#52606d">3~5h 窗口实测区间</text>
+    <text x="548" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#c84b28">缩水 29.8%~45.0%</text>
+    <text x="548" y="264" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">仅留存 55.0%~70.2%</text>
+    <text x="548" y="280" text-anchor="middle" font-size="10.5" fill="#52606d">单次回复变短 · 性能渐趋持平</text>
+
+    <!-- X Axis Labels -->
+    <text x="138" y="324" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2933">0~2h 基线</text>
+    <text x="286" y="324" text-anchor="middle" font-size="12" fill="#52606d">2~3h 过渡</text>
+    <text x="432" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#c84b28">3~5h 窗口</text>
+    <text x="56" y="346" font-size="11" fill="#64748b">注：曲线示意 6 款模型整体下滑带，按同一统计标准报告 29.8% 到 45.0% 实测区间（不臆测单模型精确小数）。</text>
+
+    <!-- 6 Tested Models Grid -->
+    <rect x="56" y="360" width="574" height="92" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="72" y="381" font-size="11.5" font-weight="700" fill="#1f2933">覆盖 6 款实测模型（均呈现显著思考预算缩水）</text>
+    <g class="mono" font-size="11.5" fill="#1f2933">
+      <!-- Row 1 -->
+      <rect x="72" y="391" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="84" cy="403" r="3.5" fill="#2563eb"/>
+      <text x="94" y="407">GPT-5.6-sol</text>
+
+      <rect x="256" y="391" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="268" cy="403" r="3.5" fill="#0f766e"/>
+      <text x="278" y="407">Claude Opus 5</text>
+
+      <rect x="440" y="391" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="452" cy="403" r="3.5" fill="#6d28d9"/>
+      <text x="462" y="407">DeepSeek V4 Flash</text>
+
+      <!-- Row 2 -->
+      <rect x="72" y="421" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="84" cy="433" r="3.5" fill="#b45309"/>
+      <text x="94" y="437">Kimi K3</text>
+
+      <rect x="256" y="421" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="268" cy="433" r="3.5" fill="#475569"/>
+      <text x="278" y="437">GLM-5.3</text>
+
+      <rect x="440" y="421" width="174" height="24" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="452" cy="433" r="3.5" fill="#c84b28"/>
+      <text x="462" y="437">DeepSeek V4.1 Flash</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT PANEL: RETENTION COMPARISON ==================== -->
+  <g class="sans">
+    <rect x="668" y="90" width="376" height="378" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="688" y="120" font-size="15" font-weight="700" fill="#1f2933">策略留存对比</text>
+    <rect x="920" y="102" width="104" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+    <text x="972" y="119.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">+25.7 百分点</text>
+    <text x="688" y="142" font-size="12" fill="#52606d">长程运行后单次回复输出 Token 留存率</text>
+
+    <!-- Bar Chart (0%=350, 100%=170 -> 1.8px per %) -->
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="726" y1="170" x2="1020" y2="170"/>
+      <line x1="726" y1="215" x2="1020" y2="215"/>
+      <line x1="726" y1="260" x2="1020" y2="260"/>
+      <line x1="726" y1="305" x2="1020" y2="305"/>
+    </g>
+    <line x1="726" y1="164" x2="726" y2="350" stroke="#94a3b8" stroke-width="1.4"/>
+    <line x1="726" y1="350" x2="1020" y2="350" stroke="#94a3b8" stroke-width="1.5"/>
+
+    <g font-size="11" fill="#64748b" text-anchor="end">
+      <text x="718" y="174">100%</text>
+      <text x="718" y="219">75%</text>
+      <text x="718" y="264">50%</text>
+      <text x="718" y="309">25%</text>
+      <text x="718" y="354">0%</text>
+    </g>
+
+    <!-- Bar 1: 单会话 /goal 60.7% -> h=109.3, y=240.7 -->
+    <rect x="758" y="240.7" width="84" height="109.3" rx="6" fill="#c84b28"/>
+    <text x="800" y="231" text-anchor="middle" font-size="17" font-weight="700" fill="#c84b28">60.7%</text>
+
+    <!-- Bar 2: 上下文重置 HMA 86.4% -> h=155.5, y=194.5 -->
+    <rect x="902" y="194.5" width="84" height="155.5" rx="6" fill="#0f766e"/>
+    <text x="944" y="185" text-anchor="middle" font-size="17" font-weight="700" fill="#0f766e">86.4%</text>
+
+    <!-- Lift indicator between bars -->
+    <line x1="846" y1="240.7" x2="896" y2="240.7" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2"/>
+    <line x1="872" y1="238" x2="872" y2="199" stroke="#0f766e" stroke-width="2" marker-end="url(#arrowTeal)"/>
+    <rect x="845" y="211" width="54" height="19" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="1"/>
+    <text x="872" y="224" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">+25.7pp</text>
+
+    <!-- X Labels -->
+    <text x="800" y="372" text-anchor="middle" font-size="13" font-weight="700" fill="#c84b28">单会话 <tspan class="mono">/goal</tspan></text>
+    <text x="800" y="390" text-anchor="middle" font-size="11.5" fill="#52606d">长对话持续堆积</text>
+
+    <text x="944" y="372" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">上下文重置 HMA</text>
+    <text x="944" y="390" text-anchor="middle" font-size="11.5" fill="#52606d">阶段重开新会话</text>
+
+    <!-- Supplemental Note -->
+    <rect x="688" y="408" width="336" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="856" y="427" text-anchor="middle" font-size="12" font-weight="600" fill="#0f766e">异构交替的 Flame-Chase 同样显著延缓衰减</text>
+    <text x="856" y="444" text-anchor="middle" font-size="11" fill="#52606d">定期重置会话与注入多样性都能保住思考深度</text>
+  </g>
+
+  <!-- ==================== BOTTOM CONCLUSION BANNER ==================== -->
+  <g class="sans">
+    <rect x="36" y="482" width="1008" height="42" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.4"/>
+    <rect x="48" y="491" width="84" height="24" rx="6" fill="#c84b28"/>
+    <text x="90" y="507.5" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">工程原则</text>
+    <text x="148" y="508" font-size="14.5" font-weight="700" fill="#1f2933">果断结束长会话，把成果留在工作区，重开新会话。</text>
+    <text x="1028" y="507.5" text-anchor="end" font-size="12" fill="#52606d">Session 轻量化用完即弃 · 状态保存在代码库</text>
+  </g>
+</svg>

@@ -1,0 +1,115 @@
+:root {
+  --vp-c-brand-1: #c84b28;
+  --vp-c-brand-2: #df5e38;
+  --vp-c-brand-3: #a83c1e;
+  --vp-c-brand-soft: rgba(200, 75, 40, 0.12);
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  --vp-font-family-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+}
+
+.dark {
+  --vp-c-brand-1: #ee7956;
+  --vp-c-brand-2: #f49274;
+  --vp-c-brand-3: #d95d39;
+  --vp-c-brand-soft: rgba(238, 121, 86, 0.16);
+}
+
+.vp-doc img {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-divider);
+  background: #fbfaf7;
+}
+
+.vp-doc p + p {
+  margin-top: 1rem;
+}
+
+.vp-doc blockquote {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  padding: 0.75rem 1rem;
+  border-radius: 0 8px 8px 0;
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc blockquote p {
+  margin: 0;
+}
+
+.story-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0 1.5rem;
+  font-size: 0.875rem;
+  color: var(--vp-c-text-2);
+}
+
+.story-meta p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.story-meta-links p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.story-tag {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none !important;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.story-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+
+.story-card-meta {
+  font-size: 0.78rem;
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.story-card-title {
+  font-size: 1rem;
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+  line-height: 1.45;
+  margin-bottom: 0.5rem;
+}
+
+.story-card-desc {
+  font-size: 0.875rem;
+  color: var(--vp-c-text-2);
+  line-height: 1.55;
+}
