@@ -1,30 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-labelledby="title desc">
-  <title id="title">Dynamic Workflow 的三个层次</title>
-  <desc id="desc">静态流程、动态生成或选择流程、运行中自我修改流程分别对应越来越高的运行时自由度和控制风险。</desc>
-  <rect width="1120" height="500" fill="#fbfaf7"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="42" y="46" font-size="25" font-weight="650" fill="#1f2933">Dynamic Workflow：三个层次要分开</text>
-    <text x="42" y="75" font-size="15" fill="#68737d">从运行前固定结构，到运行时生成结构，再到执行中修改结构，自由度与风险一起上升</text>
-    <rect x="45" y="125" width="310" height="275" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
-    <rect x="405" y="125" width="310" height="275" rx="14" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <rect x="765" y="125" width="310" height="275" rx="14" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <text x="200" y="170" text-anchor="middle" font-size="19" font-weight="bold" fill="#1d4ed8">1. 静态流程</text>
-    <text x="200" y="210" text-anchor="middle" font-size="14" fill="#1f2933">Human 预先写好图、条件和检查</text>
-    <text x="200" y="250" text-anchor="middle" font-size="13" fill="#475569">Agent 按固定结构执行</text>
-    <text x="200" y="300" text-anchor="middle" font-size="13" fill="#475569">优点：稳定、易审计</text>
-    <text x="200" y="330" text-anchor="middle" font-size="13" fill="#475569">风险：遇到新信息会僵硬</text>
-    <text x="560" y="170" text-anchor="middle" font-size="19" font-weight="bold" fill="#c2410c">2. 动态生成 / 选择</text>
-    <text x="560" y="210" text-anchor="middle" font-size="14" fill="#1f2933">Agent 现场生成脚本</text>
-    <text x="560" y="250" text-anchor="middle" font-size="13" fill="#475569">或从已有 Flow 中组合</text>
-    <text x="560" y="300" text-anchor="middle" font-size="13" fill="#475569">优点：适应任务、并行度高</text>
-    <text x="560" y="330" text-anchor="middle" font-size="13" fill="#475569">风险：生成后结构仍需验证</text>
-    <text x="920" y="170" text-anchor="middle" font-size="19" font-weight="bold" fill="#7c3aed">3. 运行中自我修改</text>
-    <text x="920" y="210" text-anchor="middle" font-size="14" fill="#1f2933">Agent 或 Human 提交 Graph Revision</text>
-    <text x="920" y="250" text-anchor="middle" font-size="13" fill="#475569">后续节点使用新的 Flow</text>
-    <text x="920" y="300" text-anchor="middle" font-size="13" fill="#475569">优点：可以应对未知信息</text>
-    <text x="920" y="330" text-anchor="middle" font-size="13" fill="#475569">风险：权限、审计、回滚更重要</text>
-    <line x1="355" y1="262" x2="405" y2="262" stroke="#7b8792" stroke-width="2"/>
-    <line x1="715" y1="262" x2="765" y2="262" stroke="#7b8792" stroke-width="2"/>
-    <text x="560" y="450" text-anchor="middle" font-size="14" fill="#52606d">H3 讨论的核心涵盖动态修改能力、修改权限、触发时机与合理性验证。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="598" viewBox="0 0 1040 598" role="img" aria-labelledby="title desc">
+  <title id="title">Three Layers and Levels of Dynamic Workflows</title>
+  <desc id="desc">Comparison of three Dynamic Workflow levels (Static Flow, Dynamic Generation or Selection, and Controlled Runtime Self-Revision) structured across three architectural layers: Control and Flow Graph, Deterministic Gates and State, and Agent Execution and Tools.</desc>
+
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arr-lav" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b72d6"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="598" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="598" fill="url(#grid-40)"/>
+
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header Grammar -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 2.2 | DYNAMIC WORKFLOW LAYERS</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Dynamic Workflows: Three Distinct Levels &amp; Control Layers</text>
+    <text x="36" y="86" font-size="13" fill="#435058">From pre-defined graphs to generated scripts and controlled runtime revision, freedom and control risk rise together.</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- Top Progression Axis -->
+    <rect x="36" y="114" width="968" height="28" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="52" y="132" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0b7080">PRE-RUN FIXED GRAPH | HIGH DETERMINISM</text>
+    <line x1="342" y1="128" x2="672" y2="128" stroke="#141a1f" stroke-width="1.5" marker-end="url(#arr-ink)"/>
+    <text x="988" y="132" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#5c43a8">RUNTIME FREEDOM &amp; CONTROL RISK</text>
+
+    <!-- ==================== LEVEL 1: STATIC FLOW ==================== -->
+    <rect x="36" y="156" width="300" height="350" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="156" width="300" height="5" fill="#1fb3c7"/>
+    <rect x="36" y="161" width="300" height="52" fill="#dff4f7"/>
+    <line x1="36" y1="213" x2="336" y2="213" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="52" y="180" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0b7080">LEVEL 01 | PRE-RUN</text>
+    <text x="52" y="202" font-size="16" font-weight="700" fill="#141a1f">1. Static Flow</text>
+
+    <!-- Layer A: Control / Flow Graph -->
+    <rect x="50" y="225" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="62" y="242" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#0b7080">CONTROL / FLOW GRAPH</text>
+    <text x="62" y="260" font-size="12" fill="#141a1f">Human pre-writes graph, branches,</text>
+    <text x="62" y="275" font-size="12" fill="#435058">loop conditions &amp; exit checks</text>
+
+    <!-- Layer B: Deterministic Gates & State -->
+    <rect x="50" y="291" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="62" y="308" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">DETERMINISTIC GATES &amp; STATE</text>
+    <text x="62" y="326" font-size="12" fill="#141a1f">Fixed topology &amp; static schemas;</text>
+    <text x="62" y="341" font-size="12" fill="#435058">predictable, auditable transitions</text>
+
+    <!-- Layer C: Agent Execution & Tools -->
+    <rect x="50" y="357" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="62" y="374" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">AGENT EXECUTION &amp; TOOLS</text>
+    <text x="62" y="392" font-size="12" fill="#141a1f">Agents execute tools strictly inside</text>
+    <text x="62" y="407" font-size="12" fill="#435058">fixed roles (e.g. H1 RLCR loop)</text>
+
+    <!-- Pros & Risks -->
+    <line x1="50" y1="427" x2="322" y2="427" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="52" y="448" font-size="12" font-weight="600" fill="#2a9468">+ Stable, repeatable &amp; easy to audit</text>
+    <text x="52" y="470" font-size="12" font-weight="600" fill="#cf3552">! Rigid when new discoveries appear</text>
+    <text x="52" y="493" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#5d6a72">Example: Humanize 1.0 RLCR</text>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="336" y1="320" x2="364" y2="320" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+    <!-- ==================== LEVEL 2: DYNAMIC GENERATION / SELECTION ==================== -->
+    <rect x="370" y="156" width="300" height="350" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="370" y="156" width="300" height="5" fill="#d9a440"/>
+    <rect x="370" y="161" width="300" height="52" fill="#faf0d7"/>
+    <line x1="370" y1="213" x2="670" y2="213" stroke="#d9a440" stroke-width="1"/>
+    <text x="386" y="180" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#80590c">LEVEL 02 | START-TIME</text>
+    <text x="386" y="202" font-size="16" font-weight="700" fill="#141a1f">2. Dynamic Gen / Selection</text>
+
+    <!-- Layer A: Control / Flow Graph -->
+    <rect x="384" y="225" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="396" y="242" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#80590c">CONTROL / FLOW GRAPH</text>
+    <text x="396" y="260" font-size="12" fill="#141a1f">Agent writes orchestration script or</text>
+    <text x="396" y="275" font-size="12" fill="#435058">composes existing Flows per task</text>
+
+    <!-- Layer B: Deterministic Gates & State -->
+    <rect x="384" y="291" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="396" y="308" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">DETERMINISTIC GATES &amp; STATE</text>
+    <text x="396" y="326" font-size="12" fill="#141a1f">Generated graph stays fixed at run;</text>
+    <text x="396" y="341" font-size="12" fill="#435058">structure still needs external gates</text>
+
+    <!-- Layer C: Agent Execution & Tools -->
+    <rect x="384" y="357" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="396" y="374" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">AGENT EXECUTION &amp; TOOLS</text>
+    <text x="396" y="392" font-size="12" fill="#141a1f">Dispatches parallel subagents inside</text>
+    <text x="396" y="407" font-size="12" fill="#435058">isolated script runtime &amp; tools</text>
+
+    <!-- Pros & Risks -->
+    <line x1="384" y1="427" x2="656" y2="427" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="386" y="448" font-size="12" font-weight="600" fill="#2a9468">+ Task-adaptive &amp; high parallelism</text>
+    <text x="386" y="470" font-size="12" font-weight="600" fill="#cf3552">! Generated graph requires validation</text>
+    <text x="386" y="493" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#5d6a72">Example: Claude Code v2.1.154</text>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="670" y1="320" x2="698" y2="320" stroke="#8b72d6" stroke-width="2" marker-end="url(#arr-lav)"/>
+
+    <!-- ==================== LEVEL 3: RUNTIME SELF-REVISION ==================== -->
+    <rect x="708" y="160" width="300" height="350" rx="2" fill="#141a1f"/>
+    <rect x="704" y="156" width="300" height="350" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="704" y="156" width="300" height="5" fill="#8b72d6"/>
+    <rect x="704" y="161" width="300" height="52" fill="#ede8fb"/>
+    <line x1="704" y1="213" x2="1004" y2="213" stroke="#8b72d6" stroke-width="1"/>
+    <text x="720" y="180" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#5c43a8">LEVEL 03 | MID-RUN</text>
+    <text x="720" y="202" font-size="16" font-weight="700" fill="#141a1f">3. Runtime Self-Revision</text>
+
+    <!-- Layer A: Control / Flow Graph -->
+    <rect x="718" y="225" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="730" y="242" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#5c43a8">CONTROL / FLOW GRAPH</text>
+    <text x="730" y="260" font-size="12" fill="#141a1f">Agent or Human submits structured</text>
+    <text x="730" y="275" font-size="12" fill="#435058">Graph Revision on runtime feedback</text>
+
+    <!-- Layer B: Deterministic Gates & State -->
+    <rect x="718" y="291" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="730" y="308" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">DETERMINISTIC GATES &amp; STATE</text>
+    <text x="730" y="326" font-size="12" fill="#141a1f">Immutable Freeze + Checkpoint +</text>
+    <text x="730" y="341" font-size="12" fill="#435058">Change Request approval &amp; rollback</text>
+
+    <!-- Layer C: Agent Execution & Tools -->
+    <rect x="718" y="357" width="272" height="58" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="730" y="374" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#435058">AGENT EXECUTION &amp; TOOLS</text>
+    <text x="730" y="392" font-size="12" fill="#141a1f">Downstream nodes resume from</text>
+    <text x="730" y="407" font-size="12" fill="#435058">checkpoint under the revised Flow</text>
+
+    <!-- Pros & Risks -->
+    <line x1="718" y1="427" x2="990" y2="427" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="720" y="448" font-size="12" font-weight="600" fill="#2a9468">+ Adapts to unknown discoveries</text>
+    <text x="720" y="470" font-size="12" font-weight="600" fill="#cf3552">! Permissions, audit &amp; rollback vital</text>
+    <text x="720" y="493" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#5d6a72">Example: omh / H3 Governance</text>
+
+    <!-- Bottom Synthesis Bar -->
+    <rect x="36" y="524" width="968" height="42" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="524" width="6" height="42" fill="#76b900"/>
+    <rect x="54" y="533" width="112" height="24" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="110" y="549" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4a7700">H3 CORE SCOPE</text>
+    <text x="182" y="550" font-size="12.5" font-weight="600" fill="#141a1f">Dynamic mutation capability, modification permissions, trigger timing, and validity verification.</text>
   </g>
 </svg>

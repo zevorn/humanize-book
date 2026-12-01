@@ -32,10 +32,6 @@ const OUT = 'M4.5 11.5l7-7M6 4.5h5.5V10'
             附录与资源
             <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="ARROW" /></svg>
           </a>
-          <a class="hm-btn" :href="withBase('/changelog')">
-            更新日志
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path :d="ARROW" /></svg>
-          </a>
         </div>
 
         <ul class="hm-out">

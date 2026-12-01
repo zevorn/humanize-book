@@ -1,4 +1,4 @@
-# 第五章｜把 Human 接回 Loop
+# 把 Human 接回 Loop
 
 当 Flame-Chase、并发 Worktree 再加上长程模型把代码产出速度拉高十倍甚至上百倍之后，几乎所有重度使用 Agent 写代码的开发者，在 2026 年春夏都陆续遇到了同一个问题：Agent 还在不停往前跑，但真正要对架构和线上事故负责的 Human，反而先掉出了循环。
 
@@ -71,11 +71,11 @@
 
 ```mermaid
 flowchart TD
-    A["1. Repomix：限定阅读范围与 Token 预算"] --> B["2. Understand Anything / GitDiagram & codebase-memory-mcp：建立架构地图与结构事实"]
-    B --> C["3. grill-me / grill-with-docs：追问决策并写入 CONTEXT.md 与 ADR"]
-    C --> D["4. gen-plan --coach：记忆 / 自检 / 教育逐层放行"]
-    D --> E["5. teach：留存模块化学习记录"]
-    E --> F["6. Humanize RLCR / Flow：自动化执行与验收"]
+    A["1. Repomix: Bound reading scope & token budget"] --> B["2. Understand Anything / GitDiagram & codebase-memory-mcp: Build architecture map & structural facts"]
+    B --> C["3. grill-me / grill-with-docs: Interrogate decisions into CONTEXT.md & ADRs"]
+    C --> D["4. gen-plan --coach: Recall / self-check / teach gates"]
+    D --> E["5. teach: Persist modular learning records"]
+    E --> F["6. Humanize RLCR / Flow: Automated execution & verification"]
 ```
 
 ### Monitor Loop（`monitor-codex-goal`）：用异构监工“感受时间流逝的痛苦”
@@ -106,7 +106,7 @@ flowchart TD
 
 实际跑起来时，开发者会在三栏 tmux 里并排打开 Audit、Arch、PM，每个主 Session 各自挂 **3 到 10 个 Subagent**（遇到急活就临时拉 Contractor 补位）。7 月 25 日叠加跨模型路由以后，分工变得更加清楚：**GPT 专做设计、协调、合并与审查，不写 Build；Claude、Kimi K3 和 GLM 承担高性价比的 Build 工作**（根据社区成员当时的个人 `ai-usage` 快照，Kimi 的相对单位成本密度大约合 Claude 的四成）。
 
-![Arch、PM、Audit 与 Subagent 协作流程](/figures/12-arch-pm-audit.png)
+![Arch、PM、Audit 与 Subagent 协作流程](/figures/12-arch-pm-audit.svg)
 
 *图 5-3：2026 年 7 月 25 日社区总结的 Arch / PM / Audit 与多模型路由流程（图中 `工作审计.md` 对应原词“会议缺陷”，`PM 的小弟 reviewer` 对应 PM 下挂的审查子代理）。*
 
@@ -253,9 +253,9 @@ hmz ai new "Restart the stuck benchmark epic with a 2h budget" \
 
 ```mermaid
 flowchart TD
-    S1["1. 外层 Agent 定制 Flame-Chase 变体：嵌入编译、静态检查与不变量断言"] --> S2["2. 多路并行探索架构：在隔离 Worktree 中生成多版候选骨架"]
-    S2 --> S3["3. Human 手动 Diff 精选骨架：亲自审阅多路 git diff，淘汰耦合怪异方案"]
-    S3 --> S4["4. 深度 Flame-Chase 迭代：锁定骨架与契约后长程补全实现与调优"]
+    S1["1. Outer Agent customizes Flame-Chase variant: Embed build, lint & invariant assertions"] --> S2["2. Parallel skeleton exploration: Generate candidate architectures in isolated worktrees"]
+    S2 --> S3["3. Human git diff selection: Review diffs manually and reject over-engineered drafts"]
+    S3 --> S4["4. Deep Flame-Chase iteration: Lock skeleton & contracts, then run long-horizon implementation"]
 ```
 
 1. **外层 Agent 定制 Flame-Chase 变体**：先让外层编程 Agent 结合当前子系统的构建与仿真环境，在 Humanize 2.0 里量身定制一条 Flame-Chase 变体 Flow，把确定性的编译检查与核心不变量测试放进门控；

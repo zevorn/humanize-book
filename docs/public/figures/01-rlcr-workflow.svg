@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-labelledby="title desc">
+  <title id="title">Humanize 1.0 RLCR Four-Stage Build and Independent Review Loop</title>
+  <desc id="desc">Four-stage RLCR workflow: gen-idea expands prompt with repository scan, gen-plan runs multi-agent review to produce read-only plan.md with Goal and Acceptance Criteria, Swarm Build runs Claude with subagents to implement and test, Stop Hook intercepts session exit to trigger Independent Codex Review checking Diff, Goal Tracker, Delta Card, and real test evidence, routing defects back to Swarm Build or exiting via pass or Full Alignment Check and Circuit Breaker.</desc>
+
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-pink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#ec6fa3"/>
+    </marker>
+    <marker id="arr-done" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a9468"/>
+    </marker>
+    <marker id="arr-gold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d9a440"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & 40px construction grid -->
+  <rect width="1040" height="580" fill="#f4f8f9"/>
+  <rect width="1040" height="580" fill="url(#grid-40)"/>
+
+  <!-- Top signature brand bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 1.1 | HUMANIZE 1.0 RLCR PIPELINE</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Humanize 1.0 RLCR: Four-Stage Build and Review Loop</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Ralph Loop with Codex Review pairs Claude implementation with Stop Hook interception and independent verification</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- ==================== STAGE 1: GEN-IDEA ==================== -->
+    <rect x="36" y="128" width="178" height="158" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="36" y="128" width="178" height="36" rx="2" fill="#ede8fb"/>
+    <line x1="36" y1="164" x2="214" y2="164" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="48" y="143" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#5c43a8">STAGE 01</text>
+    <text x="48" y="158" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#141a1f">gen-idea</text>
+
+    <g font-size="11.5" fill="#435058">
+      <text x="48" y="186">Expand Human wish</text>
+      <text x="48" y="205">Scan current codebase</text>
+      <text x="48" y="224">Draft candidate options</text>
+    </g>
+    <rect x="48" y="244" width="154" height="28" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="125" y="262" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#435058">Prompt + Repo Scan</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="214" y1="206" x2="238" y2="206" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+
+    <!-- ==================== STAGE 2: GEN-PLAN ==================== -->
+    <rect x="242" y="128" width="196" height="158" rx="2" fill="#ffffff" stroke="#8b72d6" stroke-width="1.5"/>
+    <rect x="242" y="128" width="196" height="36" rx="2" fill="#ede8fb"/>
+    <line x1="242" y1="164" x2="438" y2="164" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="254" y="143" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#5c43a8">STAGE 02</text>
+    <text x="254" y="158" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#141a1f">gen-plan</text>
+
+    <g font-size="11.5" fill="#435058">
+      <text x="254" y="186">Multi-agent plan review</text>
+      <text x="254" y="205">Define Goal &amp; Non-goals</text>
+      <text x="254" y="224">Lock Acceptance Criteria</text>
+    </g>
+    <rect x="254" y="244" width="172" height="28" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="340" y="262" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#5c43a8">Read-Only plan.md</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="438" y1="206" x2="462" y2="206" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+    <!-- ==================== STAGE 3: SWARM BUILD ==================== -->
+    <rect x="470" y="132" width="198" height="158" rx="2" fill="#141a1f"/>
+    <rect x="466" y="128" width="198" height="158" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.8"/>
+    <rect x="466" y="128" width="198" height="36" rx="2" fill="#dff4f7"/>
+    <line x1="466" y1="164" x2="664" y2="164" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="478" y="143" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0b7080">STAGE 03 | BUILDER</text>
+    <text x="478" y="158" font-size="13.5" font-weight="700" fill="#141a1f">Swarm Build</text>
+
+    <g font-size="11.5" fill="#435058">
+      <text x="478" y="186">Claude + Subagents</text>
+      <text x="478" y="205">Implement code modules</text>
+      <text x="478" y="224">Run real builds &amp; tests</text>
+    </g>
+    <rect x="478" y="244" width="174" height="28" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="565" y="262" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0b7080">Summary + Test Logs</text>
+
+    <!-- ==================== STOP HOOK INTERCEPTOR ==================== -->
+    <line x1="664" y1="206" x2="682" y2="206" stroke="#ec6fa3" stroke-width="2" marker-end="url(#arr-pink)"/>
+
+    <rect x="686" y="172" width="76" height="68" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.6"/>
+    <text x="724" y="191" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#b83a72">STOP HOOK</text>
+    <line x1="696" y1="199" x2="752" y2="199" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="724" y="215" text-anchor="middle" font-size="10.5" fill="#435058">Intercepts</text>
+    <text x="724" y="230" text-anchor="middle" font-size="10.5" fill="#435058">agent exit</text>
+
+    <line x1="762" y1="206" x2="780" y2="206" stroke="#ec6fa3" stroke-width="2" marker-end="url(#arr-pink)"/>
+
+    <!-- ==================== STAGE 4: INDEPENDENT CODEX REVIEW ==================== -->
+    <rect x="788" y="132" width="220" height="158" rx="2" fill="#141a1f"/>
+    <rect x="784" y="128" width="220" height="158" rx="2" fill="#ffffff" stroke="#ec6fa3" stroke-width="1.8"/>
+    <rect x="784" y="128" width="220" height="36" rx="2" fill="#fce6f0"/>
+    <line x1="784" y1="164" x2="1004" y2="164" stroke="#ec6fa3" stroke-width="1.2"/>
+    <text x="796" y="143" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#b83a72">STAGE 04 | REVIEWER</text>
+    <text x="796" y="158" font-size="13.5" font-weight="700" fill="#141a1f">Independent Codex Review</text>
+
+    <g font-size="11.5" fill="#435058">
+      <text x="796" y="186">Inspect real Git Diff</text>
+      <text x="796" y="205">Check Goal Tracker state</text>
+      <text x="796" y="224">Verify Delta Card &amp; tests</text>
+    </g>
+    <rect x="796" y="244" width="196" height="28" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="894" y="262" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">Strict Evidence Audit</text>
+
+    <!-- ==================== VERDICT GATE & FEEDBACK LOOP ==================== -->
+    <!-- Arrow Stage 4 -> Verdict Gate -->
+    <line x1="894" y1="290" x2="894" y2="320" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+
+    <!-- Verdict Gate Plate -->
+    <rect x="814" y="324" width="160" height="48" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.6"/>
+    <text x="894" y="344" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#80590c">REVIEW VERDICT</text>
+    <text x="894" y="362" text-anchor="middle" font-size="11.5" font-weight="600" fill="#141a1f">Criteria satisfied?</text>
+
+    <!-- Feedback Return Loop: Verdict -> Badge -> Swarm Build -->
+    <line x1="814" y1="348" x2="778" y2="348" stroke="#ec6fa3" stroke-width="2"/>
+    <rect x="610" y="334" width="168" height="28" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.4"/>
+    <text x="694" y="352" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">ISSUES FOUND -&gt; FIX</text>
+    <path d="M 610 348 L 592 348 L 592 292" fill="none" stroke="#ec6fa3" stroke-width="2" marker-end="url(#arr-pink)"/>
+
+    <!-- Pass path: Verdict -> Done / Exit -->
+    <line x1="894" y1="372" x2="894" y2="418" stroke="#2a9468" stroke-width="2" marker-end="url(#arr-done)"/>
+    <text x="904" y="400" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2a9468">PASS</text>
+
+    <!-- ==================== DONE / EXIT PLATE ==================== -->
+    <rect x="802" y="426" width="206" height="88" rx="2" fill="#141a1f"/>
+    <rect x="798" y="422" width="206" height="88" rx="2" fill="#e5f2cc" stroke="#2a9468" stroke-width="2"/>
+    <rect x="810" y="434" width="96" height="20" rx="2" fill="#2a9468"/>
+    <text x="858" y="448" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#ffffff">LOOP EXIT</text>
+    <text x="810" y="476" font-size="15" font-weight="700" fill="#141a1f">Done / Exit</text>
+    <text x="810" y="496" font-size="11" fill="#435058">Verified pass or circuit halt</text>
+
+    <!-- ==================== ANTI-DRIFT & GOVERNANCE RAIL ==================== -->
+    <rect x="36" y="394" width="702" height="120" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1.2"/>
+    <text x="50" y="413" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#435058">ANTI-DRIFT &amp; STABILITY SAFEGUARDS</text>
+
+    <!-- Safeguard 1: Goal Tracker & Delta Card -->
+    <rect x="50" y="424" width="330" height="78" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="50" y="424" width="4" height="78" fill="#1fb3c7"/>
+    <text x="66" y="444" font-size="12.5" font-weight="700" fill="#141a1f">Goal Tracker &amp; Delta Card</text>
+    <text x="66" y="464" font-size="11" fill="#435058">Separates read-only plan.md from round tasks</text>
+    <text x="66" y="482" font-size="11" fill="#435058">Scripts verify claimed edits vs. real diff &amp; tests</text>
+
+    <!-- Anchor link from plan.md (Stage 2) straight down to Goal Tracker -->
+    <line x1="340" y1="286" x2="340" y2="420" stroke="#1fb3c7" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr-cyan)"/>
+    <rect x="272" y="334" width="136" height="24" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="340" y="350" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#0b7080">plan.md anchor</text>
+
+    <!-- Safeguard 2: Full Alignment Check & Circuit Breaker -->
+    <rect x="394" y="424" width="330" height="78" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="394" y="424" width="4" height="78" fill="#d9a440"/>
+    <text x="410" y="444" font-size="12.5" font-weight="700" fill="#141a1f">Full Alignment &amp; Circuit Breaker</text>
+    <text x="410" y="464" font-size="11" fill="#435058">Periodic global audit prevents long-run drift</text>
+    <text x="410" y="482" font-size="11" fill="#435058">Auto-halts loop after multi-round stagnation</text>
+
+    <!-- Periodic audit dashed line up to Swarm Build -->
+    <line x1="510" y1="424" x2="510" y2="292" stroke="#d9a440" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr-gold)"/>
+    <rect x="446" y="334" width="128" height="24" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="510" y="350" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#80590c">Periodic audit</text>
+
+    <!-- Circuit Breaker exit arrow to Done / Exit -->
+    <line x1="724" y1="466" x2="794" y2="466" stroke="#d9a440" stroke-width="2" marker-end="url(#arr-gold)"/>
+    <text x="760" y="456" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#80590c">HALT</text>
+
+    <!-- Bottom Caption -->
+    <text x="36" y="546" font-size="11.5" fill="#5d6a72">Source: PolyArch/humanize v1.0.0 (2026-01-12) | Complementary pair: Claude builds backbone, independent Codex enforces acceptance criteria.</text>
+  </g>
+</svg>

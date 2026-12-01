@@ -1,4 +1,4 @@
-# 第九章｜算力、基建与多 Agent 拓扑
+# 算力、基建与多 Agent 拓扑
 
 当模型吞吐冲上几百 TPS、单价一路往下探、代码和验证流水线开始成十倍地放大并发之后，整个系统的账本结构和物理瓶颈，发生了很多人一开始完全没料到的变化。以前大家跑 Agent，最担心的永远是 API 账单爆表或者模型回复太慢；可真正把规模拉起来以后，你会发现最先顶不住的，往往变成了磁盘 I/O、本机内存、CI Runner 队列，甚至 Human 自己的注意力带宽。
 
@@ -22,8 +22,8 @@
 
 ```mermaid
 flowchart LR
-    B1["第一阶段：缺 Token 与推理吞吐"] --> B2["第二阶段：本地存储、内存与 CI 堵车"]
-    B2 --> B3["第三阶段：Human 注意力与现实审批"]
+    B1["Phase 1: Token supply & inference TPS"] --> B2["Phase 2: Local I/O, RAM & CI queues"]
+    B2 --> B3["Phase 3: Human attention & approval bandwidth"]
 ```
 
 这种迁移在一线体感上非常直接。10 月 14 日，张子健发现卡住 `hmz` 合并速率的早已变成了 GitHub Actions Runner，CI 队列一度排到下周，逼得他不得不把一堆独立 PR 揉成一个大 PR 紧急合入；11 月 16 日，私有仓库额度每月 2 号就烧光，高频调用 `gh issue` 还频繁触发 GitHub 429 限流；连我自己用 48 GB 内存的 Mac 挂多路桌面端 Agent，也经常吃满内存，最后养成了“同窗口临时分屏 + `/btw` 旁问 + 完事即关”的轻量习惯。为了降低 Human 审阅门槛，刘思皓甚至把项目文档全面从纯 Markdown 换成了带交互和动画的 HTML，张子健的 `hmz` 文档也跟着全面动画化。
@@ -44,10 +44,10 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    M["Model 层：异构模型与 Token 供应"] --> H["Harness / Flow 运行时层：hmz 编排与预算护栏"]
-    H --> E["Environment 层：隔离工作区与 Fence 沙箱"]
-    H --> S["Service 层：跨环境共享的按 Commit 缓存 CI 与构建服务"]
-    E -. "拦截 lake / 构建请求转发" .-> S
+    M["Model Layer: Heterogeneous models & token supply"] --> H["Harness / Flow Runtime: hmz orchestration & budget guards"]
+    H --> E["Environment Layer: Isolated worktrees & Fence sandbox"]
+    H --> S["Service Layer: Cross-env commit-cached CI & shared builds"]
+    E -. "Forward lake / build requests" .-> S
 ```
 
 拆出 `Service` 层之后，CI 改按精确 Commit 哈希缓存结果，叶子节点的单元测试绝不重复跑，系统级测试沿任务树向上传播；到了 Lean 形式化场景，还可以拦截 `lake` 命令转发到共享构建平台，保证每条命题在整个集群里只构建一次。同一天，`hmz` 也正式停用了旧版 `codex` CLI 封装，底层改为直连 `codex app server`。
@@ -80,14 +80,14 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    Root["多 Agent 协同难题（裸留言板摩擦过大）"]
-    Root --> R1["路线一：无编排器 Git 原生门控"]
-    Root --> R2["路线二：任务板与角色权限分工"]
-    Root --> R3["路线三：确定性顶层 Flow + 浅层动态 Subagent"]
+    Root["Multi-Agent Coordination (Bare Message Board Friction Too High)"]
+    Root --> R1["Path 1: Orchestrator-less Git Native Gating"]
+    Root --> R2["Path 2: Task Board & Role Permissions"]
+    Root --> R3["Path 3: Deterministic Top-Level Flow + Shallow Subagents"]
 
-    R1 --> D1["Issue blocks 依赖 + PR 合并脚本唤醒 + 鲁棒 CI/CD"]
-    R2 --> D2["“异世界冒险者公会”任务板 / 层级 Attention Head + 专职清理角色"]
-    R3 --> D3["外层 Python Flow 或强协调模型控预算与检查点 + 内层特化模型执行优化"]
+    R1 --> D1["Issue blocks deps + PR merge wakeup scripts + Robust CI/CD"]
+    R2 --> D2["Adventurer's Guild task board / Hierarchical Attention Heads + Cleanup Agent"]
+    R3 --> D3["Outer Python Flow controls budget & checkpoints + Specialized inner models"]
 ```
 
 ### 路线一：无编排器 Git 原生门控

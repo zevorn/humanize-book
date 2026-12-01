@@ -8,13 +8,13 @@ Humanize 在 2026 年经历了多次推倒重来，版本名与分支名并不�
 
 ```mermaid
 flowchart LR
-  GAAC["SihaoLiu/gaac (2025-12-22 建仓)"] --> H1["PolyArch/humanize v1.0.0 (2026-01-12)"]
-  H1 --> H1M["main 合并 1.16 (04-30) · dev 1.17.0 (05-01)"]
+  GAAC["SihaoLiu/gaac (Created 2025-12-22)"] --> H1["PolyArch/humanize v1.0.0 (2026-01-12)"]
+  H1 --> H1M["main 1.16 (04-30) | dev 1.17.0 (05-01)"]
   H1 --> H2POC["h2-dev HTML PoC v0.1.0 (05-17)"]
-  H2POC -.->|"放弃 HTML 流程语言，转向 OMP 脚手架"| OMH["PolyArch → humanfia/oh-my-humanize (06-01 / 06-19)"]
-  OMH -.->|"2026-10-05 归档并被取代"| HMZ["humanfia/humanize hmz (07-24 建仓 · v0.1 至 v0.3)"]
-  HMZ --> FV["humanfia/flowverse (08-12 建仓)"]
-  HMZ --> H1F["humanfia/humanize1-flow (7 文件重写 H1)"]
+  H2POC -.->|"Dropped HTML DSL, pivoted to OMP"| OMH["PolyArch -> humanfia/oh-my-humanize (06-01 / 06-19)"]
+  OMH -.->|"Archived 2026-10-05"| HMZ["humanfia/humanize hmz (Created 07-24 | v0.1 to v0.3)"]
+  HMZ --> FV["humanfia/flowverse (Created 08-12)"]
+  HMZ --> H1F["humanfia/humanize1-flow (H1 in 7 files)"]
 ```
 
 ### 1.1 `PolyArch/humanize` 的 `1.16` 与 `1.17.0`
@@ -67,7 +67,7 @@ flowchart LR
 
 - **分项拆分优于总量相加**：参考 [`SihaoLiu/ai-usage`](https://github.com/SihaoLiu/ai-usage) 的归一化结构，分析长程 Agent 成本应区分 `input_tokens`、`output_tokens`、`cache_read_input_tokens`、`cache_creation_input_tokens` 与 `reasoning_output_tokens`，并同步结合验收通过率、返工轮次与 Human 介入时长评估有效吞吐。
 - **厂商并行数字边界**：Kimi K2.5/K2.6 公告中的 100 到 300 个 Agent 与 1,500 到 4,000 步数属于厂商自报实验，保留其产品路线参考价值，不作跨模型横向排名。
-- **Arch / PM / Audit 图示标签说明**：[故事 15](/stories/15-arch-pm-audit-meeting) 与对应流程图（`/figures/12-arch-pm-audit.png`）将 2026-07-18 完整记录的 Arch / PM / Audit 分工与 07-25 模型路由浓缩在一张示意图中；图中“工作审计.md”对应群聊原词“会议缺陷”，“PM 的小弟 reviewer”为对多层子 Agent 的图示化称呼。
+- **Arch / PM / Audit 图示标签说明**：[故事 15](/stories/15-arch-pm-audit-meeting) 与对应流程图（`/figures/12-arch-pm-audit.svg`）将 2026-07-18 完整记录的 Arch / PM / Audit 分工与 07-25 模型路由浓缩在一张示意图中。
 
 ### 3.3 实名呈现与《社区故事》脱敏原则
 

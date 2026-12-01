@@ -1,4 +1,4 @@
-# 第一章｜Humanize 1 与双范式
+# Humanize 1 与双范式
 
 2026 年初，当大家聊起编程的时候，嘴边挂着的都是 Vibe Coding。它的典型特点是：Human 提出需求，然后让 Agent 来编写代码。
 
@@ -47,7 +47,7 @@ Humanize 1.0 的起点是很朴素的。作为这个项目的发起者，刘思�
 - **Goal Tracker**：把不可变的终极目标、验收标准（Acceptance Criteria）和可变的阶段任务分开维护，每一轮都对照源头核对，防止目标漂移；
 - **周期性全局检查与停滞熔断（Full Alignment Check & Circuit Breaker）**：定期跳出局部修补做一次全盘核查，如果系统连续多轮停滞不前，就自动触发熔断退出，避免继续空转。
 
-![Humanize 1.0 RLCR 反馈循环](https://raw.githubusercontent.com/PolyArch/humanize/main/docs/images/rlcr-workflow.svg)
+![Humanize 1.0 RLCR 反馈循环](/figures/01-rlcr-workflow.svg)
 
 *图 1-1：Humanize 1.0 官方仓库的 RLCR 反馈循环。*
 

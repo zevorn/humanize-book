@@ -1,46 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-labelledby="title desc">
-  <title id="title">Subagent 与 Agent Teams 协作拓扑</title>
-  <desc id="desc">左侧是 Leader 通过独立上下文和产物汇总管理 Subagent，右侧是 Agent Teams 或 Swarm 中 Agent 之间直接通信形成的网状拓扑。</desc>
-  <rect width="1080" height="540" fill="#fbfaf7"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="42" y="44" font-size="25" font-weight="650" fill="#1f2933">多 Agent：数量之外，先看协作拓扑</text>
-    <text x="42" y="73" font-size="15" fill="#68737d">社区争论的重点从“开多少个 Agent”转向上下文、通信、权限和可观察性</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-Agent Collaboration Topologies: Subagents vs Agent Teams</title>
+  <desc id="desc">Left panel shows Subagents in Hub-and-Spoke Isolation where a Controller dispatches isolated Worktree Subagents and merges results back via files or PRs. Right panel shows Agent Teams or Swarm in a Peer-to-Peer Mesh with O(N squared) messaging links, hidden black-box communication, and 3x to 10x coordination overhead.</desc>
 
-    <rect x="35" y="105" width="480" height="365" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="65" y="145" font-size="18" font-weight="bold" fill="#2563eb">Subagent：集中汇总</text>
-    <text x="65" y="170" font-size="13" fill="#64748b">子任务独立，结果通过文件或 Artifact 回到 Leader</text>
-    <rect x="195" y="205" width="160" height="60" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
-    <text x="275" y="230" text-anchor="middle" font-size="12" font-style="italic" fill="#2563eb">Leader</text>
-    <text x="275" y="251" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">计划 / 汇总 / 放行</text>
-    <line x1="275" y1="265" x2="275" y2="305" stroke="#7b8792" stroke-width="2"/>
-    <line x1="275" y1="305" x2="130" y2="350" stroke="#7b8792" stroke-width="2"/>
-    <line x1="275" y1="305" x2="275" y2="350" stroke="#7b8792" stroke-width="2"/>
-    <line x1="275" y1="305" x2="420" y2="350" stroke="#7b8792" stroke-width="2"/>
-    <rect x="75" y="350" width="110" height="52" rx="9" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <rect x="220" y="350" width="110" height="52" rx="9" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <rect x="365" y="350" width="110" height="52" rx="9" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <text x="130" y="381" text-anchor="middle" font-size="14" fill="#9a3412">Build A</text>
-    <text x="275" y="381" text-anchor="middle" font-size="14" fill="#9a3412">Build B</text>
-    <text x="420" y="381" text-anchor="middle" font-size="14" fill="#9a3412">Explore C</text>
-    <text x="275" y="438" text-anchor="middle" font-size="12" fill="#52606d">优点：边界清楚、容易审计</text>
+  <defs>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
+    </marker>
+    <marker id="arr-done" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2a9468"/>
+    </marker>
+  </defs>
 
-    <rect x="565" y="105" width="480" height="365" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="595" y="145" font-size="18" font-weight="bold" fill="#a855f7">Agent Teams / Swarm：网状通信</text>
-    <text x="595" y="170" font-size="13" fill="#64748b">Agent 之间可以直接交流，探索空间更大，黑盒也更大</text>
-    <line x1="690" y1="265" x2="835" y2="235" stroke="#a855f7" stroke-width="2"/>
-    <line x1="835" y1="235" x2="930" y2="330" stroke="#a855f7" stroke-width="2"/>
-    <line x1="930" y1="330" x2="760" y2="390" stroke="#a855f7" stroke-width="2"/>
-    <line x1="760" y1="390" x2="690" y2="265" stroke="#a855f7" stroke-width="2"/>
-    <line x1="690" y1="265" x2="930" y2="330" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 4"/>
-    <line x1="835" y1="235" x2="760" y2="390" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 4"/>
-    <circle cx="690" cy="265" r="38" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <circle cx="835" cy="235" r="38" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <circle cx="930" cy="330" r="38" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <circle cx="760" cy="390" r="38" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <text x="690" y="270" text-anchor="middle" font-size="14" fill="#7c3aed">A</text>
-    <text x="835" y="240" text-anchor="middle" font-size="14" fill="#7c3aed">B</text>
-    <text x="930" y="335" text-anchor="middle" font-size="14" fill="#7c3aed">C</text>
-    <text x="760" y="395" text-anchor="middle" font-size="14" fill="#7c3aed">D</text>
-    <text x="805" y="438" text-anchor="middle" font-size="12" fill="#52606d">优点：发散和协商；风险：上下文不可见、协调成本高</text>
+  <!-- Canvas & 40px construction grid -->
+  <rect width="1040" height="600" fill="#f4f8f9"/>
+  <rect width="1040" height="600" fill="url(#grid-40)"/>
+
+  <!-- Top signature brand bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 1.3 | MULTI-AGENT COLLABORATION TOPOLOGY</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Beyond Agent Count: Subagents vs. Agent Teams</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Community debate shifted from scaling agent counts to context isolation, tool permissions, and observability</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- ==================== LEFT PANEL: SUBAGENTS ==================== -->
+    <rect x="40" y="124" width="472" height="402" rx="2" fill="#141a1f"/>
+    <rect x="36" y="120" width="472" height="402" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="120" width="472" height="4" fill="#1fb3c7"/>
+
+    <text x="52" y="146" font-size="15" font-weight="700" fill="#141a1f">Subagents (Hub-and-Spoke Isolation)</text>
+    <text x="52" y="164" font-size="11.5" fill="#5d6a72">Isolated tasks merge back through explicit files, artifacts, or PRs</text>
+    <rect x="382" y="132" width="110" height="22" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="437" y="147" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0b7080">HUB &amp; SPOKE</text>
+
+    <!-- Left Topology Diagram Box -->
+    <rect x="52" y="178" width="440" height="224" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+
+    <!-- Controller Node -->
+    <rect x="136" y="192" width="272" height="54" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.8"/>
+    <text x="272" y="211" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0b7080">CONTROLLER / LEADER</text>
+    <text x="272" y="232" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">Plan | Dispatch | Review | Merge</text>
+
+    <!-- Dual vertical channel between Controller and Bus -->
+    <line x1="264" y1="246" x2="264" y2="278" stroke="#1fb3c7" stroke-width="2"/>
+    <line x1="280" y1="282" x2="280" y2="250" stroke="#2a9468" stroke-width="2" marker-end="url(#arr-done)"/>
+    <text x="252" y="268" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#0b7080">Dispatch plan</text>
+    <text x="292" y="268" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#2a9468">File / PR merge</text>
+
+    <!-- Horizontal Distribution Bus -->
+    <line x1="124" y1="280" x2="420" y2="280" stroke="#1fb3c7" stroke-width="2"/>
+    <line x1="124" y1="280" x2="124" y2="306" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <line x1="272" y1="280" x2="272" y2="306" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <line x1="420" y1="280" x2="420" y2="306" stroke="#1fb3c7" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+    <!-- 3 Isolated Worktree Subagents -->
+    <rect x="64" y="310" width="120" height="62" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="64" y="310" width="120" height="20" rx="2" fill="#e8f0f2"/>
+    <text x="124" y="324" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#435058">git worktree</text>
+    <text x="124" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">Build A</text>
+    <text x="124" y="364" text-anchor="middle" font-size="10.5" fill="#5d6a72">Isolated context</text>
+
+    <rect x="212" y="310" width="120" height="62" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="212" y="310" width="120" height="20" rx="2" fill="#e8f0f2"/>
+    <text x="272" y="324" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#435058">git worktree</text>
+    <text x="272" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">Build B</text>
+    <text x="272" y="364" text-anchor="middle" font-size="10.5" fill="#5d6a72">Isolated context</text>
+
+    <rect x="360" y="310" width="120" height="62" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.5"/>
+    <rect x="360" y="310" width="120" height="20" rx="2" fill="#e8f0f2"/>
+    <text x="420" y="324" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#435058">git worktree</text>
+    <text x="420" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">Explore C</text>
+    <text x="420" y="364" text-anchor="middle" font-size="10.5" fill="#5d6a72">Isolated context</text>
+
+    <text x="272" y="392" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#0b7080">Peer chat tools stripped | Hard worktree boundaries</text>
+
+    <!-- Left Tradeoff Summary -->
+    <rect x="52" y="412" width="440" height="96" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
+    <text x="66" y="430" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4a7700">STRENGTHS &amp; BOUNDARIES</text>
+    <g font-size="11.5" fill="#435058">
+      <text x="66" y="450">+ Clear boundaries, auditable file diffs, easy rollback</text>
+      <text x="66" y="469">+ Verified run: 22 subagents, ~47K LOC in 3.5h, 0 compaction</text>
+      <text x="66" y="488">! Tradeoff: single Controller context and I/O can bottleneck</text>
+    </g>
+
+    <!-- ==================== RIGHT PANEL: AGENT TEAMS / SWARM ==================== -->
+    <rect x="532" y="120" width="472" height="402" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.4"/>
+    <rect x="532" y="120" width="472" height="4" fill="#8b72d6"/>
+
+    <text x="548" y="146" font-size="15" font-weight="700" fill="#141a1f">Agent Teams / Swarm (Mesh)</text>
+    <text x="548" y="164" font-size="11.5" fill="#5d6a72">Agents message peers directly; wider exploration, opaque box</text>
+    <rect x="868" y="130" width="120" height="22" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="928" y="145" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#5c43a8">PEER-TO-PEER</text>
+
+    <!-- Right Topology Diagram Box -->
+    <rect x="548" y="178" width="440" height="224" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+
+    <!-- Full Mesh Edges (drawn behind nodes) -->
+    <line x1="718" y1="226" x2="818" y2="226" stroke="#8b72d6" stroke-width="2"/>
+    <line x1="718" y1="336" x2="818" y2="336" stroke="#8b72d6" stroke-width="2"/>
+    <line x1="668" y1="248" x2="668" y2="314" stroke="#8b72d6" stroke-width="2"/>
+    <line x1="868" y1="248" x2="868" y2="314" stroke="#8b72d6" stroke-width="2"/>
+    <line x1="718" y1="248" x2="818" y2="314" stroke="#ec6fa3" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <line x1="818" y1="248" x2="718" y2="314" stroke="#ec6fa3" stroke-width="1.8" stroke-dasharray="5 4"/>
+
+    <!-- 4 Mesh Peer Nodes -->
+    <rect x="618" y="204" width="100" height="44" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.8"/>
+    <text x="668" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#5c43a8">Agent A</text>
+
+    <rect x="818" y="204" width="100" height="44" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.8"/>
+    <text x="868" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#5c43a8">Agent B</text>
+
+    <rect x="618" y="314" width="100" height="44" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.8"/>
+    <text x="668" y="341" text-anchor="middle" font-size="13" font-weight="700" fill="#5c43a8">Agent C</text>
+
+    <rect x="818" y="314" width="100" height="44" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.8"/>
+    <text x="868" y="341" text-anchor="middle" font-size="13" font-weight="700" fill="#5c43a8">Agent D</text>
+
+    <!-- Center Black-Box Callout Plate (sits cleanly over diagonal intersection) -->
+    <rect x="694" y="267" width="148" height="28" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.4"/>
+    <text x="768" y="285" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#b83a72">HIDDEN BLACK-BOX CHAT</text>
+
+    <text x="768" y="392" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#b83a72">O(N^2) mesh links | Side-channel state hidden from Human</text>
+
+    <!-- Right Risk Summary -->
+    <rect x="548" y="412" width="440" height="96" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.2"/>
+    <text x="562" y="430" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#b83a72">STRENGTHS &amp; COORDINATION RISKS</text>
+    <g font-size="11" fill="#435058">
+      <text x="562" y="450">+ High exploration freedom and negotiation on open tasks</text>
+      <text x="562" y="469">! Hidden peer chatter creates an unauditable black box</text>
+      <text x="562" y="488">! Multi-agent overhead burns 3x to 10x tokens vs. single agent</text>
+    </g>
+
+    <!-- Bottom Takeaway Bar -->
+    <rect x="36" y="538" width="968" height="32" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="520" y="558" text-anchor="middle" font-size="12" font-weight="600" fill="#435058">Rule of Thumb: Enforce isolation via tool stripping and git worktrees for deterministic execution (harness {/batch {build-review}}).</text>
   </g>
 </svg>

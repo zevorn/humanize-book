@@ -1,4 +1,4 @@
-# 第三章｜Humanize 2.0 运行时
+# Humanize 2.0 运行时
 
 接连放弃自造 DSL 和自研终端 Agent 之后，2026 年 7 月 24 日建仓的 [humanfia/humanize](https://github.com/humanfia/humanize)（命令名 `hmz`，采用 Apache-2.0 协议）走上了一条很克制的工程路线。这个仓库由张子健（Zijian Zhang）主导核心代码实现，刘思皓（Sihao Liu）、朱力耕（Ligeng Zhu）以及社区贡献者共同参与。项目推进节奏比较稳定：10 月 10 日发布 `v0.1.0`，10 月 17 日推出 `v0.2.0`，到 11 月 22 日的 `v0.3.0` 时，已经补齐了 `Outworlder`、`Ai-chan`、网页端与桌面端等主要能力。
 

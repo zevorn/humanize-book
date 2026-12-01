@@ -1,28 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
-  <title id="title">Monitor Loop 长程任务监控</title>
-  <desc id="desc">Worker 负责长程执行，独立 Monitor 定期检查目标偏移与事实错误，必要时通知 Human 开发者，并在获批后把反馈注入 Worker。</desc>
-  <rect width="1100" height="500" fill="#fbfaf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="594" viewBox="0 0 1040 594" role="img" aria-labelledby="title desc">
+  <title id="title">Monitor Loop Architecture (monitor-codex-goal)</title>
+  <desc id="desc">Architecture of Monitor Loop (monitor-codex-goal): a Codex /goal worker runs inside tmux while an independent Claude Code /loop 1h observer reads transcripts, git diff, and artifacts every hour. On goal drift, stalls, or stubbing, it alerts Human via Mobile Remote Control for tiered approval, then injects the approved Steer Prompt back into the worker tmux session.</desc>
+
   <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#7b8792"/></marker>
-    <marker id="purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#a855f7"/></marker>
-    <marker id="green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#22c55e"/></marker>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow-lavender" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#5c43a8"/>
+    </marker>
+    <marker id="arrow-cyan" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#0b7080"/>
+    </marker>
+    <marker id="arrow-pink" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#b83a72"/>
+    </marker>
   </defs>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="42" y="46" font-size="25" font-weight="650" fill="#1f2933">Monitor Loop：让 Human 只在需要时回来</text>
-    <text x="42" y="75" font-size="15" fill="#68737d">把高频、机械的值守交给外部 Monitor，把 Human 留给方向、策略和责任判断</text>
-    <line x1="275" y1="235" x2="400" y2="235" stroke="#7b8792" stroke-width="2" marker-end="url(#arrow)"/>
-    <line x1="675" y1="235" x2="800" y2="235" stroke="#7b8792" stroke-width="2" marker-end="url(#arrow)"/>
-    <path d="M 535 190 C 535 120, 205 120, 205 190" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#purple)"/>
-    <text x="370" y="112" text-anchor="middle" font-size="13" font-style="italic" fill="#7c3aed">定时读取 Goal、代码库与 Transcript</text>
-    <path d="M 800 300 C 700 430, 340 430, 275 300" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#green)"/>
-    <text x="540" y="445" text-anchor="middle" font-size="13" font-style="italic" fill="#15803d">Steer Prompt / 受控反馈回流 Worker</text>
-    <rect x="70" y="190" width="205" height="95" rx="12" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <text x="172" y="225" text-anchor="middle" font-size="13" fill="#c2410c">Worker</text><text x="172" y="252" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Codex /goal</text><text x="172" y="272" text-anchor="middle" font-size="12" fill="#9a3412">长程执行与产出</text>
-    <rect x="400" y="190" width="275" height="95" rx="12" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <text x="537" y="225" text-anchor="middle" font-size="13" fill="#7c3aed">Monitor</text><text x="537" y="252" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">Claude /loop</text><text x="537" y="272" text-anchor="middle" font-size="12" fill="#7c3aed">Goal Drift · Stub · 事实错误</text>
-    <rect x="800" y="190" width="220" height="95" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
-    <text x="910" y="225" text-anchor="middle" font-size="13" fill="#2563eb">Human 决策者</text><text x="910" y="252" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">手机 / Remote</text><text x="910" y="272" text-anchor="middle" font-size="12" fill="#2563eb">审批新方向与优先级</text>
-    <rect x="400" y="335" width="275" height="45" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
-    <text x="537" y="363" text-anchor="middle" font-size="13" fill="#475569">Human 只处理异常与不可自动化判断</text>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="594" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="594" fill="url(#grid40)"/>
+
+  <!-- Mandatory Top 4px Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Header Grammar -->
+  <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 5.2 | MONITOR LOOP ARCHITECTURE (MONITOR-CODEX-GOAL)</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Monitor Loop: External Timekeeping &amp; Tiered Mobile Approval</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Offloads hourly drift watch to a cross-model observer so Human handles only strategy pivots</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- ==================== TOP OBSERVATION CHANNEL (WORKER -> MONITOR) ==================== -->
+  <path d="M 176 194 L 176 138 L 520 138 L 520 190" fill="none" stroke="#5c43a8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-lavender)"/>
+  <rect x="200" y="123" width="296" height="30" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+  <text x="348" y="142" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#5c43a8">Reads transcript, git diff &amp; artifacts</text>
+
+  <!-- Hourly Cadence Badge above Monitor -->
+  <rect x="556" y="164" width="104" height="24" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+  <text x="608" y="180" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#80590c">CADENCE: 1H</text>
+
+  <!-- ==================== COLUMN 1: WORKER (CODEX /GOAL IN TMUX) ==================== -->
+  <g>
+    <rect x="36" y="196" width="280" height="216" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="196" width="280" height="4" fill="#1fb3c7"/>
+    <text x="50" y="220" class="mono" font-size="10" font-weight="700" fill="#0b7080">WORKER | EXECUTION ENGINE</text>
+    <text x="50" y="246" class="sans" font-size="17" font-weight="700" fill="#141a1f">Codex /goal</text>
+
+    <rect x="50" y="258" width="252" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="176" y="274" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0b7080">Running in tmux TUI</text>
+
+    <text x="50" y="302" class="sans" font-size="11.5" fill="#435058">Long-horizon code &amp; test execution</text>
+    <text x="50" y="322" class="sans" font-size="11.5" fill="#435058">Repeated context compaction erases</text>
+    <text x="50" y="338" class="sans" font-size="11.5" fill="#435058">internal sense of elapsed wall time</text>
+
+    <rect x="50" y="354" width="252" height="44" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="62" y="371" class="mono" font-size="9.5" font-weight="700" fill="#141a1f">FAILURE MODE</text>
+    <text x="62" y="388" class="sans" font-size="11" fill="#5d6a72">5-6h stall or stubbing with no errors</text>
   </g>
+
+  <!-- Arrow 1 -> 2 (Hourly Snapshot) -->
+  <text x="348" y="294" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0b7080">1H POLL</text>
+  <line x1="316" y1="304" x2="376" y2="304" stroke="#0b7080" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- ==================== COLUMN 2: OBSERVER (CLAUDE CODE /LOOP 1H, FOCAL) ==================== -->
+  <g>
+    <rect x="384" y="200" width="280" height="216" rx="2" fill="#141a1f"/>
+    <rect x="380" y="196" width="280" height="216" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="380" y="196" width="280" height="4" fill="#8b72d6"/>
+    <text x="394" y="220" class="mono" font-size="10" font-weight="700" fill="#5c43a8">OBSERVER | CROSS-MODEL</text>
+    <text x="394" y="246" class="sans" font-size="16" font-weight="700" fill="#141a1f">Claude Code /loop 1h</text>
+
+    <rect x="394" y="258" width="252" height="24" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="520" y="274" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5c43a8">Skill: monitor-codex-goal</text>
+
+    <text x="394" y="302" class="sans" font-size="11.5" fill="#435058">Holds external wall-clock timeline</text>
+    <text x="394" y="322" class="sans" font-size="11.5" fill="#435058">0-3h: allows free exploration</text>
+    <text x="394" y="340" class="sans" font-size="11.5" fill="#435058">5h+: flags drift, stalls, or stubs</text>
+
+    <rect x="394" y="354" width="252" height="44" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="406" y="371" class="mono" font-size="9.5" font-weight="700" fill="#80590c">DEFAULT: ZERO INJECTION</text>
+    <text x="406" y="388" class="sans" font-size="11" fill="#435058">Silent log; drafts Steer Prompt on drift</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 (Drift / Stall Alert) -->
+  <text x="692" y="281" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#b83a72">DRIFT /</text>
+  <text x="692" y="294" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#b83a72">STALL</text>
+  <line x1="664" y1="304" x2="720" y2="304" stroke="#b83a72" stroke-width="2" marker-end="url(#arrow-pink)"/>
+
+  <!-- ==================== COLUMN 3: HUMAN (MOBILE REMOTE CONTROL) ==================== -->
+  <g>
+    <rect x="724" y="196" width="280" height="216" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="724" y="196" width="280" height="4" fill="#ec6fa3"/>
+    <text x="738" y="220" class="mono" font-size="10" font-weight="700" fill="#b83a72">HUMAN | DECISION GATE</text>
+    <text x="738" y="246" class="sans" font-size="16" font-weight="700" fill="#141a1f">Mobile Remote Control</text>
+
+    <rect x="738" y="258" width="252" height="24" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="864" y="274" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">Tiered Human Approval</text>
+
+    <text x="738" y="302" class="sans" font-size="11.5" fill="#435058"><tspan font-weight="700" fill="#5d6a72">T1 Silent:</tspan> Routine status only</text>
+    <text x="738" y="322" class="sans" font-size="11.5" fill="#435058"><tspan font-weight="700" fill="#80590c">T2 Auto:</tspan> Guard fixed rules/stubs</text>
+    <text x="738" y="342" class="sans" font-size="11.5" fill="#435058"><tspan font-weight="700" fill="#b83a72">T3 Phone:</tspan> Approve strategy pivots</text>
+
+    <rect x="738" y="354" width="252" height="44" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="750" y="371" class="mono" font-size="9.5" font-weight="700" fill="#141a1f">LEVERAGE: 10 CONCURRENT LOOPS</text>
+    <text x="750" y="388" class="sans" font-size="11" fill="#435058">Managed by 1 Human from a phone</text>
+  </g>
+
+  <!-- ==================== BOTTOM STEER INJECTION CHANNEL (HUMAN -> WORKER) ==================== -->
+  <path d="M 864 412 L 864 462 L 176 462 L 176 416" fill="none" stroke="#0b7080" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <rect x="304" y="446" width="432" height="32" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+  <text x="520" y="466" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0b7080">Approved Steer Prompt injected back into Worker tmux</text>
+
+  <!-- ==================== BOTTOM SUMMARY BANNER ==================== -->
+  <rect x="40" y="510" width="964" height="54" rx="2" fill="#76b900"/>
+  <rect x="36" y="506" width="964" height="54" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+  <rect x="52" y="520" width="122" height="26" rx="2" fill="#76b900"/>
+  <text x="113" y="537" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">DESIGN GOAL</text>
+  <text x="190" y="529" class="sans" font-size="13" font-weight="700" fill="#141a1f">Automate hourly vigilance with a cross-model observer; reserve Human for direction &amp; policy.</text>
+  <text x="190" y="548" class="sans" font-size="11.5" fill="#435058">Scales oversight from 3 manual /goal threads to 10 concurrent long-horizon runs via Mobile Remote Control.</text>
 </svg>

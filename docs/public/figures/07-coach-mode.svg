@@ -1,25 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="500" viewBox="0 0 1060 500" role="img" aria-labelledby="title desc">
-  <title id="title">Human Harness 与 Coach Mode</title>
-  <desc id="desc">Agent 分层生成计划，每个关键阶段通过理解检查和 Human 放行，避免 Human 只在计划完成后才发现设计已经偏离。</desc>
-  <rect width="1060" height="500" fill="#fbfaf7"/>
-  <defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#7b8792"/></marker></defs>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="42" y="46" font-size="25" font-weight="650" fill="#1f2933">Human Harness：把 Human 带进关键决策点</text>
-    <text x="42" y="75" font-size="15" fill="#68737d">Coach Mode 跳过全量 Trace 阅读，在 Plan 展开的关键节点直接检查记忆、理解与放行</text>
-    <line x1="185" y1="225" x2="260" y2="225" stroke="#7b8792" stroke-width="2" marker-end="url(#arrow)"/>
-    <line x1="425" y1="225" x2="500" y2="225" stroke="#7b8792" stroke-width="2" marker-end="url(#arrow)"/>
-    <line x1="665" y1="225" x2="740" y2="225" stroke="#7b8792" stroke-width="2" marker-end="url(#arrow)"/>
-    <rect x="40" y="185" width="145" height="80" rx="11" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
-    <text x="112" y="218" text-anchor="middle" font-size="13" fill="#2563eb">Agent</text><text x="112" y="242" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">First-pass Plan</text>
-    <rect x="260" y="185" width="165" height="80" rx="11" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
-    <text x="342" y="218" text-anchor="middle" font-size="13" fill="#c2410c">Comprehension</text><text x="342" y="242" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">记忆 / 自检 / 教育</text>
-    <rect x="500" y="185" width="165" height="80" rx="11" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
-    <text x="582" y="218" text-anchor="middle" font-size="13" fill="#7c3aed">Human Gate</text><text x="582" y="242" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">理解后放行</text>
-    <rect x="740" y="185" width="175" height="80" rx="11" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
-    <text x="827" y="218" text-anchor="middle" font-size="13" fill="#15803d">Next Layer</text><text x="827" y="242" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">继续展开 Plan</text>
-    <path d="M 582 265 C 582 350, 340 350, 340 265" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-    <text x="455" y="365" text-anchor="middle" font-size="13" fill="#7c3aed">回答偏差：回到设计意图、AI 方案或背景知识缺口</text>
-    <rect x="40" y="415" width="875" height="42" rx="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
-    <text x="477" y="442" text-anchor="middle" font-size="14" fill="#475569">Human Harness 的目标：将确认前移到规划各层，让 Human 始终与产物保持认知同步。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" role="img" aria-labelledby="title desc">
+  <title id="title">Human Harness and Coach Mode (PR #159 gen-plan --coach)</title>
+  <desc id="desc">Pre-execution comprehension gate diagram for Human Harness and Coach Mode (PR #159 gen-plan --coach). Shows four embedded planning checkpoints feeding a four-stage gate: Plan Generation -> Tiered Comprehension Quiz (Recall, Self-Check, Teach) -> Human Sign-Off (no bare Yes/No) -> Automated RLCR Execution, with a mismatch revision loop returning to clarify intent or revise the plan.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow-ink" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arrow-cyan" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#0b7080"/>
+    </marker>
+    <marker id="arrow-pink" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#b83a72"/>
+    </marker>
+    <marker id="arrow-done" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#2a9468"/>
+    </marker>
+    <marker id="arrow-muted" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#5d6a72"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="560" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="560" fill="url(#grid40)"/>
+
+  <!-- Mandatory Top 4px Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Header Grammar -->
+  <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 5.1 | HUMAN HARNESS &amp; COACH MODE (PR #159)</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Coach Mode: Pre-Execution Comprehension Gate</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Embeds tiered Recall, Self-Check, and Teach checks into gen-plan --coach before automated RLCR execution</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- Embedded 4 Planning Checkpoints Strip -->
+  <rect x="36" y="114" width="968" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="52" y="137" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">4 CHECKPOINTS:</text>
+
+  <rect x="166" y="122" width="184" height="22" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="258" y="137" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">1. First-Pass Analysis</text>
+  <line x1="352" y1="133" x2="372" y2="133" stroke="#5d6a72" stroke-width="1.2" marker-end="url(#arrow-muted)"/>
+
+  <rect x="376" y="122" width="162" height="22" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="457" y="137" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">2. Candidate Plan</text>
+  <line x1="540" y1="133" x2="560" y2="133" stroke="#5d6a72" stroke-width="1.2" marker-end="url(#arrow-muted)"/>
+
+  <rect x="564" y="122" width="194" height="22" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="661" y="137" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">3. Convergence Rounds</text>
+  <line x1="760" y1="133" x2="780" y2="133" stroke="#5d6a72" stroke-width="1.2" marker-end="url(#arrow-muted)"/>
+
+  <rect x="784" y="122" width="174" height="22" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="871" y="137" text-anchor="middle" class="mono" font-size="10.5" fill="#435058">4. Final Plan Write</text>
+
+  <!-- ==================== STAGE 1: PLAN GENERATION ==================== -->
+  <g>
+    <rect x="36" y="170" width="198" height="190" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="170" width="198" height="4" fill="#8b72d6"/>
+    <text x="50" y="194" class="mono" font-size="10" font-weight="700" fill="#5c43a8">STAGE 1 | AGENT</text>
+    <text x="50" y="218" class="sans" font-size="15.5" font-weight="700" fill="#141a1f">Plan Generation</text>
+
+    <rect x="50" y="230" width="170" height="24" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="135" y="246" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#5c43a8">gen-plan --coach</text>
+
+    <text x="50" y="278" class="sans" font-size="11.5" fill="#435058">Drafts next plan layer</text>
+    <text x="50" y="300" class="sans" font-size="11.5" fill="#435058">Distills 3-5 key choices</text>
+    <text x="50" y="322" class="sans" font-size="11.5" fill="#435058">Cites source-code facts</text>
+    <text x="50" y="344" class="sans" font-size="11.5" fill="#435058">Pauses before expansion</text>
   </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="234" y1="265" x2="264" y2="265" stroke="#141a1f" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- ==================== STAGE 2: TIERED COMPREHENSION QUIZ (FOCAL) ==================== -->
+  <g>
+    <rect x="272" y="174" width="256" height="190" rx="2" fill="#141a1f"/>
+    <rect x="268" y="170" width="256" height="190" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="268" y="170" width="256" height="4" fill="#d9a440"/>
+    <text x="282" y="194" class="mono" font-size="10" font-weight="700" fill="#80590c">STAGE 2 | COMPREHENSION GATE</text>
+    <text x="282" y="218" class="sans" font-size="15.5" font-weight="700" fill="#141a1f">Tiered Quiz (3 Modes)</text>
+
+    <!-- Mode 1: Recall -->
+    <rect x="282" y="232" width="228" height="34" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="292" y="253" class="sans" font-size="11" fill="#141a1f"><tspan font-weight="700" fill="#80590c">1. Recall</tspan> | Verify prior intent</text>
+
+    <!-- Mode 2: Self-Check -->
+    <rect x="282" y="274" width="228" height="34" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="292" y="295" class="sans" font-size="11" fill="#141a1f"><tspan font-weight="700" fill="#b83a72">2. Self-Check</tspan> | Audit AI plan</text>
+
+    <!-- Mode 3: Teach -->
+    <rect x="282" y="316" width="228" height="34" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="292" y="337" class="sans" font-size="11" fill="#141a1f"><tspan font-weight="700" fill="#5c43a8">3. Teach</tspan> | Ground source facts</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="528" y1="265" x2="558" y2="265" stroke="#141a1f" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- ==================== STAGE 3: HUMAN SIGN-OFF ==================== -->
+  <g>
+    <rect x="562" y="170" width="204" height="190" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="562" y="170" width="204" height="4" fill="#ec6fa3"/>
+    <text x="576" y="194" class="mono" font-size="10" font-weight="700" fill="#b83a72">STAGE 3 | HUMAN GATE</text>
+    <text x="576" y="218" class="sans" font-size="15.5" font-weight="700" fill="#141a1f">Human Sign-Off</text>
+
+    <rect x="576" y="230" width="176" height="24" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="664" y="246" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#b83a72">NO BARE YES/NO OR ENTER</text>
+
+    <text x="576" y="276" class="sans" font-size="11.5" fill="#435058">Paraphrases choices &amp;</text>
+    <text x="576" y="292" class="sans" font-size="11.5" fill="#435058">tradeoffs in own words</text>
+    <text x="576" y="320" class="sans" font-size="11.5" font-weight="700" fill="#2a9468">Pass: unlock next layer</text>
+    <text x="576" y="342" class="sans" font-size="11.5" font-weight="700" fill="#b83a72">Mismatch: loop &amp; revise</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 (PASS) -->
+  <text x="783" y="255" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2a9468">PASS</text>
+  <line x1="766" y1="265" x2="798" y2="265" stroke="#2a9468" stroke-width="2" marker-end="url(#arrow-done)"/>
+
+  <!-- ==================== STAGE 4: AUTOMATED RLCR EXECUTION ==================== -->
+  <g>
+    <rect x="802" y="170" width="202" height="190" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="802" y="170" width="202" height="4" fill="#1fb3c7"/>
+    <text x="816" y="194" class="mono" font-size="10" font-weight="700" fill="#0b7080">STAGE 4 | EXECUTION</text>
+    <text x="816" y="218" class="sans" font-size="15.5" font-weight="700" fill="#141a1f">Automated RLCR</text>
+
+    <rect x="816" y="230" width="174" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="903" y="246" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0b7080">HUMAN SYNC VERIFIED</text>
+
+    <text x="816" y="278" class="sans" font-size="11.5" fill="#435058">Expands next plan layer</text>
+    <text x="816" y="300" class="sans" font-size="11.5" fill="#435058">Runs RLCR / Flow loop</text>
+    <text x="816" y="322" class="sans" font-size="11.5" fill="#435058">Verifies code &amp; tests</text>
+    <text x="816" y="344" class="sans" font-size="11.5" fill="#435058">Ships audited artifacts</text>
+  </g>
+
+  <!-- ==================== MISMATCH REVISION FEEDBACK LOOP ==================== -->
+  <path d="M 664 360 L 664 416 L 135 416 L 135 364" fill="none" stroke="#b83a72" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-pink)"/>
+  <line x1="396" y1="416" x2="396" y2="368" stroke="#b83a72" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow-pink)"/>
+
+  <rect x="174" y="400" width="452" height="32" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.2"/>
+  <text x="400" y="420" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#b83a72">MISMATCH -&gt; Clarify intent, revise AI plan, or teach knowledge gap</text>
+
+  <!-- ==================== BOTTOM HUMAN HARNESS PRINCIPLE BANNER ==================== -->
+  <rect x="40" y="472" width="964" height="58" rx="2" fill="#76b900"/>
+  <rect x="36" y="468" width="964" height="58" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+  <rect x="52" y="484" width="136" height="26" rx="2" fill="#76b900"/>
+  <text x="120" y="501" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#141a1f">HUMAN HARNESS</text>
+  <text x="204" y="492" class="sans" font-size="13.5" font-weight="700" fill="#141a1f">Agent Harness makes AI stronger; Human Harness makes Human accountable.</text>
+  <text x="204" y="512" class="sans" font-size="11.5" fill="#435058">Pulls verification upstream into each planning layer instead of dumping full execution traces after completion.</text>
 </svg>

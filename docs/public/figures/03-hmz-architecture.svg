@@ -1,206 +1,232 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc">
-  <title id="title">Humanize 2.0（hmz）三层架构与核心词表关系</title>
-  <desc id="desc">Humanize 2.0 分层架构图：顶层为四类前端（TUI hmz、Humanize Desktop、hmz web、hmz exec CLI）接入本机 Daemon 与 Ai-chan 操作员；中间三层依次为模型层（Token Providers）、Harness 与 Flow 运行时层（Flowverse、Python @flow、Epic 与预算控制、Nous 含 Virtual Nous 回退、Outworlder Human 节点以及 13 款原生 CLI 黑箱节点）和执行环境层（Local、Git Worktree、SSH、Docker、Swarm、Slurm、Apple Container，配合 Fence 沙箱与 CogAnchor 远程映射）。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="686" viewBox="0 0 1040 686" role="img" aria-labelledby="title desc">
+  <title id="title">Humanize 2.0 (hmz) Three-Layer Architecture and Core Vocabulary</title>
+  <desc id="desc">Layered architecture of Humanize 2.0 (hmz): four frontends (Humanize Desktop, Web UI, Terminal TUI, Headless CLI) connect to a unified local Daemon and Ai-chan operator; three decoupled layers separate the Model Layer (token providers), Harness and Flow Runtime (Flowverse, Python @flow, Epic and budgets, Nous with Virtual Nous fallback, Outworlder Human node, and 13 black-box native CLIs), and Execution Runtimes (Local/Worktree, SSH, Docker, Swarm, Apple Container, Slurm) with Fence OS sandbox and CogAnchor remote mapping.</desc>
 
   <defs>
-    <marker id="arr-slate" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#64748b"/>
+    <pattern id="grid-40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
     </marker>
-    <marker id="arr-red" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#c84b28"/>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1fb3c7"/>
     </marker>
-    <marker id="arr-purple" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#6d28d9"/>
+    <marker id="arr-lav" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#8b72d6"/>
     </marker>
-    <marker id="arr-blue" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
-      <polygon points="0 0, 8 3, 0 6" fill="#2563eb"/>
-    </marker>
-    <marker id="arr-teal" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
-      <polygon points="0 0, 9 3, 0 6" fill="#0f766e"/>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#76b900"/>
     </marker>
   </defs>
 
-  <!-- Canvas background -->
-  <rect x="0.5" y="0.5" width="1079" height="619" rx="14" fill="#fbfaf7" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="686" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="686" fill="url(#grid-40)"/>
 
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC',sans-serif">
-    <!-- Header -->
-    <text x="44" y="42" font-size="22" font-weight="700" fill="#1f2933">Humanize 2.0（hmz）三层架构与核心词表关系</text>
-    <text x="44" y="66" font-size="13" fill="#52606d">四类前端统一接入本机 Daemon，中间三层解耦模型供给、Flow 编排运行时与异构执行环境</text>
+  <!-- Mandatory Top Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
 
-    <!-- ==================== TOP ENTRY BAR: FRONTENDS + DAEMON ==================== -->
-    <rect x="36" y="78" width="1008" height="76" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <!-- Left label strip -->
-    <path d="M 48 78 L 156 78 L 156 154 L 48 154 Q 36 154 36 142 L 36 90 Q 36 78 48 78 Z" fill="#f1f5f9"/>
-    <line x1="156" y1="78" x2="156" y2="154" stroke="#cbd5e1" stroke-width="1"/>
-    <text x="96" y="112" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1f2933">顶层入口</text>
-    <text x="96" y="132" text-anchor="middle" font-size="10.5" fill="#52606d">Frontends</text>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Header Grammar -->
+    <rect x="36" y="27" width="24" height="5" fill="#76b900"/>
+    <text x="68" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 3.1 | HUMANIZE 2.0 ARCHITECTURE</text>
+    <text x="36" y="64" font-size="22" font-weight="700" fill="#141a1f">Humanize 2.0 (hmz): Three-Layer Architecture &amp; Core Vocabulary</text>
+    <text x="36" y="86" font-size="13" fill="#435058">Four frontends connect to one unified local Daemon; three layers decouple models, async Flow runtime, and execution hosts.</text>
+    <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
 
-    <!-- 4 Frontend pills -->
-    <rect x="172" y="92" width="110" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
-    <text x="227" y="112" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e40af">TUI 终端</text>
-    <text x="227" y="131" text-anchor="middle" font-size="11.5" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">hmz</text>
+    <!-- ==================== ENTRY BAR: 4 FRONTENDS -> DAEMON + AI-CHAN ==================== -->
+    <rect x="36" y="114" width="968" height="78" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="114" width="104" height="78" fill="#e8f0f2"/>
+    <line x1="140" y1="114" x2="140" y2="192" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="88" y="146" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#435058">ENTRY</text>
+    <text x="88" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">4 Frontends</text>
 
-    <rect x="292" y="92" width="136" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
-    <text x="360" y="112" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e40af">桌面应用</text>
-    <text x="360" y="131" text-anchor="middle" font-size="11" fill="#334155">Humanize Desktop</text>
+    <!-- 4 Frontend Plates -->
+    <rect x="152" y="128" width="114" height="50" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="209" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7080">Desktop</text>
+    <text x="209" y="167" text-anchor="middle" font-size="10.5" fill="#435058">Humanize App</text>
 
-    <rect x="438" y="92" width="114" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
-    <text x="495" y="112" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e40af">Web 面板</text>
-    <text x="495" y="131" text-anchor="middle" font-size="11.5" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">hmz web</text>
+    <rect x="274" y="128" width="104" height="50" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="326" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7080">Web UI</text>
+    <text x="326" y="167" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#435058">hmz web</text>
 
-    <rect x="562" y="92" width="124" height="48" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
-    <text x="624" y="112" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e40af">无头 CLI</text>
-    <text x="624" y="131" text-anchor="middle" font-size="11.5" fill="#334155" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">hmz exec</text>
+    <rect x="386" y="128" width="104" height="50" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="438" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7080">Terminal TUI</text>
+    <text x="438" y="167" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#435058">hmz</text>
 
-    <!-- Arrow into Daemon + Ai-chan -->
-    <line x1="686" y1="116" x2="720" y2="116" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-slate)"/>
-    <text x="703" y="107" text-anchor="middle" font-size="10.5" fill="#52606d">接入</text>
+    <rect x="498" y="128" width="116" height="50" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="556" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0b7080">Headless CLI</text>
+    <text x="556" y="167" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#435058">hmz exec</text>
 
-    <!-- Daemon + Ai-chan composite -->
-    <rect x="724" y="86" width="306" height="60" rx="10" fill="#fef2ee" stroke="#c84b28" stroke-width="1.6"/>
-    <rect x="736" y="94" width="132" height="44" rx="7" fill="#ffffff" stroke="#f4b5a2" stroke-width="1.2"/>
-    <text x="802" y="113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9a3412">本机 Daemon</text>
-    <text x="802" y="130" text-anchor="middle" font-size="10.5" fill="#52606d">状态总线与守护进程</text>
+    <!-- Connector to Daemon -->
+    <line x1="614" y1="153" x2="640" y2="153" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
 
-    <text x="877" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#c84b28">+</text>
+    <!-- Unified Daemon + Ai-chan Box -->
+    <rect x="644" y="122" width="348" height="62" rx="2" fill="#e8f0f2" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="654" y="130" width="152" height="46" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="730" y="149" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141a1f">Unified Daemon</text>
+    <text x="730" y="167" text-anchor="middle" font-size="10.5" fill="#435058">State bus &amp; Epic host</text>
 
-    <rect x="886" y="94" width="132" height="44" rx="7" fill="#ffffff" stroke="#f4b5a2" stroke-width="1.2"/>
-    <text x="952" y="113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9a3412">Ai-chan 操作员</text>
-    <text x="952" y="130" text-anchor="middle" font-size="10.5" fill="#52606d">常驻对话与任务调度</text>
+    <text x="818" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#141a1f">+</text>
 
-    <!-- Right-side control bus from Daemon + Ai-chan down to Runtime Layer -->
-    <path d="M 1030 154 L 1030 372 L 1012 372" fill="none" stroke="#c84b28" stroke-width="2" marker-end="url(#arr-red)"/>
-    <text x="1020" y="172" text-anchor="end" font-size="10.5" font-weight="600" fill="#c84b28">Daemon 控制与观测通道 ↓</text>
+    <rect x="830" y="130" width="152" height="46" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="906" y="149" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">Ai-chan</text>
+    <text x="906" y="167" text-anchor="middle" font-size="10.5" fill="#435058">Operator Agent</text>
+
+    <!-- Right-side Daemon Control Bus -->
+    <path d="M 986 192 L 986 410 L 972 410" fill="none" stroke="#141a1f" stroke-width="2" marker-end="url(#arr-ink)"/>
+    <text x="1001" y="302" text-anchor="middle" transform="rotate(90 1001 302)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#435058">DAEMON CONTROL &amp; TRACE BUS</text>
 
     <!-- ==================== LAYER 1: MODEL LAYER ==================== -->
-    <rect x="36" y="182" width="972" height="76" rx="12" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
-    <path d="M 48 182 L 156 182 L 156 258 L 48 258 Q 36 258 36 246 L 36 194 Q 36 182 48 182 Z" fill="#f5f3ff"/>
-    <line x1="156" y1="182" x2="156" y2="258" stroke="#ddd6fe" stroke-width="1"/>
-    <text x="96" y="216" text-anchor="middle" font-size="14" font-weight="700" fill="#5b21b6">模型层</text>
-    <text x="96" y="236" text-anchor="middle" font-size="10.5" fill="#6d28d9">Token Providers</text>
+    <rect x="36" y="212" width="930" height="76" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="212" width="5" height="76" fill="#8b72d6"/>
+    <rect x="41" y="212" width="99" height="76" fill="#ede8fb"/>
+    <line x1="140" y1="212" x2="140" y2="288" stroke="#8b72d6" stroke-width="1"/>
+    <text x="90" y="238" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#5c43a8">LAYER 01</text>
+    <text x="90" y="256" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">Models</text>
+    <text x="90" y="273" text-anchor="middle" font-size="10" fill="#5c43a8">Token Supply</text>
 
-    <!-- 5 Model Provider pills -->
-    <rect x="172" y="200" width="144" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
-    <text x="244" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">GPT-5.6 Sol</text>
+    <!-- 5 Model Provider Chips -->
+    <rect x="152" y="230" width="134" height="40" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="219" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">GPT-5.6 Sol</text>
 
-    <rect x="328" y="200" width="212" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
-    <text x="434" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">Claude Opus 5 &amp; Fable 5</text>
+    <rect x="296" y="230" width="194" height="40" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="393" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">Claude Opus 5 &amp; Fable 5</text>
 
-    <rect x="552" y="200" width="116" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
-    <text x="610" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">Kimi K3</text>
+    <rect x="500" y="230" width="102" height="40" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="551" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">Kimi K3</text>
 
-    <rect x="680" y="200" width="164" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
-    <text x="762" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">DeepSeek-V4 Pro</text>
+    <rect x="612" y="230" width="164" height="40" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="694" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">DeepSeek-V4 Pro</text>
 
-    <rect x="856" y="200" width="136" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
-    <text x="924" y="225" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">LiteLLM 代理</text>
+    <rect x="786" y="230" width="166" height="40" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="869" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">LiteLLM Proxy</text>
 
     <!-- Connector Layer 1 -> Layer 2 -->
-    <line x1="582" y1="258" x2="582" y2="278" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
-    <text x="594" y="272" font-size="11" font-weight="600" fill="#6d28d9">推理能力与 Token 供给</text>
+    <line x1="554" y1="288" x2="554" y2="310" stroke="#8b72d6" stroke-width="1.8" marker-end="url(#arr-lav)"/>
+    <text x="568" y="303" font-size="11" font-weight="600" fill="#5c43a8">Reasoning &amp; Token Supply</text>
 
     <!-- ==================== LAYER 2: HARNESS & FLOW RUNTIME ==================== -->
-    <rect x="36" y="282" width="972" height="182" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
-    <path d="M 48 282 L 156 282 L 156 464 L 48 464 Q 36 464 36 452 L 36 294 Q 36 282 48 282 Z" fill="#eff6ff"/>
-    <line x1="156" y1="282" x2="156" y2="464" stroke="#bfdbfe" stroke-width="1"/>
-    <text x="96" y="356" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">Harness 与</text>
-    <text x="96" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">Flow 运行时</text>
-    <text x="96" y="398" text-anchor="middle" font-size="10.5" fill="#2563eb">Core Runtime</text>
+    <rect x="36" y="316" width="930" height="190" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="316" width="5" height="190" fill="#1fb3c7"/>
+    <rect x="41" y="316" width="99" height="190" fill="#dff4f7"/>
+    <line x1="140" y1="316" x2="140" y2="506" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="90" y="392" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0b7080">LAYER 02</text>
+    <text x="90" y="411" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">hmz</text>
+    <text x="90" y="429" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">Runtime</text>
+    <text x="90" y="447" text-anchor="middle" font-size="10" fill="#0b7080">Core Engine</text>
 
     <!-- Step 1: Flowverse -->
-    <rect x="170" y="308" width="124" height="130" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
-    <text x="232" y="338" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">Flowverse</text>
-    <text x="232" y="362" text-anchor="middle" font-size="11.5" fill="#334155">公共 Flow 仓库</text>
-    <rect x="184" y="378" width="96" height="24" rx="12" fill="#dbeafe"/>
-    <text x="232" y="394" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">commit 锁版本</text>
-    <text x="232" y="422" text-anchor="middle" font-size="10.5" fill="#52606d">按需拉取复现</text>
+    <rect x="152" y="332" width="122" height="158" rx="2" fill="#f4f8f9" stroke="#1fb3c7" stroke-width="1.2"/>
+    <rect x="152" y="332" width="122" height="4" fill="#1fb3c7"/>
+    <text x="213" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#0b7080">Flowverse</text>
+    <text x="213" y="381" text-anchor="middle" font-size="11" fill="#435058">Public Flow index</text>
+    <rect x="163" y="396" width="100" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="213" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0b7080">commit-locked</text>
+    <text x="213" y="443" text-anchor="middle" font-size="10.5" fill="#5d6a72">flow.yaml pins</text>
+    <text x="213" y="460" text-anchor="middle" font-size="10.5" fill="#5d6a72">exact git SHA</text>
 
-    <line x1="294" y1="373" x2="312" y2="373" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <line x1="274" y1="411" x2="288" y2="411" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
     <!-- Step 2: Python @flow -->
-    <rect x="316" y="308" width="128" height="130" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
-    <text x="380" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Python @flow</text>
-    <text x="380" y="364" text-anchor="middle" font-size="11.5" fill="#334155">原生异步协程</text>
-    <text x="380" y="388" text-anchor="middle" font-size="11.5" fill="#334155">代码即工作流</text>
-    <text x="380" y="412" text-anchor="middle" font-size="11" fill="#52606d">钩子与状态控制</text>
+    <rect x="292" y="332" width="124" height="158" rx="2" fill="#f4f8f9" stroke="#76b900" stroke-width="1.5"/>
+    <rect x="292" y="332" width="124" height="4" fill="#76b900"/>
+    <text x="354" y="358" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#4a7700">Python @flow</text>
+    <text x="354" y="384" text-anchor="middle" font-size="11.5" fill="#141a1f">Async coroutines</text>
+    <text x="354" y="407" text-anchor="middle" font-size="11.5" fill="#141a1f">Code as workflow</text>
+    <rect x="303" y="424" width="102" height="24" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="354" y="440" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#4a7700">no custom DSL</text>
+    <text x="354" y="468" text-anchor="middle" font-size="10.5" fill="#5d6a72">Hooks &amp; guards</text>
 
-    <line x1="444" y1="373" x2="462" y2="373" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <line x1="416" y1="411" x2="430" y2="411" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <!-- Step 3: Epic + Budget -->
-    <rect x="466" y="308" width="132" height="130" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
-    <text x="532" y="338" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">Epic 编排单元</text>
-    <text x="532" y="364" text-anchor="middle" font-size="11.5" fill="#334155">多 Session 调度</text>
-    <rect x="480" y="378" width="104" height="24" rx="12" fill="#fef3c7"/>
-    <text x="532" y="394" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">预算与超时控制</text>
-    <text x="532" y="422" text-anchor="middle" font-size="10.5" fill="#52606d">令牌上限与熔断</text>
+    <!-- Step 3: Epic & Budgets -->
+    <rect x="434" y="332" width="128" height="158" rx="2" fill="#f4f8f9" stroke="#d9a440" stroke-width="1.3"/>
+    <rect x="434" y="332" width="128" height="4" fill="#d9a440"/>
+    <text x="498" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#80590c">Epic Unit</text>
+    <text x="498" y="381" text-anchor="middle" font-size="11" fill="#435058">Multi-session run</text>
+    <rect x="445" y="396" width="106" height="24" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="498" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#80590c">Budget Guard</text>
+    <text x="498" y="443" text-anchor="middle" font-size="10.5" fill="#5d6a72">Time, cost &amp; token</text>
+    <text x="498" y="460" text-anchor="middle" font-size="10.5" fill="#5d6a72">circuit breakers</text>
 
-    <line x1="598" y1="373" x2="616" y2="373" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <line x1="562" y1="411" x2="576" y2="411" stroke="#1fb3c7" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
 
-    <!-- Step 4: Dual stacked Nous & Outworlder -->
-    <rect x="620" y="302" width="166" height="64" rx="9" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/>
-    <text x="703" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">Nous（认知节点）</text>
-    <text x="703" y="350" text-anchor="middle" font-size="11" fill="#52606d">含 Virtual Nous 回退</text>
+    <!-- Step 4: Dual Stacked Nous & Outworlder -->
+    <rect x="580" y="332" width="168" height="74" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.3"/>
+    <rect x="580" y="332" width="168" height="4" fill="#8b72d6"/>
+    <text x="664" y="356" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c43a8">Nous</text>
+    <text x="664" y="375" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#435058">HARNESS/MODEL:EFFORT</text>
+    <text x="664" y="394" text-anchor="middle" font-size="10.5" font-weight="600" fill="#5c43a8">Virtual Nous fallback</text>
 
-    <rect x="620" y="380" width="166" height="64" rx="9" fill="#fef2ee" stroke="#c84b28" stroke-width="1.5"/>
-    <text x="703" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Outworlder</text>
-    <text x="703" y="428" text-anchor="middle" font-size="11" fill="#52606d">Human 节点 · 审批与纠偏</text>
+    <rect x="580" y="416" width="168" height="74" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.3"/>
+    <rect x="580" y="416" width="168" height="4" fill="#ec6fa3"/>
+    <text x="664" y="440" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b83a72">Outworlder</text>
+    <text x="664" y="459" text-anchor="middle" font-size="11" fill="#435058">First-class Human node</text>
+    <text x="664" y="478" text-anchor="middle" font-size="10.5" font-weight="600" fill="#b83a72">Pydantic forms &amp; sign-off</text>
 
-    <line x1="786" y1="373" x2="804" y2="373" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+    <line x1="748" y1="411" x2="762" y2="411" stroke="#141a1f" stroke-width="1.8" marker-end="url(#arr-ink)"/>
 
-    <!-- Step 5: 13 Native Black-box CLI Nodes -->
-    <rect x="808" y="302" width="184" height="142" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
-    <text x="900" y="326" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">13 款原生 CLI</text>
-    <text x="900" y="346" text-anchor="middle" font-size="11.5" fill="#334155">黑箱执行节点</text>
-    <rect x="820" y="356" width="160" height="76" rx="7" fill="#ffffff" stroke="#99f6e4" stroke-width="1.1"/>
-    <text x="900" y="378" text-anchor="middle" font-size="10.5" fill="#0f766e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">claude  codex  agy</text>
-    <text x="900" y="398" text-anchor="middle" font-size="10.5" fill="#0f766e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">kimi  qwen  grok  pi</text>
-    <text x="900" y="418" text-anchor="middle" font-size="10" fill="#52606d" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">opencode  omp 等 13 款</text>
+    <!-- Step 5: 13 Native Black-Box CLIs -->
+    <rect x="766" y="332" width="186" height="158" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="766" y="332" width="186" height="44" fill="#141a1f"/>
+    <text x="859" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">13 Native CLIs</text>
+    <text x="859" y="369" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#dff4f7">BLACK-BOX EXECUTION</text>
 
-    <!-- Connector Layer 2 -> Layer 3 -->
-    <line x1="582" y1="464" x2="582" y2="484" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr-teal)"/>
-    <text x="594" y="478" font-size="11" font-weight="600" fill="#0f766e">工作区挂载、隔离执行与远程映射</text>
-
-    <!-- ==================== LAYER 3: ENVIRONMENT LAYER ==================== -->
-    <rect x="36" y="488" width="972" height="110" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
-    <path d="M 48 488 L 156 488 L 156 598 L 48 598 Q 36 598 36 586 L 36 500 Q 36 488 48 488 Z" fill="#f0fdfa"/>
-    <line x1="156" y1="488" x2="156" y2="598" stroke="#99f6e4" stroke-width="1"/>
-    <text x="96" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">环境层</text>
-    <text x="96" y="558" text-anchor="middle" font-size="10.5" fill="#0f766e">Environments</text>
-
-    <!-- Top row: 7 Environment pills -->
-    <g font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">
-      <rect x="172" y="502" width="88" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="216" y="524">Local</text>
-
-      <rect x="270" y="502" width="136" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="338" y="524">Git Worktree</text>
-
-      <rect x="416" y="502" width="78" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="455" y="524">SSH</text>
-
-      <rect x="504" y="502" width="100" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="554" y="524">Docker</text>
-
-      <rect x="614" y="502" width="100" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="664" y="524">Swarm</text>
-
-      <rect x="724" y="502" width="94" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="771" y="524">Slurm</text>
-
-      <rect x="828" y="502" width="164" height="34" rx="7" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
-      <text x="910" y="524">Apple Container</text>
+    <rect x="776" y="384" width="166" height="96" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141a1f" text-anchor="middle">
+      <text x="859" y="402">claude  codex</text>
+      <text x="859" y="419">cursor-agent  agy</text>
+      <text x="859" y="436">kimi  qwen  grok</text>
+      <text x="859" y="453">opencode  dsh  pi</text>
+      <text x="859" y="470">mimo  mcode  omp</text>
     </g>
 
-    <!-- Bottom row: Fence + CogAnchor infrastructure cards -->
-    <rect x="172" y="546" width="402" height="38" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.3"/>
-    <text x="373" y="570" text-anchor="middle" font-size="11.5" fill="#334155">
-      <tspan font-weight="700" fill="#b45309">Fence 沙箱：</tspan>Landlock + seccomp / Seatbelt · 统一代理隔离
-    </text>
+    <!-- Connector Layer 2 -> Layer 3 -->
+    <line x1="554" y1="506" x2="554" y2="528" stroke="#76b900" stroke-width="1.8" marker-end="url(#arr-green)"/>
+    <text x="568" y="521" font-size="11" font-weight="600" fill="#4a7700">Workspace Mount, OS Isolation &amp; Remote Mapping</text>
 
-    <rect x="586" y="546" width="406" height="38" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
-    <text x="789" y="570" text-anchor="middle" font-size="11.5" fill="#334155">
-      <tspan font-weight="700" fill="#1e40af">CogAnchor：</tspan>Hook 接管远程 Worker · 解耦 Harness 与执行机
-    </text>
+    <!-- ==================== LAYER 3: 6 RUNTIMES + FENCE & COGANCHOR ==================== -->
+    <rect x="36" y="534" width="930" height="120" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1"/>
+    <rect x="36" y="534" width="5" height="120" fill="#76b900"/>
+    <rect x="41" y="534" width="99" height="120" fill="#e5f2cc"/>
+    <line x1="140" y1="534" x2="140" y2="654" stroke="#76b900" stroke-width="1"/>
+    <text x="90" y="576" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#4a7700">LAYER 03</text>
+    <text x="90" y="596" text-anchor="middle" font-size="13" font-weight="700" fill="#141a1f">6 Runtimes</text>
+    <text x="90" y="615" text-anchor="middle" font-size="10" fill="#4a7700">Infra &amp; Sandbox</text>
+
+    <!-- Top Row: 6 Runtimes -->
+    <g font-size="12" font-weight="700" fill="#141a1f" text-anchor="middle">
+      <rect x="152" y="546" width="152" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="228" y="570">Local / Worktree</text>
+
+      <rect x="314" y="546" width="96" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="362" y="570">SSH</text>
+
+      <rect x="420" y="546" width="116" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="478" y="570">Docker</text>
+
+      <rect x="546" y="546" width="116" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="604" y="570">Swarm</text>
+
+      <rect x="672" y="546" width="164" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="754" y="570">Apple Container</text>
+
+      <rect x="846" y="546" width="106" height="38" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+      <text x="899" y="570">Slurm</text>
+    </g>
+
+    <!-- Bottom Row: Fence & CogAnchor -->
+    <rect x="152" y="596" width="394" height="44" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+    <rect x="152" y="596" width="5" height="44" fill="#d9a440"/>
+    <text x="168" y="615" font-size="11.5" font-weight="700" fill="#80590c">Fence Sandbox</text>
+    <text x="168" y="631" font-size="11" fill="#435058">Landlock + seccomp / bwrap / Seatbelt | Proxy network isolation</text>
+
+    <rect x="556" y="596" width="396" height="44" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <rect x="556" y="596" width="5" height="44" fill="#1fb3c7"/>
+    <text x="572" y="615" font-size="11.5" font-weight="700" fill="#0b7080">CogAnchor</text>
+    <text x="572" y="631" font-size="11" fill="#435058">Hook-based remote workers | Decouples Harness &amp; host</text>
   </g>
 </svg>
