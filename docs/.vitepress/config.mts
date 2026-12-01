@@ -50,8 +50,8 @@ export default withMermaid(
             en: {
               translations: {
                 button: {
-                  buttonText: 'Search book',
-                  buttonAriaLabel: 'Search book',
+                  buttonText: 'Search',
+                  buttonAriaLabel: 'Search',
                 },
                 modal: {
                   noResultsText: 'No matching results found',
@@ -238,7 +238,7 @@ export default withMermaid(
           nav: [
             { text: 'Home', link: '/en/' },
             { text: 'Book', link: '/en/chapters/00-preface', activeMatch: '^/en/chapters/' },
-            { text: 'Community Stories', link: '/en/stories/', activeMatch: '^/en/stories/' },
+            { text: 'Stories', link: '/en/stories/', activeMatch: '^/en/stories/' },
             { text: 'Appendix', link: '/en/appendix/a-resources', activeMatch: '^/en/appendix/' },
             { text: 'Changelog', link: '/en/changelog' },
             {
