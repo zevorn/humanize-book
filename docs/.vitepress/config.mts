@@ -1,17 +1,20 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
+const base = process.env.DOCS_BASE ?? '/humanize-book/'
+
 export default withMermaid(
   defineConfig({
     lang: 'zh-CN',
     title: 'Humanize Book',
     description: '从单一循环到统一 Agent Flow 运行时、Flow 科学与大规模协作基础设施的一线工程实录',
-    base: process.env.DOCS_BASE ?? '/humanize-book/',
+    base,
     cleanUrls: true,
     lastUpdated: true,
 
     head: [
-      ['meta', { name: 'theme-color', content: '#d95d39' }],
+      ['link', { rel: 'icon', href: `${base}favicon.svg`, type: 'image/svg+xml' }],
+      ['meta', { name: 'theme-color', content: '#141a1f' }],
       ['meta', { property: 'og:title', content: 'Humanize Book' }],
       [
         'meta',
