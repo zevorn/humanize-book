@@ -6,13 +6,13 @@
 先与模型讨论到自己也能动手，再让 Agent 一次完成，常常比继续叠加 Flow
 更快；探索型任务仍然需要 Flow 帮助形成理解。他后来把“想清楚”解释成
 “我上我也行”，没有要求人在动手前预知所有细节。
-[群聊原文 L64312](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64312)
-[群聊原文 L64418](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64418)
+群聊原文 L64312
+群聊原文 L64418
 
 同一段讨论提出用固定格式的软件规格书同步人和代码：人在 Agent 运行后
 逐章阅读，只重看被改动的部分，再把理解偏差送回下一轮。这里追求的是
 足够好的认知同步，而非完整复刻几十万行代码。
-[群聊原文 L64382](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64382)
+群聊原文 L64382
 
 7 月 29—30 日，讨论继续扩展到人的认知带宽：
 
@@ -21,10 +21,10 @@
 - 高风险系统需要更强的权限、理解检查与分阶段放行；
 - 质量 Gate 和 Benchmark 可以过滤一部分错误，不能代替生产责任。
 
-[群聊原文 L65288](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:65288)
-[群聊原文 L65363](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:65363)
-[群聊原文 L66084](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66084)
-[群聊原文 L66160](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66160)
+群聊原文 L65288
+群聊原文 L65363
+群聊原文 L66084
+群聊原文 L66160
 
 第四章中“交付责任始终在人身上”的表述来自笔者立场。群聊提供了认知
 债、维护风险和理解检查的经验背景，但不能把这一整套责任主张倒写成
@@ -43,13 +43,13 @@ Flow；需要频繁介入、不断出现新信息的探索任务更适合现场�
 Flow 无法预见后续所有问题，在线调度也会出现主 Agent 大包大揽、
 Subagent 过度递归等故障。作者当时仍靠手动切换两种模式，并明确说
 自动平衡机制尚未找到。
-[群聊原文 L68065](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68065)
-[群聊原文 L68127](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68127)
+群聊原文 L68065
+群聊原文 L68127
 
 记录末段的“填空题”比喻补上了强约束的一侧：Agent 为达成 Goal 可能
 Fork 通用依赖或定制所有零件，短期通过测试，长期量产和维护成本却更高。
 将标准化部分做成 Tool、表单和可校验接口，可以缩小自由发挥的空间。
-[群聊原文 L68953](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68953)
+群聊原文 L68953
 
 ## 效率曲线的证据边界
 

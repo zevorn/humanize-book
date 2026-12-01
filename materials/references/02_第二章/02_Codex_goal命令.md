@@ -16,4 +16,4 @@
 
 `/goal` 首发时属于 **Codex 产品与 Runtime 内置的 Harness 能力**。它不是 GPT-5.5 基座权重中的一个可单独验证特征。正文可以写“Codex 把持续目标和自动续跑做进了自身”，避免直接写“模型已经把 Ralph Loop 训练进权重”。
 
-Humanize 群的体验也有明显分歧：5 月 6 日，有成员认为它把 Build、Test、Review 融在同一推进过程中；5 月 26 日，另一轮讨论又把 Humanize 概括为“强 Review + Static Planning”，把 `/goal` 概括为“弱 Review + Dynamic Progressive Planning”。[群聊原文 L17817](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17817) [群聊原文 L26500](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26500)
+Humanize 群的体验也有明显分歧：5 月 6 日，有成员认为它把 Build、Test、Review 融在同一推进过程中；5 月 26 日，另一轮讨论又把 Humanize 概括为“强 Review + Static Planning”，把 `/goal` 概括为“弱 Review + Dynamic Progressive Planning”。群聊原文 L17817 群聊原文 L26500

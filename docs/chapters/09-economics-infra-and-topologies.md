@@ -52,9 +52,9 @@ flowchart TB
 
 拆出 `Service` 层之后，CI 改按精确 Commit 哈希缓存结果，叶子节点的单元测试绝不重复跑，系统级测试沿任务树向上传播；到了 Lean 形式化场景，还可以拦截 `lake` 命令转发到共享构建平台，保证每条命题在整个集群里只构建一次。同一天，`hmz` 也正式停用了旧版 `codex` CLI 封装，底层改为直连 `codex app server`。
 
-### 修复回合结束误杀后台进程（`#465`）与会话目录隔离
+### 修复回合结束误杀后台进程（`#477`）与会话目录隔离
 
-做系统和 AI 研发时，常有的现象就是 Agent 在这一轮用 `setsid` 或 `nohup` 在后台拉起了一个 vLLM 服务或者耗时几小时的 GPU 训练进程。10 月 17 日，社区提交了 `humanfia/humanize#465`，指出 `hmz` 在单轮 Turn 结束清理进程树时，会把这些后台长任务一并误杀掉；我之前也反馈过自动化运行的会话会污染本机 Codex 侧边栏记录的问题。三天后发布的 `v0.2.1` 彻底修好了后台长任务的跨轮次保活，并在 macOS 上把自动化会话隔离保存到独立目录里。
+做系统和 AI 研发时，常有的现象就是 Agent 在这一轮用 `setsid` 或 `nohup` 在后台拉起了一个 vLLM 服务或者耗时几小时的 GPU 训练进程。10 月 17 日，社区提交了 `humanfia/humanize#465`，指出 `hmz` 在单轮 Turn 结束清理进程树时，会把这些后台长任务一并杀掉，请求让它们活过会话；我之前也反馈过自动化运行的会话会污染本机 Codex 侧边栏记录的问题。10 月 18 日合入的 `humanfia/humanize#477` 随 10 月 20 日发布的 `v0.2.1` 彻底修好了后台长任务的跨轮次保活，并在 macOS 上把自动化会话隔离保存到独立目录里。
 
 ### Vibe 与 Auto 彻底分家，推出 `Humanize Desktop 0.3.0`
 
@@ -136,6 +136,6 @@ flowchart TB
 
 ::: details 史料边界与延伸阅读
 - **一手实录与公开节点**：本章事实、日期与引语核对自 2026 年 9 月至 12 月 Humanfia 社群工程实践记录、OpenAI 10 月 21 日缓存公告、DeepSeek `DeepInfer` 3FS 缓存披露、HuggingFace PyBot 实验（11 月 17 日）、Bespoke Labs Multi Agent Coordination Bench（11 月 19 日）及 `humanfia/humanize` `v0.1.0` 至 `v0.3.0` 发版记录，完整脱敏档案见 `materials/research/10_九月至十二月社群实录_一手资料核查.md`。
-- **关联仓库与 PR**：macOS 写时复制优化见 `humanfia/flowverse#19`；回合结束后台进程保活修复见 `humanfia/humanize#465`；其余核心仓库与论文清单见[附录 A](/appendix/a-resources)。
+- **关联仓库与 PR**：macOS 写时复制优化见 `humanfia/flowverse#19`；回合结束后台进程保活修复见 `humanfia/humanize#477`（需求见 `#465`）；其余核心仓库与论文清单见[附录 A](/appendix/a-resources)。
 - **关联故事**：[20｜0.5 秒 Lean 抓 Bug 与无编排器实验](/stories/20-git-imitation-and-lean-bug) · [22｜“肉全都埋在大白饭下面了”](/stories/22-meat-under-white-rice) · [24｜“要是收敛了，hmz 就没有存在必要了”](/stories/24-neon-adventurer-guild-and-120k) · [18｜把 Human 请回 Flow 里当节点：141 并发四维挂谷与 MFCP 现场交锋](/stories/18-outworlder-and-mfcp)。
 :::

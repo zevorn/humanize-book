@@ -29,7 +29,7 @@
 | 2025-12-18 | OpenAI 发布 [GPT-5.2-Codex](https://openai.com/index/introducing-gpt-5-2-codex/) | 官方强调 compaction、长时任务、重构和迁移，coding agent 的竞争开始从单次生成转向长程执行。 | A |
 | 2026-01-12 | [PolyArch/humanize](https://github.com/PolyArch/humanize) 建仓；首个提交 [Initial commit Humanize v1.0.0](https://github.com/PolyArch/humanize/commit/888451dbe0baf71b006f03961b7eb06939c100bf) | Humanize 1.0 有可核验的版本起点：Claude Code 负责 build、Codex 独立 review，外加目标跟踪、周期性全局对齐与熔断。 | A |
 
-群聊中的回忆与这条前史大致吻合，但只能作为亲历者口述：成员说自己从上一年 11 月开始思考 Humanize、1 月做出来，希望把人主动放回 loop；另一段回顾则把 12 月到 2 月描述为长程 coding agent 快速跃迁期。[聊天记录 L19166–L19170](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19166) [聊天记录 L59811–L59818](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59811)（B/C）
+群聊中的回忆与这条前史大致吻合，但只能作为亲历者口述：成员说自己从上一年 11 月开始思考 Humanize、1 月做出来，希望把人主动放回 loop；另一段回顾则把 12 月到 2 月描述为长程 coding agent 快速跃迁期。聊天记录 L19166–L19170 聊天记录 L59811–L59818（B/C）
 
 ## 三、2026 年按月证据时间线
 
@@ -44,57 +44,57 @@
 
 ### 3 月：从模型惊艳转向 Harness、Agent Teams 与控制论
 
-- **3 月 20 日，群内直接把 Harness Engineering 概括成“控制论”。** 成员同时讨论 Codex 的产出质量和如何控制执行过程。这是一条重要的社区语义变化：关注点从模型会不会写代码，转向怎样建立反馈、约束和可恢复的执行系统。[聊天记录 L656–L687](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:656)（B）
-- **3 月 21 日，群内转发 OpenAI Harness Engineering 原文。** 这是“社区讨论—官方材料”可以闭环的明确节点。[聊天记录 L791](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:791)；[官方原文](https://openai.com/index/harness-engineering/)（A）
-- **3 月 23 日，Agent Teams 引发密集质疑。** 群友一方面引用大规模并行项目的数字，另一方面质疑 peer communication 的价值，提出真正难点可能是“禁止通信”、隔离上下文和权限。不要把这段写成社区否定多 Agent；更忠实的说法是，大家开始区分“并发数量”与“有效协作结构”。[聊天记录 L949–L1203](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:949)（B）
+- **3 月 20 日，群内直接把 Harness Engineering 概括成“控制论”。** 成员同时讨论 Codex 的产出质量和如何控制执行过程。这是一条重要的社区语义变化：关注点从模型会不会写代码，转向怎样建立反馈、约束和可恢复的执行系统。聊天记录 L656–L687（B）
+- **3 月 21 日，群内转发 OpenAI Harness Engineering 原文。** 这是“社区讨论—官方材料”可以闭环的明确节点。聊天记录 L791；[官方原文](https://openai.com/index/harness-engineering/)（A）
+- **3 月 23 日，Agent Teams 引发密集质疑。** 群友一方面引用大规模并行项目的数字，另一方面质疑 peer communication 的价值，提出真正难点可能是“禁止通信”、隔离上下文和权限。不要把这段写成社区否定多 Agent；更忠实的说法是，大家开始区分“并发数量”与“有效协作结构”。聊天记录 L949–L1203（B）
 - Anthropic 的多 Agent 指南也支持这种谨慎态度：多 Agent 往往被过度使用，成本可能是单 Agent 的 3—10 倍，真正适合的是上下文隔离、可并行工作和角色专业化。[Building multi-agent systems](https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them)（A）
-- **3 月 24 日，群内讨论 OpenClaw 的代码质量和适用场景。** 讨论重点并非 coding agent，而是常驻个人 Agent 的形态、记忆和工具组织；有成员明确觉得它对自己的 coding 工作不够必要。[聊天记录 L1543–L1588](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1543)（B）
-- **3 月 26—30 日，Humanize 进入快速迭代与并行实践期。** 群中连续出现 PR #42、#47、#51、Anthropic harness 设计文章、多 Agent 指南，以及“并行开 10 个 Humanize”的实际尝试。[聊天记录 L2461–L2617](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2461) [聊天记录 L3678–L3710](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3678)（A/B）
-- 3 月 30 日转发 Boris Cherny 的 X 帖，群聊截图将其解释为 Claude Code 会话在云端与本地之间 teleport/remote control。[原始 X 链接](https://x.com/bcherny/status/2038454336355999749)目前无法稳定抓取正文，因此只宜把“群里在讨论远程接管”作为事实，不宜扩写产品能力。[聊天记录 L3698](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3698)（B）
+- **3 月 24 日，群内讨论 OpenClaw 的代码质量和适用场景。** 讨论重点并非 coding agent，而是常驻个人 Agent 的形态、记忆和工具组织；有成员明确觉得它对自己的 coding 工作不够必要。聊天记录 L1543–L1588（B）
+- **3 月 26—30 日，Humanize 进入快速迭代与并行实践期。** 群中连续出现 PR #42、#47、#51、Anthropic harness 设计文章、多 Agent 指南，以及“并行开 10 个 Humanize”的实际尝试。聊天记录 L2461–L2617 聊天记录 L3678–L3710（A/B）
+- 3 月 30 日转发 Boris Cherny 的 X 帖，群聊截图将其解释为 Claude Code 会话在云端与本地之间 teleport/remote control。[原始 X 链接](https://x.com/bcherny/status/2038454336355999749)目前无法稳定抓取正文，因此只宜把“群里在讨论远程接管”作为事实，不宜扩写产品能力。聊天记录 L3698（B）
 
 ### 4 月：Humanize 1 收束，Humanize 2 从“换模型”转向“流程平台/语言”
 
-- **4 月 3 日，记忆架构成为议题。** 群内提出，不应在 Agent 之间直接共享完整 session history，而应共享经过筛选的知识。这与后来关于上下文隔离、知识工件和认知负担的讨论相连，但不必写成确定的技术因果。[聊天记录 L5992–L5994](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5992)（B）
-- **4 月 17 日，Humanize 2 的第一层目标被明确为 model-independent。** 讨论同时涉及 Codex 作为默认 builder、hooks，以及 Claude/Codex 的能力差异。[聊天记录 L9072–L9150](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9072)（B）
-- **4 月 20—23 日，H2 的设计迅速深化，也马上受到内部质疑。** 一条路线主张“less is more”：机械工作交给脚本，把系统控制在 1,000 行以内；随后又提出用 Rust 重写，以 `humz / hcc / hvm` 形成 flow language、compiler、VM，并用数据流图和形式化检查表达流程。群内也有人认为 DSL 可能过度设计。这组对话非常适合保留原始分歧，而不是替作者决定谁对谁错。[聊天记录 L11516–L11524](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11516) [聊天记录 L13190–L13320](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13190) [聊天记录 L13870–L14300](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13870)（B）
-- **4 月 21 日，H1/H2 的分界被口头确认。** 1.17.x 被设想为 H1 最后版本；H2 要模型无关，但成员认为 Codex 的独立 review 仍是 H1 的关键价值，同时担忧国产模型尚缺少同等审查能力。[聊天记录 L12943–L13005](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12943)（B/C）
-- **4 月 26—27 日，H2 进入“自举/内部测试”的叙述。** 群里称 H2 day-one bootstrap，并说 H1 即将成为历史；这反映当时预期，不等于 H2 已正式发布。[聊天记录 L15298–L15325](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15298) [聊天记录 L15709–L15715](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15709)（B）
-- **4 月 30 日，Humanize 1.16 合并。** 群聊宣布合并，[PolyArch/humanize PR #51](https://github.com/PolyArch/humanize/pull/51) 的 GitHub 记录可确认其于 4 月 30 日合并。这是 H1 最清晰的正式里程碑之一。[聊天记录 L16978–L16982](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16978)（A）
+- **4 月 3 日，记忆架构成为议题。** 群内提出，不应在 Agent 之间直接共享完整 session history，而应共享经过筛选的知识。这与后来关于上下文隔离、知识工件和认知负担的讨论相连，但不必写成确定的技术因果。聊天记录 L5992–L5994（B）
+- **4 月 17 日，Humanize 2 的第一层目标被明确为 model-independent。** 讨论同时涉及 Codex 作为默认 builder、hooks，以及 Claude/Codex 的能力差异。聊天记录 L9072–L9150（B）
+- **4 月 20—23 日，H2 的设计迅速深化，也马上受到内部质疑。** 一条路线主张“less is more”：机械工作交给脚本，把系统控制在 1,000 行以内；随后又提出用 Rust 重写，以 `humz / hcc / hvm` 形成 flow language、compiler、VM，并用数据流图和形式化检查表达流程。群内也有人认为 DSL 可能过度设计。这组对话非常适合保留原始分歧，而不是替作者决定谁对谁错。聊天记录 L11516–L11524 聊天记录 L13190–L13320 聊天记录 L13870–L14300（B）
+- **4 月 21 日，H1/H2 的分界被口头确认。** 1.17.x 被设想为 H1 最后版本；H2 要模型无关，但成员认为 Codex 的独立 review 仍是 H1 的关键价值，同时担忧国产模型尚缺少同等审查能力。聊天记录 L12943–L13005（B/C）
+- **4 月 26—27 日，H2 进入“自举/内部测试”的叙述。** 群里称 H2 day-one bootstrap，并说 H1 即将成为历史；这反映当时预期，不等于 H2 已正式发布。聊天记录 L15298–L15325 聊天记录 L15709–L15715（B）
+- **4 月 30 日，Humanize 1.16 合并。** 群聊宣布合并，[PolyArch/humanize PR #51](https://github.com/PolyArch/humanize/pull/51) 的 GitHub 记录可确认其于 4 月 30 日合并。这是 H1 最清晰的正式里程碑之一。聊天记录 L16978–L16982（A）
 
-同月也出现了社区对模型更替的即时体感：一位成员把 1 月至 4 月概括为 Gemini、Claude、GPT 的“朝代”轮换。它很有时代气息，但不是基准测试，适合作为口述史侧栏，不应升级为行业结论。[聊天记录 L15753–L15764](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15753)（C）
+同月也出现了社区对模型更替的即时体感：一位成员把 1 月至 4 月概括为 Gemini、Claude、GPT 的“朝代”轮换。它很有时代气息，但不是基准测试，适合作为口述史侧栏，不应升级为行业结论。聊天记录 L15753–L15764（C）
 
 ### 5 月：H2 原型化，H3 被定义；厂商开始让 Agent 动态生成工作流
 
-- **5 月 9 日，H2 被重新表述为“human awareness / cognitive load”问题。** 群内甚至提出通过 quiz 检验人是否真正理解 Agent 的进展。这说明 Humanize 的“human-in-the-loop”不只是审批按钮，而是保持人的认知同步。[聊天记录 L18931–L18975](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18931)（B）
-- **5 月 16—17 日，H2 有了可核验的代码原型。** `h2-dev` 分支中的 [Apply Humanize2 platform onto h2-dev](https://github.com/PolyArch/humanize/commit/3fccb60c11332fb322a295db0583432416c7cf07) 提交可确认 H2 平台进入仓库；群聊也直接贴出 `h2-dev` 分支。[聊天记录 L22099](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22099)（A）
-- **5 月 16 日，群内给出最清楚的三阶段定义：** “H1: a flow that works；H2: a platform/language that human build/test flow；H3: an automation system that let agents builds its own flow”。这是理解 Humanize 1/2/3 的核心原话，但它是路线图式概念，不是三个正式 release。[聊天记录 L21910–L21912](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21910)（B）
-- 同日群内分享 Codex hooks。当前官方文档把 hooks 定义为在生命周期事件触发的确定性脚本，包括 Stop、SubagentStop 等；但文档已迁移，不能据此确认功能首次发布时间。[Codex hooks 文档](https://learn.chatgpt.com/docs/hooks) [聊天记录 L21703](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21703)（A/B）
+- **5 月 9 日，H2 被重新表述为“human awareness / cognitive load”问题。** 群内甚至提出通过 quiz 检验人是否真正理解 Agent 的进展。这说明 Humanize 的“human-in-the-loop”不只是审批按钮，而是保持人的认知同步。聊天记录 L18931–L18975（B）
+- **5 月 16—17 日，H2 有了可核验的代码原型。** `h2-dev` 分支中的 [Apply Humanize2 platform onto h2-dev](https://github.com/PolyArch/humanize/commit/3fccb60c11332fb322a295db0583432416c7cf07) 提交可确认 H2 平台进入仓库；群聊也直接贴出 `h2-dev` 分支。聊天记录 L22099（A）
+- **5 月 16 日，群内给出最清楚的三阶段定义：** “H1: a flow that works；H2: a platform/language that human build/test flow；H3: an automation system that let agents builds its own flow”。这是理解 Humanize 1/2/3 的核心原话，但它是路线图式概念，不是三个正式 release。聊天记录 L21910–L21912（B）
+- 同日群内分享 Codex hooks。当前官方文档把 hooks 定义为在生命周期事件触发的确定性脚本，包括 Stop、SubagentStop 等；但文档已迁移，不能据此确认功能首次发布时间。[Codex hooks 文档](https://learn.chatgpt.com/docs/hooks) 聊天记录 L21703（A/B）
 - **5 月 28 日，Claude Opus 4.8 与 Dynamic Workflows 发布。** 官方称 Claude 可自己编写 orchestration scripts，调度数十乃至数百个并行 subagents，并让验证由独立 Agent 完成。[Opus 4.8](https://www.anthropic.com/news/claude-opus-4-8) [Dynamic workflows](https://claude.com/blog/introducing-dynamic-workflows-in-claude-code)（A）
-- 群内于 5 月 29 日转发 Opus 4.8；6 月 18 日再次转发 Dynamic Workflows 并讨论它与 H2/H3 的区别。[聊天记录 L28740](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28740) [聊天记录 L45722](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45722)（A/B）
+- 群内于 5 月 29 日转发 Opus 4.8；6 月 18 日再次转发 Dynamic Workflows 并讨论它与 H2/H3 的区别。聊天记录 L28740 聊天记录 L45722（A/B）
 
 这里形成了一个值得观察、但不宜强行写成因果的“同向演进”：Humanize 内部在定义“Agent 自己构建流程”，Anthropic 同期也在把动态生成调度脚本产品化。
 
 ### 6 月：H3/oh-my-humanize 形成项目，国产与开源 Agent 进入密集讨论
 
-- **6 月 2 日，oh-my-humanize 被明确介绍为 Humanize 3。** 它建立在 OMP 上，关键增量被描述为“Agent 可以修改正在运行的 workflow”，群内据此区分静态流程、动态选择流程和运行中自修改流程。[聊天记录 L32248–L32335](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32248)（B）
-- GitHub 可确认 [PolyArch/oh-my-humanize](https://github.com/PolyArch/oh-my-humanize) 于 6 月 1 日建立，后通过 [迁移提交](https://github.com/PolyArch/oh-my-humanize/commit/04e0229d474b7258f8bf36efd0d86f6036857456) 转到 [humanfia/oh-my-humanize](https://github.com/humanfia/oh-my-humanize)。群公告也于 6 月 20 日同步了迁移，并把旧项目标成 “Humanize (1.0)”。[聊天记录 L46655–L46761](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46655)（A）
-- **6 月 15 日，群内公开邀请试用 OMH。** 当时称内置九种 flow，包括 Humanize 1 和 KDA；讨论者同时怀疑 progressive workflow 是否真的优于更简单的方案。这仍是实验陈述，不应改写成经过验证的性能结论。[聊天记录 L42888–L42916](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42888)（B）
-- **6 月 15 日，对“龙虾”的实践评价发生收缩。** 有成员认为用 OpenClaw 做 research/browser 消耗 token 太多，自己已经回到 coding CLI。这比“OpenClaw 不适合 coding agent”更准确：原话比较的是常驻通用 Agent 与 coding CLI 的工作适配，而不是一项系统评测。[聊天记录 L43345–L43361](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43345)（B）
+- **6 月 2 日，oh-my-humanize 被明确介绍为 Humanize 3。** 它建立在 OMP 上，关键增量被描述为“Agent 可以修改正在运行的 workflow”，群内据此区分静态流程、动态选择流程和运行中自修改流程。聊天记录 L32248–L32335（B）
+- GitHub 可确认 [PolyArch/oh-my-humanize](https://github.com/PolyArch/oh-my-humanize) 于 6 月 1 日建立，后通过 [迁移提交](https://github.com/PolyArch/oh-my-humanize/commit/04e0229d474b7258f8bf36efd0d86f6036857456) 转到 [humanfia/oh-my-humanize](https://github.com/humanfia/oh-my-humanize)。群公告也于 6 月 20 日同步了迁移，并把旧项目标成 “Humanize (1.0)”。聊天记录 L46655–L46761（A）
+- **6 月 15 日，群内公开邀请试用 OMH。** 当时称内置九种 flow，包括 Humanize 1 和 KDA；讨论者同时怀疑 progressive workflow 是否真的优于更简单的方案。这仍是实验陈述，不应改写成经过验证的性能结论。聊天记录 L42888–L42916（B）
+- **6 月 15 日，对“龙虾”的实践评价发生收缩。** 有成员认为用 OpenClaw 做 research/browser 消耗 token 太多，自己已经回到 coding CLI。这比“OpenClaw 不适合 coding agent”更准确：原话比较的是常驻通用 Agent 与 coding CLI 的工作适配，而不是一项系统评测。聊天记录 L43345–L43361（B）
 - **6 月 26 日，OpenAI 预览 GPT-5.6 Sol。** 官方将 Sol/Terra/Luna 组成新系列，并在 ultra reasoning 中加入 subagents；7 月 9 日 GPT-5.6 正式发布，`ultra` 被描述为协调多个 Agent。[Sol 预览](https://openai.com/index/previewing-gpt-5-6-sol/) [GPT-5.6](https://openai.com/index/gpt-5-6/)（A）
-- 这对应群内 6 月 26 日与 7 月 10 日的即时转发，说明社区关注点从“OpenAI 是否追上 Claude”继续转向模型是否原生吸收 harness、多 Agent 和长程执行能力。[聊天记录 L48963](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48963) [聊天记录 L52252](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52252)（A/B）
-- **国产与开源路线并非单一事件，而是连续进入视野。** GLM-5.2 官方于 6 月 16 日发布，强调 1M context、长程 agentic work、MIT 权重与 agentic RL；群聊在标作 6 月 14 日的位置已讨论 GLM-5.2，存在提前获知、OCR 日期错位或后期拼接的可能，必须保留疑点。[GLM-5.2 官方公告](https://z.ai/blog/glm-5.2) [聊天记录 L42075–L42140](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42075)（A/C）
+- 这对应群内 6 月 26 日与 7 月 10 日的即时转发，说明社区关注点从“OpenAI 是否追上 Claude”继续转向模型是否原生吸收 harness、多 Agent 和长程执行能力。聊天记录 L48963 聊天记录 L52252（A/B）
+- **国产与开源路线并非单一事件，而是连续进入视野。** GLM-5.2 官方于 6 月 16 日发布，强调 1M context、长程 agentic work、MIT 权重与 agentic RL；群聊在标作 6 月 14 日的位置已讨论 GLM-5.2，存在提前获知、OCR 日期错位或后期拼接的可能，必须保留疑点。[GLM-5.2 官方公告](https://z.ai/blog/glm-5.2) 聊天记录 L42075–L42140（A/C）
 
 ### 7 月至 8 月初：模型吸收 Harness，H1 被重新估值，Flow 成为新的抽象层
 
-- **7 月 6 日，群内分享 DeepSeek 的 DeepCode 集成。** 官方页面把 Deep Code CLI 列为第三方 Agent 工具，支持 Agent Skills，但也明确提示其效果和安全性由第三方承担；因此不能把它写成 DeepSeek 自研 coding agent 正式发布。[官方文档](https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/deepcode/) [聊天记录 L51319](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51319)（A）
-- **7 月 9—10 日，群内出现“模型正在吸收 harness”的判断。** 它表达了一个当时的社区问题：当模型自身拥有 compaction、subagents、工具调用和流程规划，外部 harness 还剩什么价值？这应作为开放问题呈现，而非结论。[聊天记录 L51947](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51947)（B/C）
-- **7 月 16—17 日，Kimi K3 发布并进入群聊。** Kimi 官方历史页可核对 K2、OK Computer、K2.5、Kimi Claw、开源 K2.6、K3 的连续产品线；K3 公告强调长程任务和 1M context，并于 7 月 27 日开放权重。[Kimi Agent 产品历史](https://www.kimi.com/help/agent/agent-overview) [Kimi K3](https://www.kimi.com/blog/kimi-k3) [聊天记录 L57747](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57747)（A）
+- **7 月 6 日，群内分享 DeepSeek 的 DeepCode 集成。** 官方页面把 Deep Code CLI 列为第三方 Agent 工具，支持 Agent Skills，但也明确提示其效果和安全性由第三方承担；因此不能把它写成 DeepSeek 自研 coding agent 正式发布。[官方文档](https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/deepcode/) 聊天记录 L51319（A）
+- **7 月 9—10 日，群内出现“模型正在吸收 harness”的判断。** 它表达了一个当时的社区问题：当模型自身拥有 compaction、subagents、工具调用和流程规划，外部 harness 还剩什么价值？这应作为开放问题呈现，而非结论。聊天记录 L51947（B/C）
+- **7 月 16—17 日，Kimi K3 发布并进入群聊。** Kimi 官方历史页可核对 K2、OK Computer、K2.5、Kimi Claw、开源 K2.6、K3 的连续产品线；K3 公告强调长程任务和 1M context，并于 7 月 27 日开放权重。[Kimi Agent 产品历史](https://www.kimi.com/help/agent/agent-overview) [Kimi K3](https://www.kimi.com/blog/kimi-k3) 聊天记录 L57747（A）
 - Kimi K2.5/K2.6 的官方文章分别展示最多 100 个 Agent、1,500 次调用，以及 300 Agent、4,000 步的并行/长程实验。这些数字来自厂商自报，只能说明产品方向和公开主张，不能作为跨模型独立排名。[Kimi K2.5](https://www.kimi.com/blog/kimi-k2-5) [Kimi K2.6](https://www.kimi.com/blog/kimi-k2-6)（A，厂商口径）
-- **7 月 24—25 日，Claude Opus 5 发布并被群内转发。** 官方重点仍是验证、迭代和 agentic work，说明 Claude 的“领先”叙事继续围绕整个执行系统而非纯模型能力。[Opus 5](https://www.anthropic.com/news/claude-opus-5) [聊天记录 L62592](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62592)（A）
-- **7 月 24 日，群内重新肯定 Humanize 1。** 观点是，即便 autonomous agents 更强，仍需要 harness；这与 4 月“让 H1 进入历史”的乐观判断形成自然张力。[聊天记录 L62245–L62256](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62245)（B）
-- **7 月 25 日，群内把 `flowjanus` 称为“最小 H2”。** 但 `humanfia/flowjanus` 当前无法通过公开 GitHub API 访问，可能已私有、删除或改名。应保留群聊原链和描述，同时标为未核验，不能据此写正式发布史。[聊天记录 L62917–L62929](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62917)（B/C）
-- **7 月 28 日后的相对日期段，讨论又回到 H1 的认识论。** 有成员说“H1 把 LLM 当 compiler”，并把第一次 Humanize loop 和后来的 `/goal` 视为两次 harness 震动。这是最有价值的亲历者总结之一，但属于思想史口述。[聊天记录 L64427](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64427) [聊天记录 L68207–L68218](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68207)（B/C）
-- 随后群内分享 [tastynoob/Agent-Flow-Language](https://github.com/tastynoob/Agent-Flow-Language)，把 workflow 表达成可编译 IR，并讨论 Skills、MCP、安全和 RAG 的边界；GitHub 显示仓库创建于 2026 年 8 月 2 日。由于群聊只写相对日期，建议排版为“7 月 28 日后 / 8 月初”，不要精确到某一天。[聊天记录 L68606–L68615](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68606)（A/B）
+- **7 月 24—25 日，Claude Opus 5 发布并被群内转发。** 官方重点仍是验证、迭代和 agentic work，说明 Claude 的“领先”叙事继续围绕整个执行系统而非纯模型能力。[Opus 5](https://www.anthropic.com/news/claude-opus-5) 聊天记录 L62592（A）
+- **7 月 24 日，群内重新肯定 Humanize 1。** 观点是，即便 autonomous agents 更强，仍需要 harness；这与 4 月“让 H1 进入历史”的乐观判断形成自然张力。聊天记录 L62245–L62256（B）
+- **7 月 25 日，群内把 `flowjanus` 称为“最小 H2”。** 但 `humanfia/flowjanus` 当前无法通过公开 GitHub API 访问，可能已私有、删除或改名。应保留群聊原链和描述，同时标为未核验，不能据此写正式发布史。聊天记录 L62917–L62929（B/C）
+- **7 月 28 日后的相对日期段，讨论又回到 H1 的认识论。** 有成员说“H1 把 LLM 当 compiler”，并把第一次 Humanize loop 和后来的 `/goal` 视为两次 harness 震动。这是最有价值的亲历者总结之一，但属于思想史口述。聊天记录 L64427 聊天记录 L68207–L68218（B/C）
+- 随后群内分享 [tastynoob/Agent-Flow-Language](https://github.com/tastynoob/Agent-Flow-Language)，把 workflow 表达成可编译 IR，并讨论 Skills、MCP、安全和 RAG 的边界；GitHub 显示仓库创建于 2026 年 8 月 2 日。由于群聊只写相对日期，建议排版为“7 月 28 日后 / 8 月初”，不要精确到某一天。聊天记录 L68606–L68615（A/B）
 
 ## 四、Humanize 1.0、2.0、3.0 的证据对照
 
@@ -115,7 +115,7 @@
 
 ## 五、“龙虾”必须单独校正：OpenClaw 不是 AutoGPT
 
-对聊天全文检索，没有发现 **AutoGPT / Auto-GPT** 的明确提及。相反，“小龙虾”“龙虾”在可定位上下文中明确指向 **OpenClaw**：群里直接说“OpenClaw 背后核心框架 Pi”，后文又说“pi 是 openclaw 的 agent core”。[聊天记录 L38238–L38248](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:38238) [聊天记录 L54440–L54450](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54440)（B）
+对聊天全文检索，没有发现 **AutoGPT / Auto-GPT** 的明确提及。相反，“小龙虾”“龙虾”在可定位上下文中明确指向 **OpenClaw**：群里直接说“OpenClaw 背后核心框架 Pi”，后文又说“pi 是 openclaw 的 agent core”。聊天记录 L38238–L38248 聊天记录 L54440–L54450（B）
 
 - [OpenClaw 仓库](https://github.com/openclaw/openclaw)创建于 2025 年 11 月，定位是本地运行、跨消息渠道、可扩展 Skills 的个人助手；这与群聊对常驻 Agent、记忆和 browser/research 的讨论一致。（A）
 - [AutoGPT 仓库](https://github.com/Significant-Gravitas/AutoGPT)创建于 2023 年 3 月，是更早一轮 autonomous agent 热潮的代表；当前仓库已演进成平台，原来的 Classic 仍保留其中。（A）
@@ -140,11 +140,11 @@
 
 以下 X 链接出现在聊天记录中，但当前无法稳定取得原帖正文。它们仍可作为历史书签，内容只能按群聊截图和转述描述，证据等级为 B：
 
-- Boris Cherny 关于会话 teleport/remote control：[原帖](https://x.com/bcherny/status/2038454336355999749)；[聊天记录 L3698](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3698)。
-- Cursor 官方关于模型路由：[原帖](https://x.com/cursor_ai/status/2049901436918436249)；[聊天记录 L17076](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17076)。
-- Cursor 官方被群内概括为 PDBR（plan-delegate-build-review）：[原帖](https://x.com/cursor_ai/status/2052432778743210127)；[聊天记录 L18503](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18503)。
-- `trq212` 的“Six Workflow Patterns”讨论：[原帖](https://x.com/trq212/status/2061907337154367865)；[聊天记录 L33828](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33828)。
-- `_can1357` 分享 snapcompact：[原帖](https://x.com/_can1357/status/2065284468311461895)；[聊天记录 L40628](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40628)。
+- Boris Cherny 关于会话 teleport/remote control：[原帖](https://x.com/bcherny/status/2038454336355999749)；聊天记录 L3698。
+- Cursor 官方关于模型路由：[原帖](https://x.com/cursor_ai/status/2049901436918436249)；聊天记录 L17076。
+- Cursor 官方被群内概括为 PDBR（plan-delegate-build-review）：[原帖](https://x.com/cursor_ai/status/2052432778743210127)；聊天记录 L18503。
+- `trq212` 的“Six Workflow Patterns”讨论：[原帖](https://x.com/trq212/status/2061907337154367865)；聊天记录 L33828。
+- `_can1357` 分享 snapcompact：[原帖](https://x.com/_can1357/status/2065284468311461895)；聊天记录 L40628。
 
 出版前如需引用具体措辞，应人工登录 X 复核原帖或使用作者保存的截图；在未复核前，不要把群聊 OCR 中的摘要放进引号。
 

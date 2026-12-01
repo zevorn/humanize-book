@@ -56,6 +56,8 @@ hmz exec -f rlar \
   "Add a discount code to checkout"
 ```
 
+(The `hmz nous` subcommand is not in the `v0.3.0` release yet; it needs a newer build from `main`.)
+
 With that in place, if Codex hits a rate limit, the Daemon backs off cleanly and, when needed, fails the current turn over to Claude Code while recording every transition in the logs.
 
 Two production details stand out as well. First, sandboxing: any restricted role launches inside an OS-level `Fence` sandbox wrapping its entire process tree (Linux prefers `Landlock + seccomp` and falls back to `bubblewrap`; macOS uses `Seatbelt`). When a Flow sets `network=False` on a role, the local proxy allows only the hosts required for that model and login session; even if the agent tries `curl` to hit external sites or fetch third-party packages, it immediately gets a `403`. Second, multi-job observability: when several `Epic`s run concurrently in the background, you do not need to cycle through terminal panes grepping logs. Pop open `Ai-chan` from the Desktop sidebar, `/ai` in the TUI, or `hmz ai new "Which epics failed today?" --wait` in your shell. Under the default `Read only` preset, she only queries status, reads logs, and summarizes; the Daemon only permits writes like launching, steering, or stopping runs once you explicitly grant `Full access` within a bounded scope.

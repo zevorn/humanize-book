@@ -30,7 +30,7 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 >
 > “我最近真的在想怎么套 PID……让 loop 收敛得更快。”
 
-史料位置：[聊天记录 7528—7548 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7528)
+史料位置：聊天记录 7528—7548 行
 
 此时 PID 还是讨论中的类比，不是 Humanize 已经实现的控制器，也没有稳定的 P/I/D 对应关系。
 
@@ -38,7 +38,7 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 群内把 H1 的主要方法学问题概括为“长尾打地鼠”：真正完成任务大约只占 20% 的时间，而修到 Codex 完全认可可能占 80%；每一轮修复又会暴露新的小问题。与此同时，异质模型既能带来不同视角，也会把“理解差异”误判成代码错误。
 
-史料位置：[聊天记录 7617—7659 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7617)
+史料位置：聊天记录 7617—7659 行
 
 这段讨论是后来“便宜 Builder、昂贵 Reviewer”“多轮 Build、一轮 Review”“P2 即停”等策略的经验起点。
 
@@ -54,7 +54,7 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 > “前 20% 的时间 builder 花 80% 的 token；后 80% 的时间，builder 花 20% 的 token。”
 
-史料位置：[聊天记录 8238—8317 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8238)
+史料位置：聊天记录 8238—8317 行
 
 这里还有一句需要谨慎处理的判断：“现在 RLCR 只有 P、D，没有 I；P 是 goal tracker，D 是 summary vs prompt”。这只是当日即兴映射。6 月 13 日的回顾又把 Goal Tracker 解释成 I、Codex Review 解释成 P，并称 H1 缺 D。两套映射相互矛盾，说明 PID 在群内是持续演化的思考工具，而不是正式规格。
 
@@ -62,11 +62,11 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 群内有人把 Humanize 形容成“中频的 PID 套利算法”，在 Builder 和 Reviewer 之间抽取生产力，并顺势提出把量化交易的思路迁移到 harness flow。这个比喻很生动，但更适合做章节旁注，不宜当作技术定义。
 
-史料位置：[聊天记录 8753—8764 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8753)
+史料位置：聊天记录 8753—8764 行
 
 同一天，Anthropic 正式发布 [Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7)。群内几分钟内转发官方链接，并立刻把新模型挂上 Humanize 测试。第二天的反馈并不一致：有人认为它更少“流口水”，但离早期 Opus 高峰仍远；有人观察到它耗掉大量额度；也有人继续认为 Codex 更擅长修 bug，Claude 更适合早期铺开 MVP。
 
-史料位置：[聊天记录 9019—9027 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9019)、[9511—9558 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9511)、[9905—9927 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9905)
+史料位置：聊天记录 9019—9027 行、9511—9558 行、9905—9927 行
 
 ### 2026-04-20—04-23：H2 从“删减重写”变成工作流语言
 
@@ -82,11 +82,11 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 原话中甚至估计“本质的 Humanize flow 可能 1000 行以内代码就够了”。
 
-史料位置：[聊天记录 11487—11524 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11487)
+史料位置：聊天记录 11487—11524 行
 
 同日，社区也提出“轻量级 Humanize”：去掉逐级 Reviewer，只在结束时 Review，以降低启动和执行延迟。反方担心集中式 Review 会造成更大的震荡、隐藏问题，类似拿走 PID 调参过程只保留一次输出。
 
-史料位置：[聊天记录 12127—12148 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12127)
+史料位置：聊天记录 12127—12148 行
 
 #### 4 月 21—22 日：H1 的终点被提出，H2 转向模型无关
 
@@ -96,11 +96,11 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 >
 > “2.0 的 Humanize 就不绑定模型了，允许用户选择各类模型。”
 
-史料位置：[聊天记录 12938—12959 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12938)
+史料位置：聊天记录 12938—12959 行
 
 第二天对 Humanize 的定位也发生收缩：它不是一次性自动造物，而是通过多次失败帮助人打磨路径；理想状态下，plan 写完时设计已经完成，Humanize 只做“忠实的自然语言到编程语言的翻译器”。同一段里，H1 被称为进入“生命末期”，H2 被设想为彻底重写。
 
-史料位置：[聊天记录 13162—13219 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13162)
+史料位置：聊天记录 13162—13219 行
 
 这一天形成了 H2 最清晰的早期三层设想：
 
@@ -110,7 +110,7 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 同时做出两个重要边界：远端 spawn、集群和沙盒属于 HVM 的基础设施能力，不等同于 flow 方法本身；机械功能应交给脚本，只有需要智力的部分才调用 LLM。
 
-史料位置：[聊天记录 13249—13307 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13249)
+史料位置：聊天记录 13249—13307 行
 
 群内在这里推荐了 [OpenClaw/acpx](https://github.com/openclaw/acpx)，理由是它通过 Agent Client Protocol 为多种 coding agent 提供结构化兼容层，也比 PTY/Hook 拼接更容易观察中间状态。需要注意：**H2 仓库后来没有把 `acpx` 加为依赖，而是自己实现了 Codex/Claude backend。** 因此 `acpx` 是同期参照物，不是已采用的底层组件。
 
@@ -130,7 +130,7 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 
 随后把 Agent 称为“指令系统”，把这些约束称为“类型系统”。
 
-史料位置：[聊天记录 14145—14159 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14145)
+史料位置：聊天记录 14145—14159 行
 
 接下来的关键原话包括：
 
@@ -141,13 +141,13 @@ Humanize 2.0 的起点，不是“再做一个更强的 RLCR”，而是对 Huma
 - 它不是 prompt/skill 编程语言，而是 workflow 编程语言；
 - 形式化检查的目标是减少 flow 的腐烂、漂移和体积膨胀。
 
-史料位置：[聊天记录 14162—14205 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14162)
+史料位置：聊天记录 14162—14205 行
 
 H2 的原始动机也在当天被明确说明：先想给 Humanize 建 CI/benchmark，再想到从全量 flow 中抽取共性操作做 microbench；共性操作进一步成为 flow ISA；有了 ISA，问题自然被理解成 PL 问题。
 
 对于 runtime，原话更克制：它是当前 flow 的“执行跟踪机器”，不需要高性能，因为每个操作本身要运行数分钟或数小时；它主要负责机械执行、监控和输出审计。讨论还明确说 `workflow as PL` 只是思维模型，实际实现会选择最快、最稳定的方式，不会为了类比而强行复用 LLVM/MLIR。
 
-史料位置：[聊天记录 14228—14317 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14228)
+史料位置：聊天记录 14228—14317 行
 
 ### 2026-04-24—04-30：模型跃迁与 H1 正式主线的终点
 
@@ -157,7 +157,7 @@ OpenAI 于 4 月 23 日发布 [GPT-5.5](https://openai.com/index/introducing-gpt
 
 北京时间 4 月 24 日凌晨，群内开始试用，第一反应不是 benchmark，而是“说人话了一些”“不知道和 Humanize 配合起来怎么样”。当天晚些时候，讨论迅速落到更现实的分工：把 GPT-5.5 设为 RLCR Reviewer、比较其 debug/review 深度，并继续观察它与 Opus 的角色差异。
 
-史料位置：[聊天记录 14480—14500 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14480)、[14769—14852 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14769)
+史料位置：聊天记录 14480—14500 行、14769—14852 行
 
 这里值得保留的历史观察是：新模型并没有立刻让 harness 消失，反而马上被嵌入 Humanize 的角色系统中，重新定义 Builder 与 Reviewer 的模型选择。
 
@@ -165,17 +165,17 @@ OpenAI 于 4 月 23 日发布 [GPT-5.5](https://openai.com/index/introducing-gpt
 
 群内在 4 月 21—22 日开始转发 Kimi K2.6 的“300 个 Agent、4000 步”材料，第一反应是“看起来可以成为平替”。Moonshot AI 的[官方技术页](https://www.kimi.com/blog/kimi-k2-6)确认 K2.6 是开源模型，重点包括长程编码、Agent Swarm、最多 300 个 subagents 和约 4000 个协调步骤；[官方 Hugging Face 模型仓库](https://huggingface.co/moonshotai/Kimi-K2.6)也构成开源实物证据。
 
-史料位置：[聊天记录 12832—12848 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12832)、[13229—13239 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13229)
+史料位置：聊天记录 12832—12848 行、13229—13239 行
 
 需要保留一个证据边界：Kimi 当前官方技术页没有展示文章发布日期，Hugging Face API 只显示模型仓库于 4 月 14 日创建，不能据此确定公开发布的精确小时。因此正文宜写“4 月 21—22 日群内开始传播和试用”，不要把某个媒体发布时间直接写成官方首发时刻。
 
-到 5 月 16 日，社区对国产模型的评价已经分化：有人认为 Kimi Review 接近 GPT，有人认为 Kimi/GLM 仍明显弱于 Opus；相对稳定的共识仍是 Codex Review 独一档。史料位置：[聊天记录 21714—21780 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21714)
+到 5 月 16 日，社区对国产模型的评价已经分化：有人认为 Kimi Review 接近 GPT，有人认为 Kimi/GLM 仍明显弱于 Opus；相对稳定的共识仍是 Codex Review 独一档。史料位置：聊天记录 21714—21780 行
 
 #### 4 月 27 日：H2 的“流程图 + 自然语言”表达与第一轮质疑
 
 群内提出未来可能只剩两种编程语言：“流程图”和“自然语言”。H2 的卖点被归纳为：容易构建各种 flow、容易换模型、HCC 能在运行前静态检查结构缺陷。立即有人提出反对意见：这种路线是否让 Humanize “less sexy”，因为工作流 Agent 系统两年前就已经很多。
 
-史料位置：[聊天记录 15587—15625 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15587)
+史料位置：聊天记录 15587—15625 行
 
 这段异议应保留。它说明 H2 从一开始就存在一个尚未解决的问题：**它的独特性究竟是“有一个工作流系统”，还是“找到 Agent flow 的最小原语、验证方法和可演化载体”。**
 
@@ -183,7 +183,7 @@ OpenAI 于 4 月 23 日发布 [GPT-5.5](https://openai.com/index/introducing-gpt
 
 群内当晚宣布 [PR #51](https://github.com/PolyArch/humanize/pull/51) 合并，并称“Humanize 1.16 正式合并了”。对应 `main` 的 merge commit 是 [`0ec921a`](https://github.com/PolyArch/humanize/commit/0ec921a36b4365df503511c5567bbd3e02db0df5)，提交时间为 2026-04-30 08:11 PDT。
 
-史料位置：[聊天记录 16970—16982 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16970)
+史料位置：聊天记录 16970—16982 行
 
 版本核查的准确结论是：
 
@@ -200,7 +200,7 @@ OpenAI 在 Codex CLI [0.128.0 Release](https://github.com/openai/codex/releases/
 
 5 月 1 日 13:39，群内第一次转发 `/goal`：先在 `/experimental` 中开启 Goals，再用 `/goal` 设定目标；转发文字把它描述成“keep a goal alive across turns”。
 
-史料位置：[聊天记录 17231—17246 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17231)
+史料位置：聊天记录 17231—17246 行
 
 初版 `/goal` 的官方边界是：
 
@@ -220,11 +220,11 @@ OpenAI 在 Codex CLI [0.128.0 Release](https://github.com/openai/codex/releases/
 
 5 月 3 日出现首个简短实测反馈：“codex 的 `/goal` 没想到效果还挺好的。”
 
-史料位置：[聊天记录 17396—17400 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17396)
+史料位置：聊天记录 17396—17400 行
 
 到 5 月 6 日，群内根据 request trace 观察到 `/goal` 似乎把 build、test、review 融在一起，而不是严格切成 H1 的两个阶段；同时形成了直接把 Humanize 产出的 `plan.md` 喂给 `/goal` 的实践。群内也马上补上限制：长程任务无论直接许愿还是给 plan 都不尽如人意，仍需要小步推进。
 
-史料位置：[聊天记录 17817—17849 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17817)
+史料位置：聊天记录 17817—17849 行
 
 “Build/Test/Review 融为一体”是群内对 trace 的解释，不是 `/goal` runtime 硬编码的三阶段结构，正文应标成观察。
 
@@ -247,7 +247,7 @@ OpenAI 在 Codex CLI [0.128.0 Release](https://github.com/openai/codex/releases/
 >
 > H3: An automation system that let agents builds its own flow.
 
-史料位置：[聊天记录 21885—21915 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21885)
+史料位置：聊天记录 21885—21915 行
 
 仓库中最关键的对应提交是 [`3fccb60`](https://github.com/PolyArch/humanize/commit/3fccb60c11332fb322a295db0583432416c7cf07)，作者时间为 2026-05-16 15:57 PDT，即北京时间 5 月 17 日 06:57。提交说明明确把 H2 的 MCP server hub、HTML workflow runtime、agent backends、dashboard 和第一方 flow cartridges 放入 `h2-dev`，与 H1 RLCR 并存。
 
@@ -259,11 +259,11 @@ OpenAI 在 Codex CLI [0.128.0 Release](https://github.com/openai/codex/releases/
 
 面对 H1 长尾，群内给出的实际策略不是理论上修完所有问题，而是当 Codex 找到的都只剩 P2/P3 时人工终止；也有人建议“如果连续三轮全是 P2 就停止”。
 
-史料位置：[聊天记录 24527—24536 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24527)
+史料位置：聊天记录 24527—24536 行
 
 同一天，工作流逐渐稳定为“Humanize 生成 plan，Codex `/goal` 执行”，但社区立即指出它缺少隔离 Review。
 
-史料位置：[聊天记录 24624—24645 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24624)
+史料位置：聊天记录 24624—24645 行
 
 #### 5 月 23—27 日：H1“完成历史使命”与 H2 的新任务
 
@@ -274,15 +274,15 @@ OpenAI 在 Codex CLI [0.128.0 Release](https://github.com/openai/codex/releases/
 - 项目历史记忆（bitter lesson）；
 - 渐进式对齐。
 
-史料位置：[聊天记录 25648—25809 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25648)
+史料位置：聊天记录 25648—25809 行
 
 5 月 26 日，群内把长程执行所需组件概括成 `dynamic progressive planning`、`slice verifier`、`goal tracker`；与此同时也出现反向评价：“`/goal` 很像 Humanize 青春版，但是太容易跑偏了。”
 
-史料位置：[聊天记录 26366—26440 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26366)、[26960—26976 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26960)
+史料位置：聊天记录 26366—26440 行、26960—26976 行
 
 5 月 27 日，H2 的目标被重新写成两项：吸收 `/goal` 已经证明有效的 `dynamic progressive planning`；补上 H1 和 `/goal` 都没有解决好的 `dynamic progressive review`。群内定义中，progressive 指随轮次变化，dynamic 指不必每一轮都发生；H1 的 plan 被批评为“全局不动点”，而 `/goal` 的 Review 被批评为静态且过弱。
 
-史料位置：[聊天记录 27624—27666 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27624)
+史料位置：聊天记录 27624—27666 行
 
 这些是 Humanize 群的设计语言，不是 OpenAI `/goal` 的官方术语。
 
@@ -303,17 +303,17 @@ Anthropic 于 5 月 28 日正式发布 [Claude Opus 4.8](https://www.anthropic.c
 
 群内最初把它理解成“H2/H3 已经被 Claude Code 做了”，并立即感叹迭代速度；有人说 H2 是强契约静态工作流、H3 是 Agent 自动更新的动态工作流。几天后，讨论修正为：Claude Dynamic workflows 更接近静态 JS flow，动态的是被调度的 agents；Humanize 3 想增加的是 Agent 修改运行中 flow 的能力。
 
-史料位置：[聊天记录 28738—28805 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28738)、[32248—32301 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32248)
+史料位置：聊天记录 28738—28805 行、32248—32301 行
 
 #### 5 月 30 日：H2 的存在空间被重新评估
 
 有人询问 Dynamic workflows 是否可以与 Humanize 兼容、是否相当于在 Claude 原生 workflow 后加 Codex Review。回答是正在转向 H3，并直言：“dynamic workflow 出来之后，H2 其实没有很大的存在必要”；一种更轻的组合是直接在 Dynamic workflows 的某个节点加入 `codex-rescue / codex-review`。
 
-史料位置：[聊天记录 30351—30361 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30351)
+史料位置：聊天记录 30351—30361 行
 
 同日对 `/goal` 的长时间观察也变得更具体：静态弱 Review、依靠局部搜索而不是全局 roadmap 保持 Big Picture、缺乏大规模回退机制。发言者明确说后两点仍在观察，证据不足，不能写成已经证实的 Codex 架构缺陷。
 
-史料位置：[聊天记录 30865—30916 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30865)
+史料位置：聊天记录 30865—30916 行
 
 ## 三、H2 仓库实物：哪些愿景真的实现了
 
@@ -357,15 +357,15 @@ Anthropic 于 5 月 28 日正式发布 [Claude Opus 4.8](https://www.anthropic.c
 
 6 月 6 日，群内把 H1 loop 称为适合 PR 级增量改进的“重卡”，把 Codex `/goal` 称为“跑车”，并观察到 `/goal` 每 2—3 小时可能开始跑偏，需要 Claude 外部监督。
 
-史料位置：[聊天记录 35007—35052 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35007)
+史料位置：聊天记录 35007—35052 行
 
 6 月 13 日，`loop engineering` 被重新解释为过程控制和系统理论：H1 Goal Tracker 被看作积分器 I，Codex Review 被看作 P，`/goal` 的 progressive planning 被看作 H1 所缺少的 D。它与 4 月 14 日的 P/I/D 映射不一致，恰好证明这是逐步形成的解释，不是从一开始就固定的设计。
 
-史料位置：[聊天记录 40794—40808 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40794)
+史料位置：聊天记录 40794—40808 行
 
 6 月 16 日才第一次出现对 H2 的 `Flow IR` 式总结；同日又公开反思“用 HTML 当 flow language”是错误教训，转而学习 Claude Code Dynamic workflows，在 YAML/AST 外直接嵌入 JS/TS。这说明 H2 应被写成一次重要探索和中间态，而不是已经稳定的终局架构。
 
-史料位置：[聊天记录 43776—43825 行](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43776)
+史料位置：聊天记录 43776—43825 行
 
 ## 五、4—5 月值得进入正文的外部一手节点
 

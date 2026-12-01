@@ -56,6 +56,8 @@ hmz exec -f rlar \
   "Add a discount code to checkout"
 ```
 
+（`hmz nous` 子命令尚未进入 `v0.3.0` 发布版，需使用 `main` 分支上更新的构建。）
+
 这样配置之后，Codex 一旦触发限流，守护进程就会按退避策略等待，并在必要时把当前回合平滑切到 Claude Code 接着跑，同时在日志里记清楚每一次切换。
 
 另外还有两处偏生产环境的细节也很有帮助。第一是沙箱隔离：所有受限权限的角色在启动时都会由操作系统级 `Fence` 沙箱包住整棵进程树（Linux 默认优先用 `Landlock + seccomp`，环境不支持时退回 `bubblewrap`；macOS 则走 `Seatbelt`）。如果 Flow 里给某个角色声明了 `network=False`，本地代理就只会放行对应模型和登录态的主机，即便 Agent 在里面试图用 `curl` 访问外网或拉取第三方依赖，也会直接返回 `403`。第二是多任务观测：当你后台同时跑着好几个 `Epic` 时，不用挨个切窗口翻日志，可以从桌面端侧边栏、终端 `/ai` 或者命令行 `hmz ai new "今天哪些 epic 失败了？" --wait` 调出 `Ai-chan`。默认 `Read only` 权限下，她只负责查状态、读轨迹、整理摘要；只有在显式切到 `Full access` 并限定作用域之后，守护进程才会放行启动、纠偏或终止这类写操作。
