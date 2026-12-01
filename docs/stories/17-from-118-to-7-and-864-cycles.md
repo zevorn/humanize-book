@@ -7,7 +7,7 @@
   <span class="story-tag">#VLIW刷榜</span>
   <div class="story-meta-links">
 
-关联正篇：[第三章](/chapters/03-humanize-2-runtime) · [第四章](/chapters/04-flow-science)
+关联章节：[第三章](/chapters/03-humanize-2-runtime) · [第四章](/chapters/04-flow-science)
 
   </div>
 </div>

@@ -7,7 +7,7 @@
   <span class="story-tag">#Human-Agent协同</span>
   <div class="story-meta-links">
 
-关联正篇：[第五章](/chapters/05-human-in-the-loop)
+关联章节：[第五章](/chapters/05-human-in-the-loop)
 
   </div>
 </div>

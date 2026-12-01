@@ -7,7 +7,7 @@
   <span class="story-tag">#GAAC</span>
   <div class="story-meta-links">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1)
 
   </div>
 </div>

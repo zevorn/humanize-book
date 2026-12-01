@@ -7,7 +7,7 @@
   <span class="story-tag">#多智能体拓扑</span>
   <div class="story-meta-links">
 
-关联正篇：[第七章](/chapters/07-model-differentiation) · [第九章](/chapters/09-economics-infra-and-topologies)
+关联章节：[第七章](/chapters/07-model-differentiation) · [第九章](/chapters/09-economics-infra-and-topologies)
 
   </div>
 </div>

@@ -7,7 +7,7 @@
   <span class="story-tag">#GitHubIssues</span>
   <div class="story-meta-links">
 
-关联正篇：[第八章](/chapters/08-paradigm-context-and-formal-gates) · [第九章](/chapters/09-economics-infra-and-topologies)
+关联章节：[第八章](/chapters/08-paradigm-context-and-formal-gates) · [第九章](/chapters/09-economics-infra-and-topologies)
 
   </div>
 </div>

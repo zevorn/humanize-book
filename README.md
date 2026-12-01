@@ -6,7 +6,7 @@
 
 2026 年 3 月，我加入 Humanize 社群，一路亲历它从刘思皓（Sihao Liu）的 `PolyArch/humanize` 固定循环起步，历经 HTML Cartridge PoC、`oh-my-humanize`、Coach Mode、Monitor Loop 等一连串试错与大减法，最终在朱力耕（Ligeng Zhu）、刘思皓（Sihao Liu）、张子健（Zijian Zhang）与社区贡献者的协同下收束为统一 Agent Flow 运行时 `humanfia/humanize`（`hmz`），催生出 **Flow 科学**，并迈向 **Humanize NEXT** 大规模并发基础设施。
 
-本书按双轨展开：一条是面向工程实践与架构机制的 **技术正篇（序言 + 九章 + 双附录）**，另一条是把 2026 年 3 月至 12 月群聊高光、架构争吵与真实翻车全部重写的 **《社区故事集》（26 篇关键节点纪事，分五辑）**。
+本书按双轨展开：一条是面向工程实践与架构机制的 **正文（序言 + 九章 + 双附录）**，另一条是把 2026 年 3 月至 12 月群聊高光、架构争吵与真实翻车全部重写的 **《社区故事》（26 篇关键节点纪事，分五辑）**。
 
 ```mermaid
 flowchart LR
@@ -24,31 +24,31 @@ flowchart LR
 
 | 版本 | 发布日期 | 覆盖时间窗 | 核心形态与主要变更 |
 | --- | --- | --- | --- |
-| **`v2.0.0`** | 2026-12-01 | 2026 年 1 月至 12 月 1 日 | 从单文件重构为 **VitePress 双轨电子书 + GitHub Pages 自动部署**；正篇扩充至 **序言 + 九章 + 双附录**，完整补齐 Humanize 2.0（`hmz`）、Flow 科学五大实证规律、`Outworlder` / `Ai-chan`、Humanize NEXT（`Exomyth` / `CogAnchor` / `Humanize-Prover`），以及多模型分化、编程范式与上下文治理、形式化门禁、算力经济学与多 Agent 拓扑三章；全新重写 **五辑 26 篇《社区故事集》**；新增 10 张矢量 SVG 图表与 08 至 10 号一手核查稿；全文统一为作者平实口语工程风格与 `Human` / `Coding 任务` 术语规范。 |
+| **`v2.0.0`** | 2026-12-01 | 2026 年 1 月至 12 月 1 日 | 从单文件重构为 **VitePress 双轨电子书 + GitHub Pages 自动部署**；正文扩充至 **序言 + 九章 + 双附录**，完整补齐 Humanize 2.0（`hmz`）、Flow 科学五大实证规律、`Outworlder` / `Ai-chan`、Humanize NEXT（`Exomyth` / `CogAnchor` / `Humanize-Prover`），以及多模型分化、编程范式与上下文治理、形式化门禁、算力经济学与多 Agent 拓扑三章；全新重写 **五辑 26 篇《社区故事》**；新增 10 张矢量 SVG 图表与 08 至 10 号一手核查稿；全文统一为作者平实口语工程风格与 `Human` / `Coding 任务` 术语规范。 |
 | **`v1.0.0`** | 2026-08-05 至 09-09 | 2026 年 1 月至 8 月 5 日 | 仓库根目录单文件 `README.md` 初版（序言 + 四章 + 附录 A），聚焦 `PolyArch/humanize`（Humanize 1.0）、`h2-dev` HTML PoC、`oh-my-humanize`、Coach Mode、Monitor Loop 与 Harness 方法论，配套 `materials/` 初版史料档案与 11 份图表。 |
 
 ---
 
-## 技术正篇目录
+## 正文目录
 
 | 章节 | 核心主题 | 在线 / 仓库直达 |
 | --- | --- | --- |
-| **序言** | 从单次对话走向 Agent Flow（规模化工程的四重制约、本书定位与两月迭代机制） | [docs/chapters/00-preface.md](docs/chapters/00-preface.md) |
-| **第一章** | Humanize 1：从 Vibe Coding 到双范式演进（RLCR、控制论、Judgement Engineering、长尾打地鼠与 Flame-Chase） | [docs/chapters/01-humanize-1.md](docs/chapters/01-humanize-1.md) |
-| **第二章** | 通往 2.0 的弯路、模型换挡与大减法（HTML PoC、`oh-my-humanize`、`/goal`、Dynamic Workflows 与 10 月归档收束） | [docs/chapters/02-road-to-runtime.md](docs/chapters/02-road-to-runtime.md) |
-| **第三章** | Humanize 2.0：统一 Agent Flow 运行时与实战（三层架构、核心词表、118→7 文件、五步上手与四大前沿领域实绩） | [docs/chapters/03-humanize-2-runtime.md](docs/chapters/03-humanize-2-runtime.md) |
-| **第四章** | Flow 科学：Agent 的管理学与五大实证规律（六类数学归约、多样性、Git/PR 门控、渐进目标与思考预算缩水） | [docs/chapters/04-flow-science.md](docs/chapters/04-flow-science.md) |
-| **第五章** | 把 Human 接回 Loop：从 Human Harness 到 Outworlder 与 Ai-chan（认知债、PR #159、Monitor Loop、Arch / PM / Audit 与运行时一等原语） | [docs/chapters/05-human-in-the-loop.md](docs/chapters/05-human-in-the-loop.md) |
-| **第六章** | Humanize NEXT：迈向大规模可扩展 Flow 基础设施（四大系统需求、Exomyth、CogAnchor、Fence 与四维挂谷猜想 94× 加速） | [docs/chapters/06-humanize-next.md](docs/chapters/06-humanize-next.md) |
-| **第七章** | 多模型分化与异构分工（`Opus 5.5` 吞吐与三道边界、`GPT-6` 限速与过度防御、`Gemini 4 Neon` 逆转与 `Antigravity` 红线、国产高速阵营与 RPG 属性表） | [docs/chapters/07-model-differentiation.md](docs/chapters/07-model-differentiation.md) |
-| **第八章** | 编程范式转向、上下文治理与形式化门禁（`Manual Coding` / `Reference Coding`、中间层契约、“β 淀粉样蛋白”、50 行 `AGENTS.md`、被动式 Wiki 索引与 `Proof Factory`） | [docs/chapters/08-paradigm-context-and-formal-gates.md](docs/chapters/08-paradigm-context-and-formal-gates.md) |
-| **第九章** | 算力经济学、基础设施演进与多 Agent 拓扑（`1:1` 到 `100:1` 成本倒挂、KV Cache、瓶颈三次迁移、`hmz` 四项演进与 `Service` 层、三条并行拓扑与按任务选 Flow 速查表） | [docs/chapters/09-economics-infra-and-topologies.md](docs/chapters/09-economics-infra-and-topologies.md) |
+| **序言** | 走向 Agent Flow（规模化工程的四重制约、行文风格与两月迭代机制） | [docs/chapters/00-preface.md](docs/chapters/00-preface.md) |
+| **第一章** | Humanize 1 与双范式（RLCR、控制论、Judgement Engineering、长尾打地鼠与 Flame-Chase） | [docs/chapters/01-humanize-1.md](docs/chapters/01-humanize-1.md) |
+| **第二章** | 通往 2.0 的减法（HTML PoC、`oh-my-humanize`、`/goal`、Dynamic Workflows 与 10 月归档收束） | [docs/chapters/02-road-to-runtime.md](docs/chapters/02-road-to-runtime.md) |
+| **第三章** | Humanize 2.0 运行时（三层架构、核心词表、118→7 文件、五步上手与四大前沿领域实绩） | [docs/chapters/03-humanize-2-runtime.md](docs/chapters/03-humanize-2-runtime.md) |
+| **第四章** | Flow 科学（六类数学归约、多样性、Git/PR 门控、渐进目标与思考预算缩水） | [docs/chapters/04-flow-science.md](docs/chapters/04-flow-science.md) |
+| **第五章** | 把 Human 接回 Loop（认知债、PR #159、Monitor Loop、Arch / PM / Audit 与 `Outworlder` / `Ai-chan`） | [docs/chapters/05-human-in-the-loop.md](docs/chapters/05-human-in-the-loop.md) |
+| **第六章** | Humanize NEXT（四大系统需求、Exomyth、CogAnchor、Fence 与四维挂谷猜想 94× 加速） | [docs/chapters/06-humanize-next.md](docs/chapters/06-humanize-next.md) |
+| **第七章** | 多模型分化与分工（`Opus 5.5` 吞吐与三道边界、`GPT-6` 限速与过度防御、`Gemini 4 Neon` 逆转与 `Antigravity` 红线、国产高速阵营与 RPG 属性表） | [docs/chapters/07-model-differentiation.md](docs/chapters/07-model-differentiation.md) |
+| **第八章** | 范式、上下文与形式化（`Manual Coding` / `Reference Coding`、中间层契约、“β 淀粉样蛋白”、50 行 `AGENTS.md`、被动式 Wiki 索引与 `Proof Factory`） | [docs/chapters/08-paradigm-context-and-formal-gates.md](docs/chapters/08-paradigm-context-and-formal-gates.md) |
+| **第九章** | 算力、基建与多 Agent 拓扑（`1:1` 到 `100:1` 成本倒挂、KV Cache、瓶颈三次迁移、`hmz` 四项演进与 `Service` 层、三条并行拓扑与按任务选 Flow 速查表） | [docs/chapters/09-economics-infra-and-topologies.md](docs/chapters/09-economics-infra-and-topologies.md) |
 | **附录 A** | 论文、仓库与实践资源索引（6 篇论文、13 个官方仓库、公开演讲与播客、社区实践与 Skills） | [docs/appendix/a-resources.md](docs/appendix/a-resources.md) |
 | **附录 B** | 史料核查与版本勘误表（版本承接关系、术语勘误、三层证据与实名脱敏标准） | [docs/appendix/b-errata-and-archive.md](docs/appendix/b-errata-and-archive.md) |
 
 ---
 
-## 社区故事集目录（26 篇关键节点纪事，分五辑）
+## 社区故事目录（26 篇关键节点纪事，分五辑）
 
 总览入口：[docs/stories/index.md](docs/stories/index.md)
 

@@ -7,7 +7,7 @@
   <span class="story-tag">#长程护栏</span>
   <div class="story-meta-links">
 
-关联正篇：[第八章](/chapters/08-paradigm-context-and-formal-gates) · [第七章](/chapters/07-model-differentiation)
+关联章节：[第八章](/chapters/08-paradigm-context-and-formal-gates) · [第七章](/chapters/07-model-differentiation)
 
   </div>
 </div>

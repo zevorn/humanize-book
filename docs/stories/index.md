@@ -1,6 +1,6 @@
-# 社区故事集｜Humanize 社群纪事
+# 社区故事｜Humanize 社群纪事
 
-这套故事集收录 2026 年 3 月至 12 月 Humanize 微信社群、代码仓库与公开分享中的 26 个真实工程切片，把深夜实验、架构争吵、踩坑翻车与刷榜瞬间改写为每篇约 3 分钟可读完的独立纪事，并与[技术正篇](/chapters/00-preface)双向呼应：这里定格当时的一线画面与直觉转折，正篇呈现背后的运行时机制、消融数据与架构边界。
+这套社区故事收录 2026 年 3 月至 12 月 Humanize 微信社群、代码仓库与公开分享中的 26 个真实工程切片，把深夜实验、架构争吵、踩坑翻车与刷榜瞬间改写为每篇约 3 分钟可读完的独立纪事，并与[正文](/chapters/00-preface)双向呼应：这里定格当时的一线画面与直觉转折，正文呈现背后的运行时机制、消融数据与架构边界。
 
 署名遵循统一脱敏原则：核心成员刘思皓（Sihao Liu）、朱力耕（Ligeng Zhu）、张子健（Zijian Zhang）、本书作者泽文（Chao Liu），以及公开分享嘉宾与开源项目作者保留实名；其余未公开署名的群聊参与者一律角色化匿名，删除全部微信昵称与公司前缀。
 
@@ -26,7 +26,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1)
 
 </div>
 </div>
@@ -47,7 +47,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -68,7 +68,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1)
 
 </div>
 </div>
@@ -89,7 +89,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1)
 
 </div>
 </div>
@@ -110,7 +110,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第一章｜Humanize 1](/chapters/01-humanize-1)
+关联章节：[第一章｜Humanize 1](/chapters/01-humanize-1)
 
 </div>
 </div>
@@ -139,7 +139,7 @@
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
 
 </div>
 </div>
@@ -160,7 +160,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
 
 </div>
 </div>
@@ -181,7 +181,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -202,7 +202,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
 
 </div>
 </div>
@@ -231,7 +231,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -252,7 +252,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第四章｜Flow 科学](/chapters/04-flow-science)
+关联章节：[第四章｜Flow 科学](/chapters/04-flow-science)
 
 </div>
 </div>
@@ -273,7 +273,7 @@ Codex CLI `0.128.0` 上线原生 `/goal` 刚引来欢呼，次周就有 Agent �
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
 
 </div>
 </div>
@@ -294,7 +294,7 @@ OpenClaw 喧嚣渐歇，群友拆开重甲才重新看见底下只留四个基�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime)
 
 </div>
 </div>
@@ -323,7 +323,7 @@ OpenClaw 喧嚣渐歇，群友拆开重甲才重新看见底下只留四个基�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第二章｜通往 2.0 的弯路与减法](/chapters/02-road-to-runtime) · [第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -344,7 +344,7 @@ OpenClaw 喧嚣渐歇，群友拆开重甲才重新看见底下只留四个基�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -365,7 +365,7 @@ Sol 审小船急着造星舰、Kimi 拿规格书拦下三座船坞；有人卸�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
+关联章节：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop)
 
 </div>
 </div>
@@ -386,7 +386,7 @@ Sol 审小船急着造星舰、Kimi 拿规格书拦下三座船坞；有人卸�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第四章｜Flow 科学](/chapters/04-flow-science)
+关联章节：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第四章｜Flow 科学](/chapters/04-flow-science)
 
 </div>
 </div>
@@ -407,7 +407,7 @@ Sol 审小船急着造星舰、Kimi 拿规格书拦下三座船坞；有人卸�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop) · [第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第五章｜把 Human 接回 Loop](/chapters/05-human-in-the-loop) · [第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>
@@ -436,7 +436,7 @@ OpenAI 缩减额度又降速催生年度黑色幽默，`Opus 5.5` 凭极速与�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime)
+关联章节：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime)
 
 </div>
 </div>
@@ -457,7 +457,7 @@ Lean 0.5 秒复现 Astra 审查 71 分钟才发现的缺陷并多挖 5 个 Bug�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>
@@ -478,7 +478,7 @@ Lean 0.5 秒复现 Astra 审查 71 分钟才发现的缺陷并多挖 5 个 Bug�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第四章｜Flow 科学](/chapters/04-flow-science)
+关联章节：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第四章｜Flow 科学](/chapters/04-flow-science)
 
 </div>
 </div>
@@ -499,7 +499,7 @@ Lean 0.5 秒复现 Astra 审查 71 分钟才发现的缺陷并多挖 5 个 Bug�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>
@@ -520,7 +520,7 @@ Lean 0.5 秒复现 Astra 审查 71 分钟才发现的缺陷并多挖 5 个 Bug�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第七章｜多模型分化与异构分工](/chapters/07-model-differentiation)
+关联章节：[第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第七章｜多模型分化与异构分工](/chapters/07-model-differentiation)
 
 </div>
 </div>
@@ -541,7 +541,7 @@ ChatGPT 四周年当天，`Gemini 4 Neon` 口碑翻盘、AGY 自动化封号红�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>
@@ -562,7 +562,7 @@ ChatGPT 四周年当天，`Gemini 4 Neon` 口碑翻盘、AGY 自动化封号红�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第六章｜Humanize NEXT](/chapters/06-humanize-next) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>
@@ -583,7 +583,7 @@ ChatGPT 四周年当天，`Gemini 4 Neon` 口碑翻盘、AGY 自动化封号红�
 </div>
 <div class="story-card-chapters">
 
-关联正篇：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
+关联章节：[第三章｜Humanize 2.0](/chapters/03-humanize-2-runtime) · [第八章｜范式、上下文与形式化门禁](/chapters/08-paradigm-context-and-formal-gates) · [第九章｜算力经济学与多 Agent 拓扑](/chapters/09-economics-infra-and-topologies)
 
 </div>
 </div>

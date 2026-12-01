@@ -1,4 +1,4 @@
-# 第六章｜Humanize NEXT：迈向大规模可扩展 Flow 基础设施
+# 第六章｜Humanize NEXT
 
 ## 当单机 Flow 被模型吸收之后：迈向 Agent Flow Infra
 

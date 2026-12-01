@@ -7,7 +7,7 @@
   <span class="story-tag">#红石电路反转</span>
   <div class="story-meta-links">
 
-关联正篇：[第七章](/chapters/07-model-differentiation) · [第四章](/chapters/04-flow-science)
+关联章节：[第七章](/chapters/07-model-differentiation) · [第四章](/chapters/04-flow-science)
 
   </div>
 </div>

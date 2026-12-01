@@ -7,7 +7,7 @@
   <span class="story-tag">#MFCP现场</span>
   <div class="story-meta-links">
 
-关联正篇：[第五章](/chapters/05-human-in-the-loop) · [第六章](/chapters/06-humanize-next) · [第九章](/chapters/09-economics-infra-and-topologies)
+关联章节：[第五章](/chapters/05-human-in-the-loop) · [第六章](/chapters/06-humanize-next) · [第九章](/chapters/09-economics-infra-and-topologies)
 
   </div>
 </div>

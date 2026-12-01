@@ -7,7 +7,7 @@
   <span class="story-tag">#模型大迁徙</span>
   <div class="story-meta-links">
 
-关联正篇：[第七章](/chapters/07-model-differentiation) · [第三章](/chapters/03-humanize-2-runtime)
+关联章节：[第七章](/chapters/07-model-differentiation) · [第三章](/chapters/03-humanize-2-runtime)
 
   </div>
 </div>
