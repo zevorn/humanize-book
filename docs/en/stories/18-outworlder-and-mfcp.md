@@ -1,0 +1,34 @@
+# 18 | Bringing the Human Back as a Node in the Flow: 141-Way 4D Kakeya and the Live MFCP Q&A
+
+<div class="story-meta">
+  <span>Date: October to November 2026</span>
+  <span class="story-tag">#HumanizeProver</span>
+  <span class="story-tag">#Outworlder</span>
+  <span class="story-tag">#MFCPLive</span>
+  <div class="story-meta-links">
+
+Related Chapters: [Chapter 5](/en/chapters/05-human-in-the-loop) · [Chapter 6](/en/chapters/06-humanize-next) · [Chapter 9](/en/chapters/09-economics-infra-and-topologies)
+
+  </div>
+</div>
+
+On the evening of November 13, 2026, the MFCP open-source talk *Humanize: Moving AI Agents from One-Shot Tasks to Complex Engineering Collaboration* was nearing its close. As the host, I watched speaker Zijian Zhang click to his final slide, showing a vision of "orchestrating a million agents to crack controlled nuclear fusion in 5 to 10 years" alongside `Ad Astra`. Minutes earlier, he had walked through the hard ledger behind `Humanize-Prover` cracking the 4D Kakeya conjecture (OpenAI problem 074): combining lemma AND decomposition, multi-model OR speculative racing, and real-time search over 3.5 million lemmas, a peak of **141 agents** produced **1.38 million lines of Lean proofs** in **40.6 hours**, roughly **94x faster** than a single `Opus 5.5` agent. With the room still buzzing over hundred-way concurrency, the Q&A opened, and online guest Kai Liu and I pulled the conversation straight back to the messiest realities of production engineering.
+
+I started with the Auto-Research question university students asked most often: how do you chain front-end literature review, the middle experimental loop, and back-end paper writing? Zijian Zhang answered candidly. ICLR alone had received around **60,000 submissions** that cycle, and the only segment of Auto-Research that was truly mature and reusable so far was the middle experimental loop (such as `HMA`, `Flame-Chase`, and the soon-to-be-open-sourced quantization recipe tool `humanfia/qda`). With a team of roughly a dozen people, they hadn't yet built standard flows for the front and back ends. Even at the end of 2026, raw academic prose straight from frontier models still sounded stiff, so drafts usually needed dedicated polishing and human editing.
+
+Next, the discussion turned to operating systems, compilers, and Kubernetes, complex systems that lack a single scalar metric. I was building `Machina` and `cosim-gpu`, while Kai Liu was maintaining a Kubernetes platform spanning controllers, databases, and multiple backend services, and both of us had hit the exact same snag: when you start with only a rough blueprint, a long-running agent inevitably starts freestyling, writing bizarre code that technically passes tests yet has an architecture too awkward to merge into main. I shared the rough workaround I had settled on for `Machina`: let an outer agent customize a Flame-Chase variant to generate several candidate skeletons in parallel, have the Human inspect each `git diff` to pick the cleanest architecture, and only then drop that winner into a deep loop to fill in implementation and tests.
+
+Hearing that, Zijian Zhang revealed a low-level change that hadn't even made it into that night's slides:
+
+> "About a month ago, we made a change at the core of Humanize to elevate the Human to the exact same tier as an agent. People used to think the Human belonged outside the system as an observer; now we added a component called `Outworlder` right inside the Flow, and it exists directly as a standard agent."
+> (Zijian Zhang, MFCP live session, November 13, 2026)
+
+With `Outworlder`, whenever a workflow hits an architectural choice, a design conflict, or a stage sign-off, you call `await human.run(...)` just like invoking any other agent. It packages `Markdown` comparisons, `Diff` patches, and test `Table` views into a Pydantic-schema form for the Human to decide. When running unattended under `hmz exec` or `/afk`, it shifts smoothly into an `away` state and falls back to safe field defaults so the pipeline never hangs in mid-air. To save Humans from digging through logs across a dozen concurrent sessions, he also introduced **`Ai-chan`**, the desktop operator then being refined, which starts locked to `Read only` permissions to monitor underlying progress and summarize conflicts, escalating to `Full access` only on demand.
+
+Kai Liu followed up with two sharp production questions. First, on migrating legacy systems: if a company already runs a deterministic Code Review controller that listens to events, queries databases, runs static rules, and invokes models, would moving into Humanize require gluing another service layer around it? Zijian Zhang's answer was crisp: **you do not split it into two systems at all. A Humanize Flow is just a standard async Python file.** You directly `import` MySQL, PostgreSQL, Redis, and internal approval SDKs, let deterministic rules wave through low-risk changes at zero token cost, and spin up heterogeneous dual agents only on high-risk paths. Second, on long-horizon drift: what if a single model wanders off mid-run to refactor an unrelated module? Zijian broke the answer into two layers. First, match tasks to model temperament rather than expecting a Flow to cure a naturally divergent model completely. Second, at the Flow layer, combine **`fixed_interrupt`** (for example, force-stopping a session every 30 minutes, clearing muddy context, and launching a fresh session with real code changes preserved in the workspace), **Progressive Goals**, and AND/OR decomposition to keep pulling the search radius back on track.
+
+The final exchange hit a universal developer grievance: why do so many Agent CLIs stay dead silent while rewriting dozens of files and altering schemas, only to pop up a confirmation dialog asking what to name a temporary variable? Zijian didn't try to claim credit for the framework and drew the boundary cleanly. Knowing when to ask and intuiting the blast radius of a change is a calibration problem for **model training**. What the **Harness and Flow layer** can do, through `Outworlder`, is lay down structured forms and offline fallbacks, planting human checkpoints right at the low-frequency, high-leverage deterministic gates: `gen-plan` sign-off, multi-branch `git diff` selection, and the final merge to main.
+
+---
+
+**Postscript**: That November 13, 2026 MFCP session served as a grounded late-autumn engineering sync for the community. From the uneven maturity across Auto-Research's three stages and folding deterministic controllers directly into async Python flows, to `Outworlder`, `Ai-chan`, and `fixed_interrupt`, the mechanisms unpacked that night are covered in [Chapter 5 | Bringing Human Back into the Loop](/en/chapters/05-human-in-the-loop), [Chapter 6 | Humanize NEXT](/en/chapters/06-humanize-next), and [Chapter 9 | Economics, Infra & Topologies](/en/chapters/09-economics-infra-and-topologies).
