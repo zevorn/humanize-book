@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="584" viewBox="0 0 1040 584" role="img" aria-labelledby="title desc">
+  <title id="title">Four-Tier Context Governance and Lean Spec Coding Dual Gates</title>
+  <desc id="desc">Left panel shows four-tier context hygiene: Tier 1 always-loaded AGENTS.md capped at 50 lines for global MUST/MUST NOT rules; Tier 2 conditional Skills triggered by task type; Tier 3 passive Wiki path:line pointers and self-describing --help flags; Tier 4 why-DB architectural records paired with per-stage disk checkpoint and /clear. Right panel shows Lean Spec Coding dual verification: Human-owned external behavioral specs and mid-layer contracts feed parallel Lean 4 / TLA+ formal invariant checks (0.5s vs 71m review) and real-hardware performance benchmarks.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#0b7080"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#4a7700"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="584" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="584" fill="url(#grid40)"/>
+
+  <!-- Mandatory Top 4px Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Header Grammar -->
+  <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 8.1 | CONTEXT HYGIENE &amp; FORMAL GATES</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Four-Tier Context Governance &amp; Lean Spec Coding Gates</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Eliminating auto-memory rot via the 50-line rule while pairing Lean 4 proofs with hardware benchmarks</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- ==================== LEFT PANEL: FOUR-TIER CONTEXT GOVERNANCE ==================== -->
+  <g>
+    <rect x="36" y="116" width="474" height="440" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="36" y="116" width="474" height="4" fill="#ec6fa3"/>
+    <rect x="52" y="132" width="242" height="24" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="173" y="148" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">PANEL A | CONTEXT SEPARATION</text>
+    <text x="52" y="175" class="sans" font-size="12" fill="#435058">Disable auto-memory (25 KB truncation trap); split by load frequency</text>
+
+    <!-- Tier 1 -->
+    <rect x="52" y="192" width="442" height="72" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.4"/>
+    <text x="66" y="214" class="mono" font-size="11" font-weight="700" fill="#4a7700">TIER 1 · ALWAYS LOADED (&lt;= 50 LINES AGENTS.md)</text>
+    <text x="66" y="235" class="sans" font-size="12" fill="#141a1f">Global task-invariant MUST / MUST NOT constraints only.</text>
+    <text x="66" y="253" class="sans" font-size="11" fill="#435058">Zero project prose; prevents attention dilution across turns.</text>
+
+    <!-- Tier 2 -->
+    <rect x="52" y="276" width="442" height="72" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="66" y="298" class="mono" font-size="11" font-weight="700" fill="#0b7080">TIER 2 · CONDITIONAL WORKFLOWS (EXPLICIT SKILLS)</text>
+    <text x="66" y="319" class="sans" font-size="12" fill="#141a1f">Domain playbooks &amp; verified lessons mounted only when triggered.</text>
+    <text x="66" y="337" class="sans" font-size="11" fill="#435058">Replaces uncontrolled auto-memory accumulation.</text>
+
+    <!-- Tier 3 -->
+    <rect x="52" y="360" width="442" height="72" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1.2"/>
+    <text x="66" y="382" class="mono" font-size="11" font-weight="700" fill="#5c43a8">TIER 3 · PASSIVE WIKI HINTS &amp; SELF-DESCRIBING --help</text>
+    <text x="66" y="403" class="sans" font-size="12" fill="#141a1f">Hooks return 1-line path:line pointers; agent reads only if needed.</text>
+    <text x="66" y="421" class="sans" font-size="11" fill="#435058">Rich CLI -h/--help boosts open-weight tool-call reliability.</text>
+
+    <!-- Tier 4 -->
+    <rect x="52" y="444" width="442" height="94" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+    <text x="66" y="466" class="mono" font-size="11" font-weight="700" fill="#80590c">TIER 4 · RATIONALE ARCHIVE (why-DB) &amp; STAGE /clear</text>
+    <text x="66" y="487" class="sans" font-size="12" fill="#141a1f">Store historical design rationale in why-DB / ADRs on disk.</text>
+    <text x="66" y="507" class="sans" font-size="11.5" font-weight="600" fill="#80590c">Cadence: Persist artifacts -&gt; /clear chat -&gt; Ask side Qs via /btw</text>
+    <text x="66" y="525" class="sans" font-size="11" fill="#435058">Eliminates "beta-amyloid" slop before it compounds.</text>
+  </g>
+
+  <!-- ==================== RIGHT PANEL: LEAN SPEC CODING DUAL GATE ==================== -->
+  <g>
+    <rect x="530" y="116" width="474" height="440" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="530" y="116" width="474" height="4" fill="#1fb3c7"/>
+    <rect x="546" y="132" width="246" height="24" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="669" y="148" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">PANEL B | LEAN SPEC CODING</text>
+    <text x="546" y="175" class="sans" font-size="12" fill="#435058">Retire white-box micro-specs; harden outer contracts &amp; dual verifiers</text>
+
+    <!-- Step 1: Human Contract Surface -->
+    <rect x="546" y="192" width="442" height="84" rx="2" fill="#f4f8f9" stroke="#141a1f" stroke-width="1.4"/>
+    <text x="562" y="214" class="mono" font-size="11" font-weight="700" fill="#141a1f">1. HUMAN-OWNED CONTRACT SURFACE</text>
+    <text x="562" y="235" class="sans" font-size="12" fill="#141a1f">App layer: Manual / Reference Coding (CLI flags &amp; user behavior)</text>
+    <text x="562" y="255" class="sans" font-size="12" fill="#0b7080" font-weight="600">Systems layer: Mid-layer data schemas, APIs &amp; module protocols</text>
+
+    <line x1="767" y1="276" x2="767" y2="298" stroke="#141a1f" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+
+    <!-- Step 2: Fast Prototype + Periodic Regularization -->
+    <rect x="546" y="302" width="442" height="54" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1.2"/>
+    <text x="767" y="325" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#141a1f">2. High-TPS Implementation + 10% Milestone Slop Cleanup</text>
+    <text x="767" y="344" text-anchor="middle" class="sans" font-size="11" fill="#435058">Models freely evolve internal module bodies within fixed contracts</text>
+
+    <line x1="652" y1="356" x2="652" y2="380" stroke="#0b7080" stroke-width="1.6" marker-end="url(#arr-cyan)"/>
+    <line x1="882" y1="356" x2="882" y2="380" stroke="#4a7700" stroke-width="1.6" marker-end="url(#arr-green)"/>
+
+    <!-- Dual Verifier Boxes -->
+    <rect x="546" y="384" width="214" height="92" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.4"/>
+    <text x="653" y="406" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">FORMAL KERNEL GATE</text>
+    <text x="653" y="426" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#141a1f">Lean 4 &amp; TLA+</text>
+    <text x="653" y="445" text-anchor="middle" class="sans" font-size="11" fill="#435058">Safety &amp; liveness invariants</text>
+    <text x="653" y="463" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">0.5s vs 71m (+5 bugs)</text>
+
+    <rect x="774" y="384" width="214" height="92" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.4"/>
+    <text x="881" y="406" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">EMPIRICAL BENCHMARK</text>
+    <text x="881" y="426" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#141a1f">Real Hardware &amp; Tests</text>
+    <text x="881" y="445" text-anchor="middle" class="sans" font-size="11" fill="#435058">Latency, TPS &amp; edge suites</text>
+    <text x="881" y="463" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#4a7700">Zero-hallucination metric</text>
+
+    <line x1="652" y1="476" x2="652" y2="494" stroke="#141a1f" stroke-width="1.5"/>
+    <line x1="882" y1="476" x2="882" y2="494" stroke="#141a1f" stroke-width="1.5"/>
+
+    <!-- Bottom Convergence -->
+    <rect x="546" y="494" width="442" height="44" rx="2" fill="#141a1f"/>
+    <text x="767" y="514" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#76b900">PROOF FACTORY · PROVING AS A SERVICE</text>
+    <text x="767" y="530" text-anchor="middle" class="sans" font-size="11.5" fill="#e8f0f2">Continuous CI verification without human-written Lean boilerplate</text>
+  </g>
+</svg>

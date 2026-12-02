@@ -37,7 +37,7 @@
 
 | Version | Date | Highlights |
 | --- | --- | --- |
-| **`v2.0.0`** | 2026-12-01 | Rebuilt as a bilingual Chinese/English VitePress electronic book with automated GitHub Pages deployment aligned with [humanfia.ai/humanize](https://humanfia.ai/humanize/); expanded to Preface + 9 chapters + 2 appendices, 26 community stories, 20 standalone English SVG diagrams, and primary source archives 08 to 10. |
+| **`v2.0.0`** | 2026-12-01 | Rebuilt as a bilingual Chinese/English VitePress electronic book with automated GitHub Pages deployment aligned with [humanfia.ai/humanize](https://humanfia.ai/humanize/); expanded to Preface + 3 parts / 9 chapters + 2 appendices, 26 community stories, 23 standalone English SVG diagrams, and primary source archives 08 to 10. |
 | **`v1.0.0`** | 2026-08-05 to 09-09 | Initial single-file `README.md` release (Preface + 4 chapters + Appendix A) documenting Humanize 1.0, `h2-dev`, `oh-my-humanize`, Coach Mode, and Monitor Loop from January to early August 2026. |
 
 ## Local Preview

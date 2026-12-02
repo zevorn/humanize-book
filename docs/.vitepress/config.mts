@@ -109,14 +109,27 @@ export default withMermaid(
           sidebar: {
             '/chapters/': [
               {
+                items: [{ text: '写在前面', link: '/chapters/00-preface' }],
+              },
+              {
+                text: '第一篇｜从单回路到统一运行时',
                 items: [
-                  { text: '写在前面', link: '/chapters/00-preface' },
                   { text: 'Humanize 1 与双范式', link: '/chapters/01-humanize-1' },
                   { text: '通往 2.0 的减法', link: '/chapters/02-road-to-runtime' },
                   { text: 'Humanize 2.0 运行时', link: '/chapters/03-humanize-2-runtime' },
+                ],
+              },
+              {
+                text: '第二篇｜Flow 科学、人机与基建',
+                items: [
                   { text: 'Flow 科学', link: '/chapters/04-flow-science' },
                   { text: '把 Human 接回 Loop', link: '/chapters/05-human-in-the-loop' },
                   { text: 'Humanize NEXT', link: '/chapters/06-humanize-next' },
+                ],
+              },
+              {
+                text: '第三篇｜异构分工、门控与拓扑',
+                items: [
                   { text: '多模型分化与分工', link: '/chapters/07-model-differentiation' },
                   { text: '范式、上下文与形式化', link: '/chapters/08-paradigm-context-and-formal-gates' },
                   { text: '算力、基建与多 Agent 拓扑', link: '/chapters/09-economics-infra-and-topologies' },
@@ -254,14 +267,27 @@ export default withMermaid(
           sidebar: {
             '/en/chapters/': [
               {
+                items: [{ text: 'Preface', link: '/en/chapters/00-preface' }],
+              },
+              {
+                text: 'Part I | Loops to Runtime',
                 items: [
-                  { text: 'Preface', link: '/en/chapters/00-preface' },
                   { text: 'Humanize 1 & Dual Paradigms', link: '/en/chapters/01-humanize-1' },
                   { text: 'Subtraction Toward 2.0', link: '/en/chapters/02-road-to-runtime' },
                   { text: 'Humanize 2.0 Runtime', link: '/en/chapters/03-humanize-2-runtime' },
+                ],
+              },
+              {
+                text: 'Part II | Flow Science & Infra',
+                items: [
                   { text: 'Flow Science', link: '/en/chapters/04-flow-science' },
                   { text: 'Bringing Human Back into the Loop', link: '/en/chapters/05-human-in-the-loop' },
                   { text: 'Humanize NEXT', link: '/en/chapters/06-humanize-next' },
+                ],
+              },
+              {
+                text: 'Part III | Roles, Gates & Topologies',
+                items: [
                   { text: 'Model Differentiation & Roles', link: '/en/chapters/07-model-differentiation' },
                   { text: 'Paradigms, Context & Formal Gates', link: '/en/chapters/08-paradigm-context-and-formal-gates' },
                   { text: 'Economics, Infra & Topologies', link: '/en/chapters/09-economics-infra-and-topologies' },

@@ -29,7 +29,7 @@
 
   <!-- Standard Header Grammar -->
   <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
-  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.2 | LONG-HORIZON THINKING BUDGET DECAY</text>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.3 | LONG-HORIZON THINKING BUDGET DECAY</text>
   <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Thinking Budget Decay &amp; Context Reset Recovery</text>
   <text x="36" y="86" class="sans" font-size="13" fill="#435058">Mean output tokens per turn in 30m sliding windows (normalized to 0-2h baseline = 100%)</text>
   <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>

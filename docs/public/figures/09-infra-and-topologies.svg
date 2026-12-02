@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="596" viewBox="0 0 1040 596" role="img" aria-labelledby="title desc">
+  <title id="title">Compute Cost Inversion, Bottleneck Migration, and Three Multi-Agent Topologies</title>
+  <desc id="desc">Top band illustrates sandbox-to-token cost inversion (1:1 on general coding up to 100:1 on RTL synthesis and C++/Rust builds, mitigated by 97.3%-99% KV cache hit rates) and the three-stage bottleneck shift from Token Supply to Local I/O/CI Queues (solved by CoW and Service Layer) to Human Attention (solved by Humanize Desktop 0.3.0). Bottom band compares three unconverged multi-agent topologies: Orchestrator-less Git-Native Gating, Adventurer's Guild Task Board with Role Permissions, and Deterministic Top-Level Python @flow with Shallow Subagents.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+    <marker id="arr-ink" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#141a1f"/>
+    </marker>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="596" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="596" fill="url(#grid40)"/>
+
+  <!-- Mandatory Top 4px Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Header Grammar -->
+  <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 9.1 | ECONOMICS, INFRA &amp; TOPOLOGIES</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Sandbox Cost Inversion, Bottleneck Shifts &amp; Active Topologies</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Cheaper tokens expose 100:1 compute costs and human attention limits while coordination stays pluralistic</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- ==================== TOP BAND: COST INVERSION & BOTTLENECK MIGRATION ==================== -->
+  <g>
+    <rect x="36" y="116" width="968" height="156" rx="2" fill="#ffffff" stroke="#c7d3d7" stroke-width="1.2"/>
+    <rect x="36" y="116" width="968" height="4" fill="#d9a440"/>
+
+    <!-- Left Cost Ledger Box -->
+    <rect x="52" y="134" width="268" height="122" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1.2"/>
+    <text x="66" y="156" class="mono" font-size="10.5" font-weight="700" fill="#80590c">COMPUTE-TO-TOKEN RATIO</text>
+    <text x="66" y="186" class="mono" font-size="22" font-weight="700" fill="#141a1f">1:1 -&gt; 100:1</text>
+    <text x="66" y="208" class="sans" font-size="11.5" fill="#435058">RTL synthesis &amp; C++/Rust builds</text>
+    <text x="66" y="226" class="sans" font-size="11.5" fill="#435058">dwarf API spend; persistent KV</text>
+    <text x="66" y="244" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">Cache hit rate: 97.3% - 99.0%</text>
+
+    <!-- Right 3-Stage Bottleneck Shift -->
+    <text x="342" y="148" class="mono" font-size="10.5" font-weight="700" fill="#435058">THREE-PHASE SYSTEM BOTTLENECK MIGRATION &amp; hmz RESPONSE</text>
+
+    <rect x="342" y="160" width="194" height="96" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="354" y="180" class="mono" font-size="10" font-weight="700" fill="#5d6a72">PHASE 1 · EARLY 2026</text>
+    <text x="354" y="200" class="sans" font-size="13" font-weight="700" fill="#141a1f">Token &amp; TPS Supply</text>
+    <text x="354" y="220" class="sans" font-size="11" fill="#435058">Solved by 200-400 TPS</text>
+    <text x="354" y="238" class="sans" font-size="11" fill="#435058">models &amp; Virtual Nous</text>
+
+    <line x1="536" y1="208" x2="558" y2="208" stroke="#141a1f" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+
+    <rect x="562" y="160" width="202" height="96" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1.2"/>
+    <text x="574" y="180" class="mono" font-size="10" font-weight="700" fill="#0b7080">PHASE 2 · AUTUMN 2026</text>
+    <text x="574" y="200" class="sans" font-size="13" font-weight="700" fill="#141a1f">Disk I/O &amp; CI Queues</text>
+    <text x="574" y="220" class="sans" font-size="11" fill="#435058">Solved by CoW worktrees</text>
+    <text x="574" y="238" class="sans" font-size="11" fill="#0b7080" font-weight="600">&amp; shared Service Layer</text>
+
+    <line x1="764" y1="208" x2="786" y2="208" stroke="#141a1f" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+
+    <rect x="790" y="160" width="198" height="96" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1.3"/>
+    <text x="802" y="180" class="mono" font-size="10" font-weight="700" fill="#b83a72">PHASE 3 · SCALE CEILING</text>
+    <text x="802" y="200" class="sans" font-size="13" font-weight="700" fill="#141a1f">Human Attention</text>
+    <text x="802" y="220" class="sans" font-size="11" fill="#435058">Vibe/Auto split, Ai-chan</text>
+    <text x="802" y="238" class="sans" font-size="11" fill="#b83a72" font-weight="600">&amp; Desktop 0.3.0 GUI</text>
+  </g>
+
+  <!-- ==================== BOTTOM BAND: THREE CONSTRAINED TOPOLOGIES ==================== -->
+  <g>
+    <rect x="36" y="288" width="968" height="282" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+    <rect x="36" y="288" width="968" height="4" fill="#76b900"/>
+    <text x="52" y="316" class="mono" font-size="11" font-weight="700" fill="#141a1f">REPLACING NOISY BARE MESSAGE BOARDS: THREE COEXISTING TOPOLOGIES</text>
+    <rect x="712" y="299" width="276" height="22" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+    <text x="850" y="314" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#b83a72">BARE SLACK SWARM: 175K MSGS NOISE</text>
+
+    <!-- Path 1 -->
+    <rect x="52" y="332" width="300" height="168" rx="2" fill="#f4f8f9" stroke="#1fb3c7" stroke-width="1.3"/>
+    <rect x="52" y="332" width="300" height="4" fill="#1fb3c7"/>
+    <text x="66" y="356" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">PATH 01 · GIT-NATIVE GATING</text>
+    <text x="66" y="378" class="sans" font-size="13.5" font-weight="700" fill="#141a1f">Orchestrator-Less Issue DAG</text>
+    <text x="66" y="402" class="sans" font-size="11.5" fill="#435058">- GitHub Issues declare blocks / blocked-by</text>
+    <text x="66" y="422" class="sans" font-size="11.5" fill="#435058">- PR merge script wakes downstream tasks</text>
+    <text x="66" y="442" class="sans" font-size="11.5" fill="#435058">- Requires &lt;=1,000-line PRs &amp; strict CI/CD</text>
+    <text x="66" y="476" class="mono" font-size="10" font-weight="700" fill="#0b7080">"Git was the original Human Harness"</text>
+
+    <!-- Path 2 -->
+    <rect x="370" y="332" width="300" height="168" rx="2" fill="#f4f8f9" stroke="#8b72d6" stroke-width="1.3"/>
+    <rect x="370" y="332" width="300" height="4" fill="#8b72d6"/>
+    <text x="384" y="356" class="mono" font-size="10.5" font-weight="700" fill="#5c43a8">PATH 02 · TASK BOARD &amp; ROLES</text>
+    <text x="384" y="378" class="sans" font-size="13.5" font-weight="700" fill="#141a1f">"Adventurer's Guild" &amp; Heads</text>
+    <text x="384" y="402" class="sans" font-size="11.5" fill="#435058">- Shared board with tiered tool permissions</text>
+    <text x="384" y="422" class="sans" font-size="11.5" fill="#435058">- 10 Opus sessions as human attention heads</text>
+    <text x="384" y="442" class="sans" font-size="11.5" fill="#435058">- Dedicated reader &amp; cleanup subagents</text>
+    <text x="384" y="476" class="mono" font-size="10" font-weight="700" fill="#5c43a8">Event-driven wakeups without chatter</text>
+
+    <!-- Path 3 -->
+    <rect x="688" y="332" width="300" height="168" rx="2" fill="#f4f8f9" stroke="#76b900" stroke-width="1.5"/>
+    <rect x="688" y="332" width="300" height="4" fill="#76b900"/>
+    <text x="702" y="356" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">PATH 03 · HUMANIZE MAINLINE</text>
+    <text x="702" y="378" class="sans" font-size="13.5" font-weight="700" fill="#141a1f">Top-Level @flow + Shallow Inner</text>
+    <text x="702" y="402" class="sans" font-size="11.5" fill="#435058">- Deterministic Python @flow owns budgets</text>
+    <text x="702" y="422" class="sans" font-size="11.5" fill="#435058">- Fence, Service cache &amp; Outworlder gates</text>
+    <text x="702" y="442" class="sans" font-size="11.5" fill="#435058">- RPG-routed specialist inner subagents</text>
+    <text x="702" y="476" class="mono" font-size="10" font-weight="700" fill="#4a7700">Survives longer than prompt rules (SFT/OPD)</text>
+
+    <!-- Bottom Mission Strip -->
+    <rect x="52" y="512" width="936" height="44" rx="2" fill="#141a1f"/>
+    <text x="520" y="539" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">"If topologies had converged, hmz would have no reason to exist." · Programmable testbed for next-gen rollouts</text>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="568" viewBox="0 0 1040 568" role="img" aria-labelledby="title desc">
+  <title id="title">RPG-Style Heterogeneous Model Role Assignment and Runtime Guardrails</title>
+  <desc id="desc">Four-quadrant role assignment matrix for late-2026 frontier models under Humanize 2.0: Interactive Planning and Focused Review (Gemini 4 Neon/Carbon, Claude Fable 5.2), Primary Scaffolding and Lead Coordinator (Claude Opus 5.5 at 83-400 TPS), Unconstrained Deep Optimization and Final Audit (GPT-6.2 Astra and Codex Subagent), and High-Concurrency Execution and Hot Standby (DeepSeek V4.1 Flash, Kimi K3, GLM-5.3), backed by Bare Pi fair evaluation, OS Fence sandboxing, and Virtual Nous failover.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <pattern id="grid40" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(20,26,31,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Cool Paper Canvas + 40px Construction Grid -->
+  <rect x="0" y="0" width="1040" height="568" fill="#f4f8f9"/>
+  <rect x="0" y="0" width="1040" height="568" fill="url(#grid40)"/>
+
+  <!-- Mandatory Top 4px Signature Brand Bar -->
+  <rect x="0" y="0" width="520" height="4" fill="#76b900"/>
+  <rect x="520" y="0" width="520" height="4" fill="#1fb3c7"/>
+
+  <!-- Standard Header Grammar -->
+  <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 7.1 | HETEROGENEOUS MODEL ROUTING</text>
+  <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">RPG-Style Model Role Assignment Under Hard Guardrails</text>
+  <text x="36" y="86" class="sans" font-size="13" fill="#435058">Divergent speed, cost, and coding temperaments turn model selection into role-specialized Nous routing</text>
+  <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>
+
+  <!-- ==================== QUADRANT 1: OUTER PLANNING & FOCUSED REVIEW ==================== -->
+  <g>
+    <rect x="36" y="116" width="474" height="154" rx="2" fill="#ffffff" stroke="#1fb3c7" stroke-width="1.4"/>
+    <rect x="36" y="116" width="474" height="4" fill="#1fb3c7"/>
+    <rect x="52" y="132" width="168" height="22" rx="2" fill="#dff4f7" stroke="#1fb3c7" stroke-width="1"/>
+    <text x="136" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0b7080">ROLE 01 | PLAN &amp; REVIEW</text>
+    <text x="232" y="148" class="sans" font-size="14" font-weight="700" fill="#141a1f">Gemini 4 Neon / Carbon · Fable 5.2</text>
+
+    <text x="52" y="176" class="sans" font-size="12" fill="#141a1f">Strengths: Focused architecture critique, lossless 22-&gt;75 TPS engine tuning,</text>
+    <text x="52" y="195" class="sans" font-size="12" fill="#141a1f">1.5-2.5x training lift via Carbon+Neon mutual review, visual prototypes.</text>
+    <rect x="52" y="212" width="442" height="42" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="64" y="229" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">BOUNDARY:</text>
+    <text x="138" y="229" class="sans" font-size="11.5" fill="#435058">AGY subscription forbids headless high-rate -p loops;</text>
+    <text x="64" y="246" class="sans" font-size="11.5" fill="#435058">Fable 5.2 burns ~5x Opus 5.5, reserved for high-leverage coordination.</text>
+  </g>
+
+  <!-- ==================== QUADRANT 2: PRIMARY SCAFFOLD & LEAD COORDINATOR ==================== -->
+  <g>
+    <rect x="530" y="116" width="474" height="154" rx="2" fill="#ffffff" stroke="#76b900" stroke-width="1.4"/>
+    <rect x="530" y="116" width="474" height="4" fill="#76b900"/>
+    <rect x="546" y="132" width="176" height="22" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+    <text x="634" y="147" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#4a7700">ROLE 02 | LEAD ENGINEER</text>
+    <text x="734" y="148" class="sans" font-size="14" font-weight="700" fill="#141a1f">Claude Opus 5.5 (1M Context)</text>
+
+    <text x="546" y="176" class="sans" font-size="12" fill="#141a1f">Strengths: 83-120 TPS (/fast 200-400 TPS), ~$0.3/1M tokens, #1 on Multi</text>
+    <text x="546" y="195" class="sans" font-size="12" fill="#141a1f">Agent Coordination Bench (0.534), fast greenfield scaffolding &amp; synthesis.</text>
+    <rect x="546" y="212" width="442" height="42" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="558" y="229" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">BOUNDARY:</text>
+    <text x="632" y="229" class="sans" font-size="11.5" fill="#435058">Over-initiative deletes/pushes without OS Fence; assembly</text>
+    <text x="558" y="246" class="sans" font-size="11.5" fill="#435058">trips frontier_llm; monitor CLAUDE.md language drift as reset canary.</text>
+  </g>
+
+  <!-- ==================== QUADRANT 3: DEEP OPTIMIZER & FINAL AUDITOR ==================== -->
+  <g>
+    <rect x="36" y="286" width="474" height="154" rx="2" fill="#ffffff" stroke="#d9a440" stroke-width="1.4"/>
+    <rect x="36" y="286" width="474" height="4" fill="#d9a440"/>
+    <rect x="52" y="302" width="176" height="22" rx="2" fill="#faf0d7" stroke="#d9a440" stroke-width="1"/>
+    <text x="140" y="317" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#80590c">ROLE 03 | DEEP GRINDER</text>
+    <text x="240" y="318" class="sans" font-size="14" font-weight="700" fill="#141a1f">GPT-6.2 Astra · GPT-6 Series</text>
+
+    <text x="52" y="346" class="sans" font-size="12" fill="#141a1f">Strengths: Uncompromising final audit, deep formal &amp; discrete optimization</text>
+    <text x="52" y="365" class="sans" font-size="12" fill="#141a1f">(sole Human SOTA on Redstone circuits), Vivado CUA, strict test discipline.</text>
+    <rect x="52" y="382" width="442" height="42" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="64" y="399" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">BOUNDARY:</text>
+    <text x="138" y="399" class="sans" font-size="11.5" fill="#435058">Hash/schema defensive bloat &amp; cryptic prose; isolate as</text>
+    <text x="64" y="416" class="sans" font-size="11.5" fill="#435058">background subagent and summarize via outer Claude ("priest model").</text>
+  </g>
+
+  <!-- ==================== QUADRANT 4: HIGH-TPS FLEET & HOT STANDBY ==================== -->
+  <g>
+    <rect x="530" y="286" width="474" height="154" rx="2" fill="#ffffff" stroke="#8b72d6" stroke-width="1.4"/>
+    <rect x="530" y="286" width="474" height="4" fill="#8b72d6"/>
+    <rect x="546" y="302" width="184" height="22" rx="2" fill="#ede8fb" stroke="#8b72d6" stroke-width="1"/>
+    <text x="638" y="317" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#5c43a8">ROLE 04 | PARALLEL FLEET</text>
+    <text x="742" y="318" class="sans" font-size="14" font-weight="700" fill="#141a1f">DeepSeek V4.1 Flash · K3 · GLM-5.3</text>
+
+    <text x="546" y="346" class="sans" font-size="12" fill="#141a1f">Strengths: 200-300 tok/s speed, ~$450/1B tokens, 2,000-lane headless scale,</text>
+    <text x="546" y="365" class="sans" font-size="12" fill="#141a1f">Kimi K3 clean long-horizon code, GLM-5.3 reverse-eng &amp; outage standby.</text>
+    <rect x="546" y="382" width="442" height="42" rx="2" fill="#f4f8f9" stroke="#c7d3d7" stroke-width="1"/>
+    <text x="558" y="399" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">BOUNDARY:</text>
+    <text x="632" y="399" class="sans" font-size="11.5" fill="#435058">Flash returns drop past 30 lanes on coupled code; pair</text>
+    <text x="558" y="416" class="sans" font-size="11.5" fill="#435058">with frontier prewalk architecture + frontier acceptance ("brain/hands").</text>
+  </g>
+
+  <!-- ==================== BOTTOM BAR: EVALUATION & RUNTIME DISCIPLINE ==================== -->
+  <rect x="36" y="458" width="968" height="84" rx="2" fill="#ffffff" stroke="#141a1f" stroke-width="1.5"/>
+  <rect x="36" y="458" width="156" height="84" fill="#141a1f"/>
+  <text x="114" y="496" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#76b900">ROUTING</text>
+  <text x="114" y="514" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">3 Hard Rules</text>
+
+  <rect x="206" y="472" width="252" height="56" rx="2" fill="#e8f0f2" stroke="#c7d3d7" stroke-width="1"/>
+  <text x="218" y="491" class="mono" font-size="10.5" font-weight="700" fill="#0b7080">1. FIXED HARNESS BENCHMARK</text>
+  <text x="218" y="511" class="sans" font-size="11.5" fill="#435058">Pin Bare Pi to compare base weights</text>
+
+  <rect x="470" y="472" width="252" height="56" rx="2" fill="#fce6f0" stroke="#ec6fa3" stroke-width="1"/>
+  <text x="482" y="491" class="mono" font-size="10.5" font-weight="700" fill="#b83a72">2. KERNEL FENCE &amp; BUDGETS</text>
+  <text x="482" y="511" class="sans" font-size="11.5" fill="#435058">Never trust prompt-only stop rules</text>
+
+  <rect x="734" y="472" width="256" height="56" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1"/>
+  <text x="746" y="491" class="mono" font-size="10.5" font-weight="700" fill="#4a7700">3. VIRTUAL NOUS FAILOVER</text>
+  <text x="746" y="511" class="sans" font-size="11.5" fill="#435058">Absorb 429s &amp; swaps outside Flow</text>
+</svg>

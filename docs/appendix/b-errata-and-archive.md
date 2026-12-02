@@ -30,13 +30,14 @@ flowchart LR
 | --- | --- | --- | --- |
 | **5 月 `h2-dev` HTML PoC**（[`PolyArch/humanize`](https://github.com/PolyArch/humanize/commit/3fccb60c11332fb322a295db0583432416c7cf07)） | 2026-05-17（北京时间）推入过渡分支 `h2-dev`，包版本 `0.1.0`。 | TypeScript MCP Hub、HTML Workflow Runtime、13 种节点、不可变 Artifact 与可变 Board、本地 Dashboard；仅接通 `codex` 与 `claude` 两个后端，未接入 `acpx` 或 Oh My Pi。 | 首次将 Flow 从硬编码脚本抽离为可校验、可观测的独立对象；6 月 16 日复盘放弃用 HTML 充当流程语言。 |
 | **6 月 `oh-my-humanize`**（[`humanfia/oh-my-humanize`](https://github.com/humanfia/oh-my-humanize)） | 2026-06-01 从 `can1357/oh-my-pi` 分叉建立 `PolyArch/oh-my-humanize`；06-19 通过 [`04e0229`](https://github.com/PolyArch/oh-my-humanize/commit/04e0229d474b7258f8bf36efd0d86f6036857456) 迁至 `humanfia`；**2026-10-05 归档**。 | 群聊早期称作 “Humanize 3 / agent mutable workflows”。06-12 提交可变运行时，06-13 至 06-14（[`eb78a8e`](https://github.com/PolyArch/oh-my-humanize/commit/eb78a8eacc905434dd340f01a0f1ea8fa5d90276)、[`aaf4642`](https://github.com/humanfia/oh-my-humanize/commit/aaf46428db15a2cfe2b18f9eae9a61827f47d1c1)）将生产语义收紧为不可变冻结与“停止 → 检查点 → 审批 → 重新冻结 → 重启”；06-15 短暂内置 9 个工作流目录，06-17 至 06-18 因暴露缺陷撤回未验证项（[`21e56a0`](https://github.com/humanfia/oh-my-humanize/commit/21e56a0892beeffdab258157860ec9d94f25e378)）。 | 验证了工作流生命周期管理、检查点、冻结与审批门槛，也暴露了在单一终端 Agent 上维护重型分叉的负担；最终随 `humanize-plugin` 一同归档并由 `humanfia/humanize` 取代。 |
-| **7 月起的正式 Humanize 2.0**（[`humanfia/humanize`](https://github.com/humanfia/humanize)） | 2026-07-24 建仓（Apache-2.0），08-12 建 [`humanfia/flowverse`](https://github.com/humanfia/flowverse)；正式发布 `v0.1.0`（10-10）、`v0.2.0`（10-17）、`v0.3.0`（11-22）。 | 放弃自造 DSL 与重造底层工具调用循环，改为用原生异步 Python 编排并黑箱调度 13 款原生 CLI；运行时本体不捆绑 Flow，所有工作流通过 Flowverse 按精确 `commit` 安装；`v0.3.0` 引入 `Outworlder`、`Ai-chan` 与桌面端。 | 真正形成长期可维护的统一 Agent Flow 运行时与 Flow 科学实验台；将 `PolyArch/humanize` 的 118 个胶水文件收拢为 `humanize1-flow` 的 7 个文件。 |
+| **7 月起的正式 Humanize 2.0**（[`humanfia/humanize`](https://github.com/humanfia/humanize)） | 2026-07-24 建仓（Apache-2.0），08-12 建 [`humanfia/flowverse`](https://github.com/humanfia/flowverse)；正式发布 `v0.1.0`（10-10）、`v0.2.0`（10-17）、`v0.3.0`（11-22）。 | 放弃自造 DSL 与重造底层工具调用循环，改为用原生异步 Python 编排并黑箱调度 13 款原生 CLI（及 `codex app server`）；运行时本体不捆绑 Flow，所有工作流通过 Flowverse 按精确 `commit` 安装；11 月中旬起拆出独立共享构建与缓存的 `Service` 层，`v0.3.0` 引入 `Outworlder`、`Ai-chan` 与桌面端。 | 真正形成长期可维护的统一 Agent Flow 运行时与 Flow 科学实验台；将 `PolyArch/humanize` 的 118 个胶水文件收拢为 `humanize1-flow` 的 7 个文件。 |
 
 ### 1.3 其他日期与可见性边界
 
 - **`humanfia/flowjanus`**：2026 年 7 月 25 日群聊曾将其称为最小化 H2 抽象层，当前公开 GitHub 无法访问该仓库，不列入正式版本演进史。
 - **7 月底至 8 月初相对日期**：原始群聊 OCR 自 2026 年 7 月 29 日起仅记录“星期三”“昨天”等相对时间标签；全书涉及该窗口的内容均写作“7 月底至 8 月初”，不擅自推断精确日历日。
 - **GLM-5.2 发布日差**：智谱官方公告发布于 2026 年 6 月 16 日，群聊标作 6 月 13 至 14 日的位置已出现试用讨论，按提前流传或灰度体验记录。
+- **`humanfia/humanize` 子命令与 Issue 边界**：`hmz nous` 子命令尚未进入 `v0.3.0` 发布版，需使用 `main` 分支更新构建；10 月 17 日提交的 `#465` 为请求让后台长任务活过会话的需求与问题反馈，实际修复为 10 月 18 日合入的 `#477`（随 10 月 20 日 `v0.2.1` 发布）；10 月 20 日提交的 `#482`（`builtin.flame_chase` 接力停止缺陷）于当日按 `not planned` 关闭，未合入修复。
 
 ## 二、术语与名称勘误表
 
@@ -73,7 +74,7 @@ flowchart LR
 
 - **核心关键成员实名**：全书涉及项目核心发起人、架构设计与本书作者时，统一使用中英文真实姓名，包括**刘思皓（Sihao Liu）**、**朱力耕（Ligeng Zhu）**、**张子健（Zijian Zhang）**与**泽文（Chao Liu）**。
 - **公开署名贡献者实名**：引用公开论文、开源仓库、技术博客或公开分享时，按公开署名如实呈现（如韩松 Song Han、Tony Nowatzki、刘恺、Nicholas Carlini、Geoffrey Huntley、Jesse Vincent、Mario Zechner、Boris Cherny 及各篇 arXiv 论文公开作者）。
-- **普通群聊成员匿名角色化**：[《社区故事》](/stories/)收录的 26 篇纪事全部取材自脱敏语料，对未在外部公开署名的群友统一采用角色化表述（如“一位系统开发者”“做算子优化的群友”“常驻夜班的社区成员”），彻底移除微信昵称、公司前缀与个人截图定位信息。
+- **普通群聊成员匿名角色化**：[《社区故事》](/stories/)收录的 26 篇纪事全部取材自脱敏语料，对未在外部公开署名的群友统一采用角色化表述（如“一位系统开发者”“做算子优化的群友”“跨时区的社区成员”），彻底移除微信昵称、公司前缀与个人截图定位信息。
 
 ## 四、研究底稿档案导航
 
@@ -85,13 +86,13 @@ flowchart LR
 | --- | --- | --- |
 | `materials/README.md` | 编纂材料总说明与推荐核查顺序。 | [GitHub 查看](https://github.com/zevorn/humanize-book/blob/main/materials/README.md) |
 | `materials/timeline/` | 按日期与阶段整理的关键节点导览，只做时间导航、不补造因果。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/timeline) |
-| `materials/research/` | 11 份一手资料核查与审计稿（`00` 至 `09`、`99`），逐项对照官方公告、仓库提交与脱敏语料。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/research) |
+| `materials/research/` | 12 份一手资料核查与审计稿（`00` 至 `10`、`99`），逐项对照官方公告、仓库提交与脱敏语料。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/research) |
 | `materials/references/` | 按早期四章结构拆分的短参考资料卡，提炼日期、链接与核验边界。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/references) |
 | `materials/indexes/` | 主题与原文行号索引、229 次群聊引用链接（153 个去重 URL）核查表。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/indexes) |
 | `materials/sources/` | 脱敏高召回时间序语料（22,577 行）与早期历史草稿归档，供回溯原始语境。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/sources) |
 | `materials/figures/` | 早期章节 SVG/PNG 图表源文件归档（当前站点图表统一托管于 `docs/public/figures/`）。 | [目录总览](https://github.com/zevorn/humanize-book/tree/main/materials/figures) |
 
-### 4.2 一手资料核查稿全集（00 至 09、99）
+### 4.2 一手资料核查稿全集（00 至 10、99）
 
 | 编号 | 仓库文件 | 覆盖主题与核心核验内容 |
 | --- | --- | --- |
@@ -105,6 +106,7 @@ flowchart LR
 | `07` | [`materials/research/07_社区公告与外部实践_一手资料核查.md`](https://github.com/zevorn/humanize-book/blob/main/materials/research/07_社区公告与外部实践_一手资料核查.md) | 2026-06-20 群公告链接勘误、`ai-usage` 归一化字段、`Multi-Agent Wiki` 模式映射、H1/H2 内部 Slides 核验与知乎/公众号文章状态记录。 |
 | `08` | [`materials/research/08_Humanize2_Runtime与FlowScience_一手资料核查.md`](https://github.com/zevorn/humanize-book/blob/main/materials/research/08_Humanize2_Runtime与FlowScience_一手资料核查.md) | 2026 年 7 月底至 12 月 1 日 `humanfia/humanize`、`flowverse`、核心概念词表、四大领域公开成绩、Flow 科学五大实证数据与核心人物署名核验。 |
 | `09` | [`materials/research/09_HumanizeNEXT与Prover_一手资料核查.md`](https://github.com/zevorn/humanize-book/blob/main/materials/research/09_HumanizeNEXT与Prover_一手资料核查.md) | `Exomyth`、`CogAnchor`、`Fence` 沙箱、`Humanize-Prover` 四维挂谷猜想实测数据与 2026-11-13 MFCP 分享现场问答记录。 |
+| `10` | [`materials/research/10_九月至十二月社群实录_一手资料核查.md`](https://github.com/zevorn/humanize-book/blob/main/materials/research/10_九月至十二月社群实录_一手资料核查.md) | 2026 年 9 月至 12 月 1 日多模型分化实测、`Manual Coding` 与 50 行上下文纪律、Lean 4 形式化门禁、沙箱算力倒挂、`Service` 层与三类协作拓扑脱敏核查。 |
 | `99` | [`materials/research/99_参考资料整理审计_一手资料.md`](https://github.com/zevorn/humanize-book/blob/main/materials/research/99_参考资料整理审计_一手资料.md) | 语料脱敏边界、高召回文本规模（22,577 行）、排除 39 个疑似截断 URL 的审计记录与命名规范。 |
 
 ### 4.3 时间线、参考资料卡与检索索引

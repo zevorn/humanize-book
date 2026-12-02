@@ -1,95 +1,68 @@
 # Humanize NEXT
 
-## 当单机 Flow 被模型吸收之后：迈向 Agent Flow Infra
+2026 年下半年，`Claude Fable 5.1`、`Claude Opus 5`、`GPT-5.6 Sol` 与 `GPT-6 Astra` 相继将年初的许愿式编程循环吸收进官方运行时。单台开发机上两三个 Agent 轮流改代码的场景确实正逐步被模型原生能力接管，但前沿科学攻关与超大型工程所需的并发规模早已跨出单机边界：OpenAI 攻关 Navier-Stokes 方程相关问题时调度了 **10,000 个 Agent**，Anthropic 形式化费马大定理时也动员了 **1,000 个 Agent**。
 
-到了 2026 年下半年，社区里越来越常听到一个很直接的问题：`Claude Fable 5.1`、`Claude Opus 5`、`GPT-5.6 Sol` 和 `GPT-6 Astra` 已经把年初那套许愿式编程（Wishful Coding）流程直接训进了自家模型和官方 Harness 里，以后很多单机上的 Coding 任务，大概给一句 Prompt 就能自己跑通，那 Humanize 还有多大的存在空间？
-
-如果把视野从单台开发机挪到真正的前沿工程上，答案其实非常清楚。单机上两三个 Agent 轮流改代码这件事，确实正在逐步被模型原生能力吸收；但高难度科学发现和超大型工程所需的并发量级，早就跳出了单机能承载的范围。比如 OpenAI 在攻克 Navier-Stokes 方程相关问题时，调度了 **10,000 个 Agent**；Anthropic 在推进费马大定理形式化的时候，也动员了 **1,000 个 Agent**。
-
-回头来看，眼下整个 AI 基础设施圈存在一个很明显的失衡。平时大家一提 AI Infra，聊的基本都是 **Serving Infra**，也就是怎么优化 KV Cache、怎么写更快的 CUDA 算子、怎么把单个模型的推理吞吐尽量做高。可另一个同样关键的层面，目前却几乎还没有公共的工程体系：**当你要同时运行几百、几千甚至上百万个 Agent，让它们在动态演化的任务图里协作、竞速、验证、回滚时，这套 Agent Flow Infra 究竟该怎么建？**
-
-从技术脉络上看，在[第三章](/chapters/03-humanize-2-runtime)完成统一 Python 运行时抽象、在[第四章](/chapters/04-flow-science)验证 Flow 可以作为独立扩展维度之后，**Humanize NEXT** 要做的就是把这条路再往前推进一步：从双 Agent 轮流接力的单机 `Flame-Chase`，转向大规模动态 DAG 协同并发基础设施。
-
----
+审视当下的 AI 基础设施生态，行业重心高度集中在优化 KV Cache、提升单模型吞吐的 **Serving Infra** 上；而在另一侧，**当成百上千乃至百万个 Agent 需要在动态演化的任务图中协作、竞速、验证与回滚时，支撑它们的 Agent Flow Infra 该如何构建**，仍缺少成熟的公共工程体系。在第三章确立统一 Python 运行时、第四章验证 Flow 独立扩展规律、第五章补齐人机控制原语之后，**Humanize NEXT** 将演进重心推向大规模动态 DAG 并发基础设施。
 
 ## 从 Flow 科学推导出的四大系统级需求
 
-Flow 科学实验总结出的每一条规律，放到系统设计里都会直接转化成对底层运行时的明确需求：
+第四章总结的每一条受控消融规律，进入百级并发场景后都会直接转化为底层运行时的硬性设计指标：
 
 | Flow 科学实证规律 | 底层系统级需求 | Humanize 2.0 / NEXT 现有实现 |
 | --- | --- | --- |
-| 单会话长程思考预算缩水 29.8% 到 45.0%，重置上下文保留 86.4% | Session 必须足够轻量、用完即弃，进展留在工作区且支持廉价回滚 | `spawn` / `run` 轻量会话、Git worktree 与 `reflink`、`git ref` 快照回滚、只追加日志与检查点续跑 |
-| 异构模型交替显著拉高上限，单一模型易陷局部最优 | 统一接口屏蔽异构模型池，内置重试、负载均衡与跨厂商回退链 | 13 款原生 CLI + LiteLLM，四元组 `Nous` 与可编程 `Virtual Nous` 均衡/回退图 |
-| AND 拆解与 OR 竞速有效，朴素并行浪费 3 倍以上 Token | 动态 DAG 调度器，支持投机执行、暂停、嵌套预算与即时取消 | Python 原生 `asyncio` 调用树（`gather`、`TaskGroup`）、嵌套预算与上层 DAG 控制器 |
-| 并发上去后，编译、测试与内核校验立刻成为吞吐瓶颈 | 运行与验证环境随并发规模横向扩展，按角色硬隔离配额 | `local`、`ssh`、`docker`、`swarm`、`slurm`、`apple-container` 六类 Runtime |
+| 单会话长程思考预算缩水 29.8% 至 45.0%，重置上下文保留 86.4% | Session 极度轻量、用完即弃，状态留驻工作区且支持秒级回滚 | `spawn` / `run` 轻量会话、Git worktree 配 `reflink`、`git ref` 快照回滚、只追加日志与检查点续跑 |
+| 异构模型交替显著拉高上限，单一模型易困局部最优 | 屏蔽异构模型差异，内置防惊群退避、加权负载均衡与跨厂商故障转移 | 13 款原生 CLI + LiteLLM，四元组 `Nous` 与可编程 `Virtual Nous` 均衡/回退图 |
+| AND 拆解与 OR 竞速有效，朴素并行浪费 3 倍以上 Token | 动态 DAG 调度器，支持投机竞速、嵌套预算与跨机进程树即时取消 | 原生 `asyncio` 调用树（`gather`、`TaskGroup`）、嵌套预算与上层 DAG 控制器 |
+| 并发拉高后，编译、测试与内核校验率先成为吞吐瓶颈 | 执行与验证节点横向扩展，支持按角色配额隔离与溢出回退队列 | `local`、`ssh`、`docker`、`swarm`、`slurm`、`apple-container` 六类 Runtime |
 
-### 轻量、用完即弃的 Session 与廉价回滚
+### 轻量即弃的 Session 与写时复制回滚
 
-长程对照实验给出的结论很直接：硬拉着一个会话连续跑上十几个小时，单次输出长度会明显缩短，指标曲线也会彻底走平。所以在这个基础上，既然需要高频销毁旧会话、不断重开新会话，那 `spawn` / `run` 的启动开销就必须压得很低，并且把所有有效状态都直接留在代码工作区里。
+高频销毁旧会话、拉起新会话要求 `spawn` / `run` 开销极低，且一旦数十上百条探索分支并行试错，全量复制目录会迅速拖垮磁盘 I/O。Humanize 在工作区层组合采用 **Git worktree** 与文件系统写时复制 **`reflink`**，配合 **`git ref` 快照回滚**：任一探索分支若劣化指标或偏离主线，按 ref 即可瞬时回退而不污染主干；异常中断时旧 Epic 只读封存，新 Epic 直接从追加日志检查点续跑。
 
-一旦并发扩大到几十路甚至上百路分支同时试错，直接拷贝整个目录很快就会把磁盘 IO 拖慢。因此 Humanize 在工作区层组合使用了 **Git worktree** 与写时复制文件系统 **reflink**，再配套基于 **`git ref` 的快照与回滚机制**。这样无论哪一条探索分支改坏了指标或者跑偏了方向，都能按 ref 立刻回退，主干不会受到污染。整个 Epic 采用只追加日志来记录事件；如果中途发生异常中断，旧 Epic 会封存为只读，新 Epic 则读取检查点接着往前跑。
+### 高并发 `Virtual Nous` 防惊群与流量调度
 
-### 统一异构 Nous 池与故障回退链
+在第三章介绍的四元组 `Nous` 基础上，百路并发长跑频繁遭遇上游接口限流、配额耗尽与瞬时抖动。**Virtual Nous** 将单点配置升级为有向流量调度图，把运维容错彻底剥离出业务 Flow：
 
-异构模型交替在消融实验里可以领先单一模型四五十个周期，但真放到百级并发的长跑场景里，我们显而易见会遇到一堆运维问题：接口限流、账号额度耗尽、网络偶尔抖动。如果把重试逻辑和切换模型的代码写进每一个 Flow，工作流很快又会被异常处理胶水塞满。
-
-为了把这一层彻底解耦，Humanize 把思考能力抽象成了四元组 **`Nous`**：`HARNESS[@ACCOUNT]/MODEL[:EFFORT]`，覆盖 13 款原生 CLI（`claude`、`codex`、`cursor-agent`、`agy`、`grok`、`kimi`、`qwen`、`opencode`、`dsh`、`mimo`、`mcode`、`pi`、`omp`）与 LiteLLM 网关；再通过 **Virtual Nous** 把多个具体 `Nous` 编排成一张带重试、负载均衡和故障转移边的执行图：
-
-- 每个节点可以单独设置额外重试次数、总时限与退避方式（比如防惊群的 `Exponential with jitter` 带抖动指数退避，或者 `Fibonacci`、`Linear`）；
-- `balance` 节点支持按权重分发流量，内置 `Shuffle`、`Round robin`、`Least busy`、`Fastest`、`Least used`、`Cheapest` 六种调度策略；
-- 某个节点耗尽重试次数或触发 `throttled` 等故障时，系统会沿边或 `then` 图自动跨 CLI、跨账号、跨模型切换。
-
-```sh
-hmz nous set claude/claude-opus-5:high --tries 3 --timeout 600
-hmz nous set resilient --graph codex/gpt-5.6-sol --graph claude/claude-opus-5:high
-hmz exec -f flame_chase -a first_chaser=resilient,second_chaser=claude/claude-fable-5 \
-  -p budget.duration=12h,budget.cost=80 "$(cat TASK.md)"
-```
-
-这样一来，Flow 作者只需要面向角色写业务逻辑，上游的抖动与限流全部留在 `Nous` 层内部消化掉。
+- **节点级防惊群退避**：每个节点可独立配置重试次数、总超时及退避曲线（含防并发惊群的带抖动指数退避 `Exponential with jitter`、`Fibonacci` 与 `Linear`）；
+- **六种加权均衡策略**：`balance` 节点支持 `Shuffle`、`Round robin`、`Least busy`、`Fastest`、`Least used`、`Cheapest` 按权重分发请求；
+- **跨通道自动转移**：节点耗尽重试或触发 `throttled` 时，沿回退边或 `then` 图自动切换至备用账号、备用 CLI 或异构模型。
 
 ### 支持 AND/OR 投机取消的动态 DAG 调度
 
-`Parason`（`arXiv:2608.24658`）以及大规模形式化证明实践，都指出了两种互补的并行形态：**AND 并行**是把大目标拆成必需的子任务分头推进；**OR 并行**则是针对同一个节点同时派发多路策略或模型去竞速，谁先通过验证器就算谁胜出。
+`Parason`（`arXiv:2608.24658`）与大规模定理证明揭示了两类互补并行：**AND 并行**将总目标拆解为必需子任务分头推进；**OR 并行**针对同一节点同时派发多套策略或异构模型竞速，率先通过验证器者胜出。
 
-在这个过程中，Humanize 直接基于 Python 原生异步机制，用 **`asyncio.gather` 与 `asyncio.TaskGroup` 构成动态调用树**，把时长、费用与输出 Token 封装成可嵌套预算，再由上层 DAG 控制器统一管理投机取消和暂停。当同一个节点派发了多路 OR 竞速时，控制器只要收到第一条通过验证器的返回结果，就会立刻向同级的其余任务发出取消信号：对应的子会话随即中止，挂在远端主机或容器里的进程树也会一并清理掉。这就避免了常有的浪费现象，不会出现答案已经出来了、旁边几路还在白白消耗几十美元的情况。
+Humanize 基于原生 `asyncio.gather` 与 `asyncio.TaskGroup` 构建动态调用树，将时长、费用与输出 Token 封装为可嵌套预算。在多路 OR 竞速中，一旦首条通过验证器的结果返回，上层 DAG 控制器立即向同级兄弟分支广播取消信号，同步终止子会话并清理远端主机或容器内的整棵进程树，杜绝答案已出而旁路仍在空烧预算的浪费。
 
-### 横向扩展运行与验证吞吐
+### 横向扩展六类执行与验证 `Runtime`
 
-当并发跨过几十路之后，代码编译、单元测试、GPU 算子测速以及形式化内核检查，很快就会成为整条流水线的吞吐瓶颈。Humanize 把这些算力节点抽象成了保存在 `~/.config/humanize/settings.toml` 里的 **Runtime**，在命令行里通过 `-e ROLE=BACKEND[@RUNTIME][/WORKDIR]`，就能把任意角色的目录绑定到远端机器、容器或集群上，原生支持六类后端：
+并发跨过数十路后，编译构建、GPU 基准测试与形式化内核检查便成为主要吞吐瓶颈。保存在 `~/.config/humanize/settings.toml` 中的六类 **Runtime** 支持将不同角色的工作目录透明分发至异构算力池：
 
 | Runtime 后端 | 标识符 | 资源形态与生命周期 |
 | --- | --- | --- |
 | 本机 | `This machine` | 内置默认，直接使用本机目录与进程 |
-| SSH 主机 | `ssh` | 自动下发辅助程序至远端主机，支持直接导入 `~/.ssh/config` |
-| Docker 容器 | `docker` | 按运行拉起独立容器并挂载工作目录、结束即清；也支持附着已有容器 |
+| SSH 主机 | `ssh` | 自动下发轻量辅助程序至远端主机，支持直接导入 `~/.ssh/config` |
+| Docker 容器 | `docker` | 按运行拉起独立容器挂载目录、结束即清；亦支持附着已有容器 |
 | Docker Swarm | `swarm` | 以单任务服务调度至集群空闲节点，结束后销毁 |
-| Apple 容器 | `apple-container` | 在 macOS 上通过 Apple `container` 工具拉起轻量 Linux 虚拟机，结束即删 |
-| Slurm 集群 | `slurm` | 用 `sbatch` 提交单节点任务（支持 `srun` 或 `tcp`），结束自动 `scancel` |
+| Apple 容器 | `apple-container` | 在 macOS 上通过 Apple `container` 拉起轻量 Linux 虚拟机，结束即删 |
+| Slurm 集群 | `slurm` | 通过 `sbatch` 提交作业（支持 `srun` 或 `tcp`），结束自动执行 `scancel` |
 
-每个 Runtime 都支持配置 `CPUs`、`Memory, GiB`、`GPUs`、`GPU memory, GiB` 以及并发上限（`Max containers` / `Max tasks` / `Max jobs`），方便按角色分配配额，也可以配置 `Falls back to` 备用队列（例如主集群排满时自动回退到 `ssh:build-1, docker:sandbox`）。启动前还可以用一键健康检测（`Check`）核对可用核数、显存和节点状态；一旦任务异常退出，系统会自动回收残留容器。
-
----
+每类 Runtime 均可限定 `CPUs`、`Memory, GiB`、`GPUs`、`GPU memory, GiB` 与最大并发上限（`Max containers` / `Max tasks` / `Max jobs`），支持配置主集群满载时的 `Falls back to` 溢出备用队列（如 `ssh:build-1, docker:sandbox`）、启动前一键健康自检（`Check`）及异常退出后的孤儿容器自动回收。
 
 ## 三大核心底座技术：Exomyth、CogAnchor 与 Fence
 
-当并发量推到将近两百路时，工程上很快会遇到三个很具体的问题：看不清整体耗时卡在哪一层、目标硬件根本装不上编程 CLI、无人值守运行的进程树随时可能越界读写。针对这三件事，Humanize NEXT 构建了三项核心底座技术：**Exomyth**、**CogAnchor** 与 **Fence**。
+并发规模逼近两百路时，三个棘手的系统工程难题随之浮现：无法定位全局墙钟时间消耗在哪一层、受限目标硬件无法安装重型 CLI、无人值守进程树存在越界读写隐患。Humanize NEXT 为此构建了三项底座技术：**Exomyth**、**CogAnchor** 与 **Fence**。
 
 ![Exomyth 四层时间轴火焰图与 CogAnchor 跨环境会话迁移架构](/figures/06-exomyth-coganchor.svg)
 
 *图 6-1：Exomyth 四层时间轴火焰图与 CogAnchor 跨环境会话迁移架构。*
 
-### Exomyth（神话之外）：把 Agent 执行当程序来做 Profiling
+### Exomyth（神话之外）：对 Agent Flow 做系统级性能剖析
 
-张子健在 MFCP 分享上提到，DeepSeek Harness 后来也做了形态相近的可视化追踪器，而 Humanfia 团队做 **Exomyth** 的时间其实早得多。它背后的思路非常朴素：**Agent Flow 的执行过程本身就是一段程序；既然是程序，就可以像传统系统软件一样做系统级性能剖析（Profiling）。**
-
-Exomyth 把从顶层编排一直到操作系统子进程的整条执行链，都放进了同一张四层时间轴里：
+既然运行中的 Agent Flow 本质上是一段并发程序，就应当像传统系统软件一样接受严格的性能剖析（Profiling）。Humanfia 团队很早构建的 **Exomyth** 将顶层编排直至操作系统子进程全部排列在同一根四层时间轴上：
 
 `EPIC → SESSION → LANE → SPAN`
 
-顶层的 Flow 与子 Flow 调用排在最上方；往下钻到每个角色（比如构建者 `claude`、审查者 `codex`），`session`、`turn`、模型思考（`llm`）、工具调用（`tool`，如 `Bash`、`Edit`）与事件（`message`、`event`）按类别着色展开；再继续往下钻，工具内部拉起的真实 OS 子进程（比如 `pytest -q`、`bench.py` 到底跑了多久、线程卡在哪个阶段）全部落在同一根时间标尺上。
-
-每次运行 Epic 时系统默认会记录基础 Trace，需要深入采样时，只要在 `hmz exec` 后面加上两个只读旁路开关就行（采样属于旁路观测，绝不会导致 Epic 失败）：
+顶层展示 Flow 与子 Flow 调用链；向下展开各角色的 `session`、`turn`、模型推理（`llm`）、工具调用（`tool`）与事件；最底层直接关联工具拉起的真实 OS 子进程与线程（如 `pytest -q` 或 `bench.py` 的精确耗时与阻塞区间）。除默认基础追踪外，执行 `hmz exec` 时追加两个只读旁路参数即可开启高频采样（采样与主任务完全解耦，绝不会导致 Epic 失败）：
 
 ```sh
 hmz exec -f rlar \
@@ -100,95 +73,72 @@ hmz exec -f rlar \
   "Refactor scheduler and verify full test suite"
 ```
 
-- `--profile-flow` 以 **1 ms** 周期采样 Flow 的 Python 调用帧（显示为 `python` 进程与 `sample` span）；
-- `--profile-environment` 以 **50 ms** 周期采样 Agent 拉起的外部程序及各个线程。
-
-在 Humanize Desktop、`hmz web`（运行中每 2 秒刷新）以及终端界面（监控页按 `ctrl+e`，每 3 秒刷新）里，Exomyth 同时提供 **Timeline（时间轴）**、**Flame（火焰图）** 与 **Slices（切片统计表）** 三个视图。界面支持缩放、平移、框选时间区间汇总 Token 以及按名称检索；火焰图可以按 `Time`、`Tokens in`、`Tokens out`、`Count` 切换度量，支持 `Merge sessions` 与 `Bottom up`；Slices 表会展示最多 200 类 span 的 `Count`、`Total`、`Self`、`Avg`、`P50`、`P95`、`Max` 及输入输出 Token。引擎实测可以流畅渲染 **50,000 个 span**，大规模 Flow 到底卡在哪个环节、哪些环境在空转，打开视图就能查得很清楚。
+其中 `--profile-flow` 以 **1 ms** 周期采样 Python 编排调用帧，`--profile-environment` 以 **50 ms** 周期采样外部子进程与线程。桌面端、`hmz web`（2 秒刷新）与终端监控页（`ctrl+e`，3 秒刷新）同步提供 **Timeline**、**Flame（支持按耗时、输入/输出 Token、次数切换及 `Merge sessions` / `Bottom up`）** 与 **Slices（最多 200 类 span 的分位数与 Token 统计）** 三视图，实测可流畅渲染 **50,000 个 span**，一眼即可识别空转节点与关键路径瓶颈。
 
 ### CogAnchor（识刻锚）：Hook 接管与跨环境会话迁移
 
-Humanize 2.0 刻意把各家原生 Agent CLI 当作黑箱来调度。但实际做系统工程的时候经常会遇到一种情况：目标代码跑在断网内网机、极简容器或者 FPGA 开发板上，这些机器根本装不下体积沉重的编程 CLI，也不方便存放各家厂商的登录凭据。
+面对断网内网主机、极简容器或 FPGA 开发板等无法安装重型编程 CLI、也不宜存放账号凭据的受限硬件，**CogAnchor（识刻锚）** 在控制端通过 **CogAnchor Hook** 透明拦截 CLI 的全部读写与执行请求，经网络（支持按需系统调用镜像、NAT 打洞与 **EasyTier** 组网）转发至目标端轻量 **CogAnchor Worker** 执行并原样回传。模型感知不到中间转发层，从而解锁了两类关键工作流：
 
-**CogAnchor（识刻锚）** 解决的就是 Harness 和执行环境的解耦问题。控制端的 **CogAnchor Hook** 会接管 Agent CLI 的全部操作与观测请求，透明转发给远端机器或容器上运行的轻量 **CogAnchor Worker** 执行，再把结果原样回传给 CLI。模型本身感受不到中间隔着一层网络，交互起来就像直接坐在目标终端前调试一样。
+1. **零凭据接入受限内网与嵌入式设备**：目标机无需安装任何大模型 CLI 或保存密钥；
+2. **单会话跨异构算力无缝迁移**：例如在 FPGA 研发中，同一会话先锚定至多核编译服务器完成综合与比特流生成，保留完整上下文无缝切换至连接物理开发板的小主机烧录采波，拿到硬件实测波形后再切回编译机迭代修改。
 
-这套机制顺带打开了两种很高频的使用场景：
+### Fence 沙箱与单机 194 并发实测
 
-1. **访问内网与受限硬件**：目标机器不需要安装编程 CLI，也不用保存账号凭据，配合按需系统调用镜像、NAT 打洞与 **EasyTier** 组网，跨网段同样可以稳定互联；
-2. **单会话跨环境无缝“迁移”**：以 FPGA 工程为例，同一个 Session 可以先锚定到多核大编译机上完成耗时的综合与比特流构建；随后保留全部对话上下文，把锚点无缝切到接有真实 FPGA 开发板的小机器上烧录并采集实测波形；拿到反馈以后再切回大编译机修改重编。整个过程中上下文不会断裂，算力也始终和当前阶段匹配。
+无人值守运行的权限边界必须由操作系统内核强制执行。**Fence** 沙箱将编程 CLI 及其派生的整棵子进程树全部关进内核围栏：
 
-### Fence 沙箱与单机 194 并发极限
-
-无人值守长跑不能靠弹窗等 Human 来点确认，权限边界必须由操作系统内核强制执行。**Fence** 沙箱把 Agent CLI 连同它的整棵子进程树（包括 Agent 现场编写并运行的脚本）一并放进内核围栏里：
-
-- **Linux**：优先采用内核级 **`Landlock + seccomp`**（5.13+ 支持文件系统限制，6.7+ 支持断网控制，6.12+ 支持隔离跨围栏信号与抽象 Unix Socket），环境不支持时自动切换为 **`bubblewrap`（`bwrap`）**，也可以通过 `settings.toml` 中的 `sandbox.backend` 锁定后端；
+- **Linux**：优先采用 **`Landlock + seccomp`**（内核 5.13+ 限制文件系统、6.7+ 支持断网隔离、6.12+ 隔离跨围栏信号与抽象 Unix Socket），低版本内核自动回退至 **`bubblewrap`（`bwrap`）**，亦可通过 `sandbox.backend` 显式指定；
 - **macOS**：采用原生 **`Seatbelt`**。
 
-如果目标机器拉不起满足权限要求的沙箱，Humanize 会在首轮对话开始前直接拒绝启动，不会私自放宽权限。用户也可以在 `settings.toml` 里配置 `sandbox.native = ["codex"]` 来改用 Codex 自带沙箱，但这属于显式权衡：Codex 自带沙箱只约束它拉起的子命令，管不住 Codex 进程本身以及它加载的 MCP Server 和 Hook，所以一旦涉及跨主机执行或者路径收紧，Humanize 依然会强制套上完整 Fence。
+若宿主环境无法拉起满足策略要求的沙箱，系统在首轮对话前直接拒绝启动（Fail-closed）。即使配置 `sandbox.native = ["codex"]` 复用 Codex 内置沙箱，一旦涉及跨机运行或更严路径收紧，运行时仍会强制包裹完整 Fence，以防 CLI 进程自身及其加载的 MCP Server 与 `.codex/config.toml` `hooks` 越界。声明 `network=False` 的离线角色由内置**统一本地代理**（`HTTPS_PROXY`）接管，仅放行模型供应商、鉴权域名与云网关（Bedrock / Vertex / Foundry），关闭网页搜索并对 `curl` 等其余外联直接返回 `403`（网页搜索运行在服务端无法本地阻断的 `cursor-agent` 与 `mcode` 则直接拒绝分配给离线角色）。
 
-当某个角色设为断网（`network=False`）时，Fence 会通过内置的**统一本地网络代理**（`HTTPS_PROXY`）只放行模型提供商、认证域名与云端网关（Bedrock / Vertex / Foundry），关掉 CLI 网页搜索并拦截其余所有外联（`curl` 等外访直接返回 `403`）；对于网页搜索跑在厂商服务器上、没法在本地做隔离的 CLI（`cursor-agent`、`mcode`），断网角色会直接拒绝分配。跨机执行时（`Harness runs on` 为 `local` 而仓库在远端），控制机与远端机分别受各自的内核围栏约束，如果不受信任的仓库配置了 `.codex/config.toml` 里的 `hooks` 或 MCP Server，运行时也会直接拦截，堵住宿主机代码注入的风险。
-
-在这套轻量会话、Fence 沙箱与 DAG 控制器的底座之上，Humanize 单机运行时已经实测跑通了 **194 个并发 Session**，能够在单台物理机上同时驱动将近两百个互不干扰的隔离 Agent 推进长程任务。
-
----
+依托轻量会话、DAG 控制器与 Fence 内核隔离，Humanize 单机运行时已实测跑通 **194 个并发 Session**，在单台物理机上稳定支撑近两百个隔离 Agent 并行攻坚。
 
 ## 超大规模并发案例：Humanize-Prover 与四维挂谷猜想
 
-真正把这套基础设施放到超大规模场景下检验的第一个案例，是面向前沿数学形式化证明的 **Humanize-Prover**。把一篇当代前沿数学论文完整写进 Lean 4，动辄涉及几百条引理、上百万行证明代码，靠单个会话远远撑不住。Humanize-Prover 把整套流程拆成了四个协同运转的核心模块：
+首个在超大规模实战中检验整套基础设施的系统，是面向前沿数学形式化证明的 **Humanize-Prover**。将现代前沿数学论文完整翻译为 Lean 4 证明动辄跨越数百条引理与百万行代码，Humanize-Prover 通过四大模块协同运转：
 
-- **（A）引理 AND 拆解**：把主定理递归拆成带依赖关系的子引理树，所有互不依赖的分支全面并发推进；
-- **（B）多路 OR 投机与提前起草**：针对同一条引理，同时派发“继续向下拆分”和“交由 `GPT-6.1-Sol`、`Fable 5.1` 等多模型直接证明”多路竞速，率先通过内核验证的分支立即胜出并取消同级其余分支；父定理则先假设子引理成立提前起草，把跨层级的等待时间重叠掉；
-- **（C）实时引理检索引擎**：索引超过 **350 万条**既有引理和本次运行新证出来的成果，支持从 **4.9 ms（`instant`）** 到 **4.3 s（`best`）** 五档延迟与精度调节，刚证完的新引理几秒内就能被全局其他并发 Agent 搜到并复用；
-- **（D）Lean 核心与基建优化**：实现子树/链式合并、Master / Worker 队列调度、编译模块缓存与已验证常量账本，同时实现了 **Lean** 与 **Nanoda** 验证器的单次环境装载并发内核重放，消除了百路并发反复冷启动 Mathlib 带来的巨大开销。
+- **（A）引理 AND 递归拆解**：将主定理拆解为带依赖关系的子引理树，无依赖分支全面并发推进；
+- **（B）多路 OR 投机与父层提前起草**：同一引理同时派发“继续拆分”与多模型（`GPT-6.1-Sol`、`Fable 5.1` 等）直接证明竞速，首个通过内核验证者胜出并立即取消同级分支；父定理假设子引理成立先行起草，重叠跨层等待耗时；
+- **（C）350 万引理实时检索引擎**：索引逾 **350 万条**既有引理及当次运行新证引理，提供 **4.9 ms（`instant`）** 至 **4.3 s（`best`）** 五档检索精度，新证引理数秒内即可供全局并发分支复用；
+- **（D）Lean / Nanoda 单次装载并发重放**：配合子树合并、主从队列、模块编译缓存与已验证常量账本，彻底消除百路并发重复冷启动 Mathlib 的沉重开销。
 
 ![Humanize-Prover AND/OR 并发架构与四维挂谷猜想 94 倍加速对比](/figures/06-humanize-prover-kakeya.svg)
 
 *图 6-2：Humanize-Prover AND/OR 并发架构与四维挂谷猜想 94 倍加速对比。*
 
-这套系统最终完成了 **四维挂谷猜想（4D Kakeya Conjecture，OpenAI 问题 074）的首次 Lean 形式化**（开源在 `humanfia/kakeya-four-dimensions-lean`），整次运行的实测账本如下：
+该系统完成了 **四维挂谷猜想（4D Kakeya Conjecture，OpenAI 问题 074）的首次 Lean 形式化**（开源于 `humanfia/kakeya-four-dimensions-lean`），完整实测账本如下：
 
 | 核心指标 | Humanize-Prover 实测数据 | 折算与对比参照 |
 | --- | --- | --- |
-| 峰值并发 | **141 个 Agent** | 单机已实测支撑 194 并发 Session |
-| 端到端墙钟时间 | **40.6 小时** | 不到两天完成全量形式化 |
-| 引理处理与通过 | 拆解 **296 个引理**，**241 个通过** | AND 拆解 + OR 竞速动态收敛 |
+| 峰值并发 | **141 个 Agent** | 单机底座已实测支撑 194 并发 Session |
+| 端到端墙钟时间 | **40.6 小时** | 不到两天完成全量形式化证明 |
+| 引理拆解与通过 | 拆解 **296 个引理**，**241 个通过** | AND 拆解 + OR 竞速动态收敛 |
 | 最终代码产出 | **138 万行 Lean 证明** | 全部通过 Lean / Nanoda 内核校验 |
-| 折合总生成量 | 约 **13.8 亿 Token** | 按每行含探索约 1,000 Token 折算 |
-| 等效加速比 | 相比单 Agent 提速约 **94 倍** | Human 专家（200 Token/min 不停歇）约 **13 年**；单个 `Opus 5.5`（100 Token/s 不停歇）约 **160 天** |
+| 折合总生成量 | 约 **13.8 亿 Token** | 按每行含探索试错约 1,000 Token 折算 |
+| 等效加速比 | 相比单 Agent 提速约 **94 倍** | 数学专家（200 Token/min 不间断）约 **13 年**；单路 `Opus 5.5`（100 Token/s 不间断）约 **160 天** |
 
-回头来看这次实测，141 路并发沿着 AND/OR 拓扑展开，350 万条实时索引减少了大量重复摸索，OR 投机取消帮系统守住了预算，单次环境装载重放扛住了高频验证压力。Agent Flow Infra 第一次在前沿数学难题上，用实测数据跑出了“靠组织与调度换绝对时间”的效果。
+Agent Flow Infra 首次在前沿数学难题上用硬数据证明了“以结构化并发调度换取绝对墙钟时间”的工程可行性。
 
 ::: info 社区故事现场｜Outworlder、141 并发与 MFCP 交锋
-2026 年 11 月 13 日晚的 MFCP 开源实践分享上，张子健刚展示完四维挂谷猜想 141 并发与 40.6 小时的实测曲线，问答区很快涌出一连串很具体的一线追问：单机 194 并发跑通之后，那些缺少单一数值指标的系统工程，究竟该怎么把 Human 接回 Loop？[阅读完整故事：Outworlder、141 并发与 MFCP 交锋 →](/stories/18-outworlder-and-mfcp)
+2026 年 11 月 13 日晚的 MFCP 开源实践分享上，张子健刚展示完四维挂谷猜想 141 并发与 40.6 小时的实测曲线，问答区很快涌出一连串很具体的一线追问：单机 194 并发跑通之后，那些缺少单一数值指标的系统工程，究竟该怎么把 Human 接回 Loop？[阅读完整故事：18｜Outworlder、141 并发与 MFCP 交锋 →](/stories/18-outworlder-and-mfcp)
 :::
 
----
+## 百万并发演进路线与社区共建
 
-## 演进路线、社区共建与长期愿景
+从单机 194 并发迈向跨集群百万级并发，Humanize NEXT 围绕 **Flow 层面的 Scaling Law** 规划了四项下一阶段攻关目标：
 
-单机 194 并发对个人开发者和小团队来说已经相当充裕了；更进一步说，如果要把这套体系推向百万级并发规模，Humanize NEXT 接下来瞄准的就是 **Flow 层面的 Scaling Law**，重点补齐四块能力：
+1. **原生 DAG 与投机原语**：将动态 DAG 调度与 OR 投机取消下沉为运行时一等原语；
+2. **跨机与跨数据中心全局调度**：联合统筹多账号 Token 配额与多机房算力队列；
+3. **云原生热环境池与跨运行缓存**：预热容器、依赖树与验证缓存，将高频 `spawn` 环境准备耗时压至秒级以内；
+4. **多机分布式追踪平面**：将跨主机数万个并发会话汇入统一追踪流，交由 Exomyth 实时剖析。
 
-1. **原生 DAG 与投机原语**：把动态 DAG 调度与 OR 投机取消固化成运行时一等原语；
-2. **跨机与跨数据中心全局调度**：按账号 Token 限额与机房算力配额做全局统一编排；
-3. **云原生热环境池与跨运行缓存**：提前预热容器、依赖库与验证缓存，把高频 `spawn` 时的环境准备时间压到秒级以内；
-4. **多机分布式日志与跨集群控制平面**：让跨主机运行的数千上万个 Session 汇聚进同一条追踪流里，交由 Exomyth 实时剖析。
+同时，Humanfia 团队也在 [`humanfia/humanize`](https://github.com/humanfia/humanize)、[`humanfia/flowverse`](https://github.com/humanfia/flowverse) 与 MFCP 任务广场向社区开放了三大高优先级共建方向：**轻量移动端监控与 `Outworlder` 审批界面**、**集成 Tailscale / EasyTier 的跨网段守护进程直连**，以及面向 **3D/视频多模态创作与 C/C++ 到 Rust 跨语言大规模迁移的垂直领域标准 Flow**。
 
-在 MFCP 分享上，Humanfia 团队也向社区指出了当下最值得投入的三个共建方向：
-
-- **UI/UX 与移动端监控操控**：长程任务动辄跑上十几个小时，开发者需要一套轻量顺手的移动端界面，在健身房掏出手机就能一眼看清实验进度、预算消耗以及等待拍板的 `Outworlder` 卡片；
-- **跨网络客户端与服务端互联**：集成 **Tailscale**、**EasyTier** 等异地组网工具，方便随时安全连上远端守护进程，同时为多机集群把网络层铺平；
-- **垂直场景专属 Flow**：比如 3D 建模、视频与动漫等多模态创作，以及大规模软件的跨语言整体迁移（像把老旧的 C/C++ 子系统迁往 Rust），这些领域目前都很需要社区贡献可复用的标准 Flow。
-
-目前核心运行时开源在 [`github.com/humanfia/humanize`](https://github.com/humanfia/humanize)（Apache-2.0），欢迎大家提交 PR 或者边界清晰的 Issue；自研工作流托管在独立仓库后，也可以提 PR 收录进 [`github.com/humanfia/flowverse`](https://github.com/humanfia/flowverse)；如果刚开始上手，也可以直接去 MFCP 任务广场认领已经拆解好的实践任务。
-
-在 11 月 13 日分享的最后一页，张子健勾勒了一幅 5 到 10 年后的图景：在同一套统一的 Flow 基础设施之上，运行 **100T 参数模型**、达到 **1K TPS** 吞吐，调度 **100 万个并发 Agent** 在 **100 万个运行环境与容器**中持续协同运转 **100 万分钟**，合力去推进可控核聚变或者攻克癌症这类需要极高智力与算力协作的难题。
-
-就像分享最后写下的那句话一样：Ad Astra，奔赴星辰。
-
-当这套运行时和底层并发设施真正投进日常工程以后，大家很快面对的，就是 2026 年下半年接踵而来的新现实：各家前沿模型在吞吐速度、订阅性价比、安全护栏和长程性格上迅速拉开了差异。接下来我们在[第七章｜多模型分化与异构分工](/chapters/07-model-differentiation)里，先拆解一线开发者怎么按长板搭配这些脾气各异的模型。
+当这套运行时与并发底座在 2026 年下半年全面投入日常生产后，一线团队很快迎来了三组全新的工程挑战：各厂商旗舰模型的脾气迅速分化、高速生成倒逼开发范式与上下文治理重构、沙箱算力账单与多 Agent 协作拓扑持续洗牌。接下来进入第三篇，先在[第七章｜多模型分化与分工](/chapters/07-model-differentiation)中拆解异构模型的真实能力边界与角色路由策略。
 
 ::: details 史料边界与延伸阅读
 - **公开来源**：2026 年 11 月 13 日 MFCP 开源实践分享《Humanize：让 AI Agent 从单次任务走向复杂工程协作》（[分享整理博客](https://missionhub-oss.github.io/mfcp/blogs/humanize-runtime-and-flow-science/)、[B 站完整回放](https://www.bilibili.com/video/BV1eyWB6FEkn/)、[原始幻灯片 PDF](https://missionhub-oss.github.io/mfcp/slides/humanize-agent-flow-infra-2026-11-13.pdf)）。
 - **技术文档核验**：Exomyth 采样参数与视图功能核对自 `humanfia/humanize` 仓库 `docs/user/tracing.md`；Fence 内核门槛（Linux Landlock 5.13 / 6.7 / 6.12、bubblewrap、macOS Seatbelt）与本地网络代理细节核对自 `docs/user/sandbox.md`；六类 Runtime 配置核对自 `docs/user/runtimes.md`；Virtual Nous 图与调度策略核对自 `docs/user/nous.md`。
-- **四维挂谷猜想估算方式**：代码仓库位于 `github.com/humanfia/kakeya-four-dimensions-lean`（创建于 2026-10-27）；*Humanize-Prover* 论文处于投稿阶段。文中 13.8 亿 Token、Human 专家约 13 年（200 Token/min 不停歇）及单个 `Opus 5.5` Agent 约 160 天（100 Token/s 不停歇）均系 Humanfia 团队按每行 Lean 代码含探索试错折合 1,000 Token 测算的公开数据。
-- **关联资料**：AND/OR 并行分析见 `Parason`（`arXiv:2608.24658`）；全书论文与仓库总索引见[附录 A｜论文、仓库与实践资源索引](/appendix/a-resources)与[附录 B｜史料核查与版本勘误表](/appendix/b-errata-and-archive)。
+- **四维挂谷猜想估算方式**：代码仓库位于 `github.com/humanfia/kakeya-four-dimensions-lean`（创建于 2026-10-27）；*Humanize-Prover* 论文处于投稿阶段。文中 13.8 亿 Token、数学专家约 13 年（200 Token/min 不间断）及单个 `Opus 5.5` Agent 约 160 天（100 Token/s 不间断）均系 Humanfia 团队按每行 Lean 代码含探索试错折合 1,000 Token 测算的公开数据。
+- **关联资料**：AND/OR 并行分析见 `Parason`（`arXiv:2608.24658`）；全书论文与仓库总索引见[附录 A｜论文与仓库索引](/appendix/a-resources)与[附录 B｜史料核查与勘误](/appendix/b-errata-and-archive)。
 :::

@@ -28,7 +28,7 @@
 
   <!-- Standard Header Grammar -->
   <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
-  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.0 | VLIW BENCHMARK PROGRESSION</text>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.1 | VLIW BENCHMARK PROGRESSION</text>
   <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">From Single /goal to Structured Flow: VLIW Cycle Progression</text>
   <text x="36" y="86" class="sans" font-size="13" fill="#435058">Anthropic original_performance_takehome (fewer clock cycles = faster kernel; Without Indices track)</text>
   <line x1="36" y1="100" x2="1004" y2="100" stroke="#141a1f" stroke-width="1.5"/>

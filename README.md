@@ -37,7 +37,7 @@
 
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
-| **`v2.0.0`** | 2026-12-01 | 重构为中英双语 VitePress 电子书并接入 GitHub Pages 自动部署，前端与图表风格统一至 [humanfia.ai/humanize](https://humanfia.ai/humanize/)；正文扩展至写在前面 + 九章 + 双附录，新增 26 篇社区故事、20 张纯英文矢量 SVG 图表与 08 至 10 号一手核查稿。 |
+| **`v2.0.0`** | 2026-12-01 | 重构为中英双语 VitePress 电子书并接入 GitHub Pages 自动部署，前端与图表风格统一至 [humanfia.ai/humanize](https://humanfia.ai/humanize/)；正文扩展至写在前面 + 三篇九章 + 双附录，新增 26 篇社区故事、23 张纯英文矢量 SVG 图表与 08 至 10 号一手核查稿。 |
 | **`v1.0.0`** | 2026-08-05 至 09-09 | 单文件 `README.md` 初版（序言 + 四章 + 附录 A），记录 2026 年 1 月至 8 月初 Humanize 1.0、`h2-dev`、`oh-my-humanize`、Coach Mode 与 Monitor Loop 演进。 |
 
 ## 本地预览
