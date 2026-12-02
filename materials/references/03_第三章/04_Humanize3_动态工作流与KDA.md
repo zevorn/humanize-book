@@ -19,8 +19,8 @@ Subagent，并在汇总前做独立验证。首发状态是 Research Preview；
 定义为 Agent 可以修改正在运行的 Workflow。作者同时承认谁来改、何时
 触发、怎样证明修改合理，都还没有答案；早期设计要求修改经人类批准，
 也保留实验性的放开模式。
-[群聊原文 L32248](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32248)
-[群聊原文 L33113](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33113)
+群聊原文 L32248
+群聊原文 L33113
 
 ## 从热修改收紧到受控演化
 
@@ -49,7 +49,7 @@ Workflow”，会漏掉这次很关键的工程回摆。
   又把未充分验证的 Built-in 降级。6 月 18 日，作者在群里解释：发现
   一两个 Flow 有 Bug 后选择整体回滚，要求本地连续运行 80 小时后再升格；
   RLCR 与 KDA 当时仍被认为可用。
-  [群聊原文 L45897](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45897)
+  群聊原文 L45897
 
 “九种 Flow”因此只是一段短暂的公开试用状态，不能写成持续稳定的
 正式内置列表。80 小时也是作者当时设定的工程门槛，不等同于成熟的

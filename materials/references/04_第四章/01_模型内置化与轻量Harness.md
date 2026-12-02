@@ -5,8 +5,8 @@
 2026-07-10，群友观察到 GPT-5.6 会自动规划、拆分依赖、派出
 Subagent，并主动进行多轮 Adversarial Review，随后用“把 Harness 都
 内化了”描述这种体验。
-[群聊原文 L53013](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53013)
-[群聊原文 L53044](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53044)
+群聊原文 L53013
+群聊原文 L53044
 
 [GPT-5.6 官方公告](https://openai.com/index/gpt-5-6/)可以确认：
 
@@ -20,20 +20,20 @@ Subagent，并主动进行多轮 Adversarial Review，随后用“把 Harness �
 路径，不能写成已经证明所有 Workflow 都训练进了模型权重。7 月 28 日，
 群里也直接追问 `ultra` 到底来自权重还是隐藏 Harness，说明参与者当时
 并没有一致答案。
-[群聊原文 L64429](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64429)
+群聊原文 L64429
 
 ## 长程失败使 H1 再次出现
 
 2026-07-24，一次 Sol 长程重构经历五次 Context Compaction，产生六千多
 行改动，却重新采用了人类已经否决的设计。讨论随即转向 Monitor、RLCR
 和 Humanize 1.0，并留下“说好的不需要 Harness 的时代呢”这句反问。
-[群聊原文 L62193](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62193)
-[群聊原文 L62245](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62245)
+群聊原文 L62193
+群聊原文 L62245
 
 2026-07-26，另一位群友报告 Sol `ultra` 在多次压缩后丢失深层
 Subagent 的生命周期，主 Agent 的职责也发生漂移。现阶段的处理方法是
 按阶段停下，与人重新对齐；群里把它叫作 `human as memory`。
-[群聊原文 L63768](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63768)
+群聊原文 L63768
 
 这两段属于社区个案，不能推导出 GPT-5.6 的普遍故障率。它们可以支持
 一个更窄的结论：模型具备自动编排能力以后，持久目标、独立验证、停止
@@ -44,7 +44,7 @@ Subagent 的生命周期，主 Agent 的职责也发生漂移。现阶段的处�
 2026-07-29，群友将 Kimi K3 的 Pi 环境缩减到 Bash 与一个 Subagent，
 自报 Token 使用下降、效果反而更好，并总结为“高级食材不需要高级
 烹饪”。这是单个项目的体验记录，无法作为普遍效率数据。
-[群聊原文 L65151](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:65151)
+群聊原文 L65151
 
 [Pi Extensions 文档](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md)
 显示，Pi 允许动态加入工具、命令、事件 Hook 与界面组件，也允许从

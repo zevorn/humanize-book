@@ -7,22 +7,22 @@
 
 - 2026-06-06，群里第一次完整描述 Claude Code `/loop` 监控 Codex
   `/goal` 的做法。
-  [群聊原文 L34718](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34718)
+  群聊原文 L34718
 - 2026-06-07，这套做法被称作 “Humanize 2.7”：第三方 Agent 监控整个
   Workflow，在大尺度偏离时生成 Steer Prompt。
-  [群聊原文 L35444](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35444)
+  群聊原文 L35444
 - 2026-06-08，作者称自己同时运行十个“监控 loop”，并为已经确认的
   原则加入少量 Auto-inject 白名单。
-  [群聊原文 L36338](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36338)
+  群聊原文 L36338
 - 2026-06-10，群聊直接使用 `Monitor Loop`，将 Human 放在有限的关键
   Check Point 上。
-  [群聊原文 L37862](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:37862)
+  群聊原文 L37862
 - 2026-06-17，[`monitor-codex-goal` Skill](https://github.com/SihaoLiu/skills/tree/ec9cd9e2733f28d93bbf66c37ef58722cf6390ce/monitor-codex-goal)
   公开，将这套实践写成可复用规则。
   [首次公开提交](https://github.com/SihaoLiu/skills/commit/ec9cd9e)
 - 2026-06-18，社区又把 Monitor Loop 用到 Flow 测试中，让它观察测试
   Path 是否符合预期、执行有没有跑偏。
-  [群聊原文 L45971](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45971)
+  群聊原文 L45971
 
 ## 当时的典型链路
 
@@ -40,11 +40,11 @@
 
 对应群聊：
 
-- [`/loop`、Transcript 与 Remote 通知](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34720)
-- [Claude、Codex 与 Monitor 的角色分工](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34984)
-- [读取完整 Transcript、tmux 注入与人工审核](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35045)
-- [从三个 `/goal` 到十个 Monitor Loop 的自报实践](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35444)
-- [手机审批后再注入 Steer Prompt](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35813)
+- `/loop`、Transcript 与 Remote 通知（聊天记录原文 L34720）
+- Claude、Codex 与 Monitor 的角色分工（聊天记录原文 L34984）
+- 读取完整 Transcript、tmux 注入与人工审核（聊天记录原文 L35045）
+- 从三个 `/goal` 到十个 Monitor Loop 的自报实践（聊天记录原文 L35444）
+- 手机审批后再注入 Steer Prompt（聊天记录原文 L35813）
 
 ## 两个容易混淆的地方
 

@@ -12,7 +12,7 @@
 
 ## 文件信息
 
-- 原文件：`/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md`
+- 原文件：`Humanize聊天记录_完整并行OCR_去重版.md`
 - 原文件 SHA-256：`349efc7f1c242078b6b6323b321e9a4c8b1711479fa05629fb2eff7aeaefd429`
 - 原文件总行数：68,975
 - 命中片段：578
@@ -27,7 +27,7 @@
 
 #### 原文 L60–L153
 
-[回到原文件 L60](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:60)
+回到原文件 L60
 
 - 但是 tmux可以玩好多花活儿
 - 3月19日00:12
@@ -121,7 +121,7 @@
 
 #### 原文 L186–L275
 
-[回到原文件 L186](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:186)
+回到原文件 L186
 
 - 3月19日11:55
 - 最近在砍柴，因此没有磨humanize的刀🙏
@@ -218,7 +218,7 @@
 
 #### 原文 L525–L537
 
-[回到原文件 L525](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:525)
+回到原文件 L525
 
 - codex 那个quota
 - 如果claude opus 4.6给我开2M上下文然后/fast x 3`，我应该会切回去用claude
@@ -237,7 +237,7 @@
 
 #### 原文 L545–L584
 
-[回到原文件 L545](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:545)
+回到原文件 L545
 
 - 它loop干出来的活，claude还从未查出过问题
 - codex原生hook的humanize 稳定了嘛
@@ -282,7 +282,7 @@
 
 #### 原文 L615–L705
 
-[回到原文件 L615](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:615)
+回到原文件 L615
 
 - 3月20日14:56
 - 不看plan就起humanize的行为现在已经被命令禁止了
@@ -371,7 +371,7 @@
 
 #### 原文 L789–L842
 
-[回到原文件 L789](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:789)
+回到原文件 L789
 
 - 正好看到这一段，不知道实际上效果怎么样
 - Lurker: 有没有什么好的方式解决
@@ -434,7 +434,7 @@
 
 #### 原文 L927–L941
 
-[回到原文件 L927](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:927)
+回到原文件 L927
 
 - 3月22日23:17
 - 我懂了humanize败在了名字上
@@ -458,7 +458,7 @@
 
 #### 原文 L949–L1248
 
-[回到原文件 L949](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:949)
+回到原文件 L949
 
 - 3月23日11:49
 - 我有76%的自信认为agent-teams是个无用设计
@@ -743,7 +743,7 @@
 
 #### 原文 L1249–L1305
 
-[回到原文件 L1249](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1249)
+回到原文件 L1249
 
 - 3月24日00:53
 - 我觉得我把这玩意搞出来了，我现在可以稳定复现：一次性起10个以上的agents，每小时稳定输出1万行可用代码，不打架
@@ -799,7 +799,7 @@
 
 #### 原文 L1324–L1350
 
-[回到原文件 L1324](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1324)
+回到原文件 L1324
 
 - 或者channels之类的东西
 - https://github.com/anthropics/claude-agent-sdk-python
@@ -832,7 +832,7 @@
 
 #### 原文 L1354–L1371
 
-[回到原文件 L1354](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1354)
+回到原文件 L1354
 
 - 3月24日 08:53
 - 大佬用brainstorm是直接using-superpowers还是直接brainstorm skill呢
@@ -857,7 +857,7 @@
 
 #### 原文 L1389–L1416
 
-[回到原文件 L1389](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1389)
+回到原文件 L1389
 
 - 晏子: 看样子需要在plan里写清楚mcp的用法
 - 如果是我，我会让他在写 plan的时候就用 mcp 把 glean 上面的东西搜清楚
@@ -891,7 +891,7 @@
 
 #### 原文 L1520–L1610
 
-[回到原文件 L1520](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1520)
+回到原文件 L1520
 
 - 离谱
 - 公司还叫我们少用掉
@@ -986,7 +986,7 @@
 
 #### 原文 L1729–L1739
 
-[回到原文件 L1729](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1729)
+回到原文件 L1729
 
 - 反而把个人电脑卖爆了
 - 我现在在用super power开发一个监控agents的前端网页主要是想自动构建任务树
@@ -1004,7 +1004,7 @@
 
 #### 原文 L1755–L1767
 
-[回到原文件 L1755](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1755)
+回到原文件 L1755
 
 - 但是卡得要死还一堆bug
 - 不然人脑上下文切换成本太大
@@ -1024,7 +1024,7 @@
 
 #### 原文 L1869–L1880
 
-[回到原文件 L1869](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:1869)
+回到原文件 L1869
 
 - 睡前又起了两个，美美睡去
 - superpowers大大加速了我写/审spec的速度
@@ -1043,7 +1043,7 @@
 
 #### 原文 L2046–L2062
 
-[回到原文件 L2046](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2046)
+回到原文件 L2046
 
 - 3月26日09:24
 - 现在好用的开源模型基本上都是国产的，然后国内很多都还在用 Hopper 这一代的卡做 serving，Blackwell 走私没上量
@@ -1067,7 +1067,7 @@
 
 #### 原文 L2110–L2127
 
-[回到原文件 L2110](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2110)
+回到原文件 L2110
 
 - 直接把参数暴露给 claude，让他用 autoresearch 帮我自动去刷 sota
 - auto research本身和plan给—个比较vague的research plan的humanize有啥区别吗?
@@ -1092,7 +1092,7 @@
 
 #### 原文 L2377–L2393
 
-[回到原文件 L2377](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2377)
+回到原文件 L2377
 
 - 3月26日12:15
 - humanize
@@ -1115,7 +1115,7 @@
 
 #### 原文 L2440–L2632
 
-[回到原文件 L2440](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2440)
+回到原文件 L2440
 
 - 郑权:裤子还在古法vibecoding
 - codex hooks刚搞好
@@ -1304,7 +1304,7 @@
 
 #### 原文 L2689–L2703
 
-[回到原文件 L2689](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2689)
+回到原文件 L2689
 
 - 从Ilm 原理开始讲
 - https://github.com/humania-org/humanize/pull/47
@@ -1327,7 +1327,7 @@
 
 #### 原文 L2862–L2880
 
-[回到原文件 L2862](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2862)
+回到原文件 L2862
 
 - 刘思皓: 不要share啊
 - 我最近还在靠humanize碾压老外
@@ -1351,7 +1351,7 @@
 
 #### 原文 L2991–L3001
 
-[回到原文件 L2991](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:2991)
+回到原文件 L2991
 
 - ssh的config前面加个这个试试
 - codex有没有什么办法同时开和关superpowers的所有skill呢
@@ -1369,7 +1369,7 @@
 
 #### 原文 L3010–L3019
 
-[回到原文件 L3010](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3010)
+回到原文件 L3010
 
 - 然后codex每各几分钟去tail那个log
 - 就我现在的flow是主session不跑任何东西只用来驱动sub-agents
@@ -1386,7 +1386,7 @@
 
 #### 原文 L3025–L3038
 
-[回到原文件 L3025](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3025)
+回到原文件 L3025
 
 - 刘思皓: 所以你给主session的任务里面就是：你负责监
 - 督和调度，但是给自己起一个不能放后台的睡眠任务...
@@ -1407,7 +1407,7 @@
 
 #### 原文 L3105–L3119
 
-[回到原文件 L3105](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3105)
+回到原文件 L3105
 
 - 美国睡觉时间到底是好的还是不好的？
 - 我一般平时靠人操作不用humanize
@@ -1429,7 +1429,7 @@
 
 #### 原文 L3163–L3188
 
-[回到原文件 L3163](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3163)
+回到原文件 L3163
 
 - 我有个朋友做了个这个
 - github: https://github.com/AgentOptimizer/agentopt
@@ -1461,7 +1461,7 @@
 
 #### 原文 L3194–L3213
 
-[回到原文件 L3194](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3194)
+回到原文件 L3194
 
 - 我给AGENTS.md加上这句话之后，codex版的humanize好像也会分配任务然后起sub-agent了
 - 不过不太清楚是这句话的作用还是我本的humanize有之前我试验版本的残留
@@ -1487,7 +1487,7 @@
 
 #### 原文 L3316–L3332
 
-[回到原文件 L3316](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3316)
+回到原文件 L3316
 
 - 3月29日10:25
 - 欸你们用记忆系统的时候，会不会有因为过时记忆引起的问题
@@ -1511,7 +1511,7 @@
 
 #### 原文 L3336–L3369
 
-[回到原文件 L3336](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3336)
+回到原文件 L3336
 
 - Checkes in mt ./CLAUDE.n
 - Project memory
@@ -1551,7 +1551,7 @@
 
 #### 原文 L3400–L3428
 
-[回到原文件 L3400](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3400)
+回到原文件 L3400
 
 - 3月29日11:27
 - /loop 15m 解决一下pr xx 的问题 解决完 @codex
@@ -1587,7 +1587,7 @@
 
 #### 原文 L3432–L3467
 
-[回到原文件 L3432](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3432)
+回到原文件 L3432
 
 - : ) next level
 - "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
@@ -1627,7 +1627,7 @@
 
 #### 原文 L3573–L3585
 
-[回到原文件 L3573](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3573)
+回到原文件 L3573
 
 - 我感觉那地方是个优先级超高的地方
 - 写prompt有时候不管用
@@ -1649,7 +1649,7 @@
 
 #### 原文 L3632–L3647
 
-[回到原文件 L3632](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3632)
+回到原文件 L3632
 
 - 3月30日00:07
 - 我有一个关于humanize的proposal
@@ -1672,7 +1672,7 @@
 
 #### 原文 L3651–L3710
 
-[回到原文件 L3651](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:3651)
+回到原文件 L3651
 
 - 已经从之前县三
 - 你完全可以拿humanize去做open-end optimization aka auto research
@@ -1737,7 +1737,7 @@
 
 #### 原文 L4062–L4075
 
-[回到原文件 L4062](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4062)
+回到原文件 L4062
 
 - 3月31日01:01
 - humanize启动！让我试试humanize1.16
@@ -1758,7 +1758,7 @@
 
 #### 原文 L4083–L4094
 
-[回到原文件 L4083](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4083)
+回到原文件 L4083
 
 - 3月31日04:52
 - https://github.com/openai/codex-plugin-cc
@@ -1777,7 +1777,7 @@
 
 #### 原文 L4098–L4106
 
-[回到原文件 L4098](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4098)
+回到原文件 L4098
 
 - Joe布衣:我遇到过类似的问题，我的问题是rlcrloop启
 - 动后项目自动make clean把.humanize文件夹里的st...
@@ -1793,7 +1793,7 @@
 
 #### 原文 L4161–L4173
 
-[回到原文件 L4161](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4161)
+回到原文件 L4161
 
 - 189
 - Harness 的公司
@@ -1812,7 +1812,7 @@
 
 #### 原文 L4282–L4290
 
-[回到原文件 L4282](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4282)
+回到原文件 L4282
 
 - Joe布衣: 因为我在一个工积用田bumanizo于了两件完
 - 全不同的事，后一个认识前一个的humanize，这是...
@@ -1828,7 +1828,7 @@
 
 #### 原文 L4474–L4486
 
-[回到原文件 L4474](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4474)
+回到原文件 L4474
 
 - 刘思皓：哈哈哈哈这就是我加的那个“你愿意帮助改进
 - humanize嘛?
@@ -1852,7 +1852,7 @@
 
 #### 原文 L4512–L4521
 
-[回到原文件 L4512](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4512)
+回到原文件 L4512
 
 - Claude Code 的 coordinator 模式
 - 就是你用Agem工具派子任务、多个
@@ -1869,7 +1869,7 @@
 
 #### 原文 L4531–L4549
 
-[回到原文件 L4531](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4531)
+回到原文件 L4531
 
 - 4月1日02:06
 - 我觉得harness engineering下—个阶段应该是judgement engineering
@@ -1895,7 +1895,7 @@
 
 #### 原文 L4858–L4868
 
-[回到原文件 L4858](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4858)
+回到原文件 L4858
 
 - 中，前两轮效率极高，但第3至6轮呈现出“打地鼠...
 - https://github.com/humania-org/humanize/blob/dev/prompt-template/claude/methodology-analysis-
@@ -1912,7 +1912,7 @@
 
 #### 原文 L4950–L4964
 
-[回到原文件 L4950](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4950)
+回到原文件 L4950
 
 - 人都做不到
 - 需要把 humanize的最终结果作为预训练数据
@@ -1934,7 +1934,7 @@
 
 #### 原文 L4975–L4988
 
-[回到原文件 L4975](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4975)
+回到原文件 L4975
 
 - 大家都意识到human reward 这组数据的重要性了
 - 搞humanize托管站，别人在上面做项目，然后我们把humanize的过程记录就可以卖给国内ai公司了
@@ -1952,7 +1952,7 @@
 
 #### 原文 L4993–L5003
 
-[回到原文件 L4993](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:4993)
+回到原文件 L4993
 
 - humanize 我不会泄露给公司任何人
 - 开源芯片 agent flow 张宇鑫: humanize 我不会泄露
@@ -1969,7 +1969,7 @@
 
 #### 原文 L5146–L5164
 
-[回到原文件 L5146](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5146)
+回到原文件 L5146
 
 - 4月1日17:52
 - 今天humanize把我觉得可能至少得探索三四个月的一个问题给解决了
@@ -1994,7 +1994,7 @@
 
 #### 原文 L5229–L5244
 
-[回到原文件 L5229](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5229)
+回到原文件 L5229
 
 - 目前的humanize是用不了的
 - 4月1日23:28
@@ -2017,7 +2017,7 @@
 
 #### 原文 L5338–L5352
 
-[回到原文件 L5338](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5338)
+回到原文件 L5338
 
 - 是的，我先测试一下
 - 前端有比较好的workflow 吗？目前我还是在抽奖，需要和ai 迭代好多轮
@@ -2038,7 +2038,7 @@
 
 #### 原文 L5428–L5438
 
-[回到原文件 L5428](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5428)
+回到原文件 L5428
 
 - 短任务我就喜欢这么千
 - 可以拉一个无上下文的review，找bug更容易
@@ -2056,7 +2056,7 @@
 
 #### 原文 L5479–L5497
 
-[回到原文件 L5479](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5479)
+回到原文件 L5479
 
 - 你俩要不要整合一下GUI/TUI不要重复劳动
 - 我感觉怎么同时有3-4波人在给humanize造图形界面
@@ -2082,7 +2082,7 @@
 
 #### 原文 L5699–L5861
 
-[回到原文件 L5699](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5699)
+回到原文件 L5699
 
 - 我的可视化跟我的方法学是强耦合的
 - 现在humanize的方法学是尸(时间)山血(token)海堆出来了
@@ -2243,7 +2243,7 @@
 
 #### 原文 L5862–L6032
 
-[回到原文件 L5862](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:5862)
+回到原文件 L5862
 
 - 4月3日00:02
 - 直到失败了无数次我才意识到你必须**全部删掉**，只保留最最核心的功能: Ralph loop with Codex Review
@@ -2414,7 +2414,7 @@
 
 #### 原文 L6040–L6059
 
-[回到原文件 L6040](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6040)
+回到原文件 L6040
 
 - 我今天早上和Claude就简简单单说你给我做个计划
 - 他自己把humanize跑起来跑了一个多小时了
@@ -2442,7 +2442,7 @@
 
 #### 原文 L6241–L6261
 
-[回到原文件 L6241](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6241)
+回到原文件 L6241
 
 - 我的claude已经非常自觉每次干完活都ask-codex检查了
 - 感觉humanize已经内化了
@@ -2470,7 +2470,7 @@
 
 #### 原文 L6291–L6304
 
-[回到原文件 L6291](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6291)
+回到原文件 L6291
 
 - 证，当前值是 512000，而且当前 shel1 里没有 CLAUDE_CODE_AUTO_COMPACT_WINDOW 环境变量
 - RLCR stop hook
@@ -2489,7 +2489,7 @@
 
 #### 原文 L6421–L6434
 
-[回到原文件 L6421](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6421)
+回到原文件 L6421
 
 - 4月4日19:08
 - 不和codex说用subagent它根本不用的
@@ -2510,7 +2510,7 @@
 
 #### 原文 L6526–L6541
 
-[回到原文件 L6526](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6526)
+回到原文件 L6526
 
 - 4月5日12:15
 - 正常开sub agent 不占总context
@@ -2533,7 +2533,7 @@
 
 #### 原文 L6580–L6598
 
-[回到原文件 L6580](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6580)
+回到原文件 L6580
 
 - 但是这种都有ip限制啊
 - 额，humanize 群主要还是讨论 harness吧
@@ -2557,7 +2557,7 @@
 
 #### 原文 L6686–L6696
 
-[回到原文件 L6686](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6686)
+回到原文件 L6686
 
 - 4月5日15:32
 - qq: rlcr loop 里面 codex ctx 满了一般要怎么办？ 有办法在 rlcr 里去 call codex /compact 吗
@@ -2577,7 +2577,7 @@
 
 #### 原文 L6706–L6722
 
-[回到原文件 L6706](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6706)
+回到原文件 L6706
 
 - 4月6日10:17
 - 晚点：MiniMax很早就把线性注意力用到了超大模型上，他们在今年初发布的4560亿参数的MoEM1上，就用了
@@ -2603,7 +2603,7 @@
 
 #### 原文 L6904–L6935
 
-[回到原文件 L6904](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6904)
+回到原文件 L6904
 
 - 4月8日07:46
 - 我高强度用了2周superpowers
@@ -2641,7 +2641,7 @@
 
 #### 原文 L6960–L7010
 
-[回到原文件 L6960](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:6960)
+回到原文件 L6960
 
 - 问ai
 - agent，我做出如下部署：
@@ -2698,7 +2698,7 @@
 
 #### 原文 L7200–L7210
 
-[回到原文件 L7200](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7200)
+回到原文件 L7200
 
 - B4RRy:现在可能也会把?
 - 因为在大众普遍说降智的区间，我正好在做多agent并行bench，花了有1万多美金
@@ -2718,7 +2718,7 @@
 
 #### 原文 L7459–L7469
 
-[回到原文件 L7459](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7459)
+回到原文件 L7459
 
 - 想请教一下PRloop和RLCRloop的区别在哪里呢
 - 我已经按你的要求开了subagert 并一路曲要到rLCR真正卡住为止。当始不是代码没修完，而是 codex revlew 的基础设施
@@ -2738,7 +2738,7 @@
 
 #### 原文 L7567–L7577
 
-[回到原文件 L7567](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7567)
+回到原文件 L7567
 
 - 4月11日01:27
 - 你的workflow是怎么样的啊？怎么输入给Claude？怎么查结果?听语音还是看字啊?
@@ -2756,7 +2756,7 @@
 
 #### 原文 L7670–L7685
 
-[回到原文件 L7670](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7670)
+回到原文件 L7670
 
 - 我看这humania也是openreview啊
 - 又是一个超长的prompt
@@ -2779,7 +2779,7 @@
 
 #### 原文 L7689–L7699
 
-[回到原文件 L7689](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7689)
+回到原文件 L7689
 
 - 是的
 - 对，异质化的reviewer
@@ -2796,7 +2796,7 @@
 
 #### 原文 L7790–L7802
 
-[回到原文件 L7790](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7790)
+回到原文件 L7790
 
 - 回复给 @grapeot
 - 如果planner和solver只能一个用强模型，
@@ -2818,7 +2818,7 @@
 
 #### 原文 L7925–L7932
 
-[回到原文件 L7925](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:7925)
+回到原文件 L7925
 
 - 4月12日14:08
 - 大家好，我现在有一个问题。是否有多workspace 共享情况下加锁的需求。比如我现在a b两个项目依赖c，a和
@@ -2834,7 +2834,7 @@
 
 #### 原文 L8292–L8308
 
-[回到原文件 L8292](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8292)
+回到原文件 L8292
 
 - 整个rlcr循环的二八定律很明显
 - 前20%的时间builder花80%的token
@@ -2860,7 +2860,7 @@
 
 #### 原文 L8458–L8475
 
-[回到原文件 L8458](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8458)
+回到原文件 L8458
 
 - 三省六部幻觉：为什么“虚拟公司”
 - 式多Agent架构在工程上不成立
@@ -2884,7 +2884,7 @@
 
 #### 原文 L8584–L8600
 
-[回到原文件 L8584](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8584)
+回到原文件 L8584
 
 - 6小时就开始加新功能了
 - 这种确定边界和路径的任务，多agent真是快
@@ -2910,7 +2910,7 @@
 
 #### 原文 L8752–L8766
 
-[回到原文件 L8752](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8752)
+回到原文件 L8752
 
 - asic llm
 - 刘思皓: humanize本质上是一个trading bot
@@ -2929,7 +2929,7 @@
 
 #### 原文 L8910–L8925
 
-[回到原文件 L8910](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8910)
+回到原文件 L8910
 
 - 还是太极客了
 - 给agent写一个教学skill
@@ -2952,7 +2952,7 @@
 
 #### 原文 L8990–L9054
 
-[回到原文件 L8990](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:8990)
+回到原文件 L8990
 
 - 不是我没有用hook
 - 一个模型同时当运动员和裁判是有可能出现奇怪的事情的...
@@ -3024,7 +3024,7 @@
 
 #### 原文 L9055–L9057
 
-[回到原文件 L9055](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9055)
+回到原文件 L9055
 
 - 4月17日00:12
 - 我是不是可以在我添加的
@@ -3036,7 +3036,7 @@
 
 #### 原文 L9058–L9060
 
-[回到原文件 L9058](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9058)
+回到原文件 L9058
 
 - 4月16日23:09
 - 新中文哈哈哈
@@ -3047,7 +3047,7 @@
 
 #### 原文 L9061–L9175
 
-[回到原文件 L9061](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9061)
+回到原文件 L9061
 
 - 4月17日00:12
 - 我是不是可以在我添加的
@@ -3168,7 +3168,7 @@
 
 #### 原文 L9184–L9196
 
-[回到原文件 L9184](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9184)
+回到原文件 L9184
 
 - 必须立刻支持！
 - 刘思皓:“让humanize变成cli/模型无关”的feature我
@@ -3188,7 +3188,7 @@
 
 #### 原文 L9225–L9241
 
-[回到原文件 L9225](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9225)
+回到原文件 L9225
 
 - 聊天记录
 - 我刚在dev修了一个humanize长久以来的一个问题，就是后台有任务运行的话，主进程可以自然停下来，然后后台
@@ -3212,7 +3212,7 @@
 
 #### 原文 L9401–L9413
 
-[回到原文件 L9401](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9401)
+回到原文件 L9401
 
 - 大的建议commit一下当前进度重开
 - 主要是我现在手上其实跑得是我一个魔改进阶加强版的humanize
@@ -3232,7 +3232,7 @@
 
 #### 原文 L9417–L9431
 
-[回到原文件 L9417](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9417)
+回到原文件 L9417
 
 - 不换头像
 - humanize为啥不会触发压缩
@@ -3254,7 +3254,7 @@
 
 #### 原文 L9448–L9470
 
-[回到原文件 L9448](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9448)
+回到原文件 L9448
 
 - 4月17日15:00
 - 返回的压缩项使用要少的token将关键的先前状态和推理带入下一次运行。它是不可见的，不打算供人类理解。
@@ -3284,7 +3284,7 @@
 
 #### 原文 L9484–L9497
 
-[回到原文件 L9484](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9484)
+回到原文件 L9484
 
 - 做二进制分析
 - xs我给 claude 装了过 codex plugin，不是 humanize 的 ask codex 是官方的那个
@@ -3305,7 +3305,7 @@
 
 #### 原文 L9539–L9553
 
-[回到原文件 L9539](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9539)
+回到原文件 L9539
 
 - 我也觉得
 - claude代码写得好看，codex任务做的更到位
@@ -3329,7 +3329,7 @@
 
 #### 原文 L9690–L9699
 
-[回到原文件 L9690](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9690)
+回到原文件 L9690
 
 - 写了一晚上，好爽
 - claude和codex没有完全收敛的话，人类就应该直接介入下判断
@@ -3346,7 +3346,7 @@
 
 #### 原文 L9703–L9727
 
-[回到原文件 L9703](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9703)
+回到原文件 L9703
 
 - 我还是第一次trigger
 - 不如直接把spec丢给humanize
@@ -3375,7 +3375,7 @@
 
 #### 原文 L9735–L9754
 
-[回到原文件 L9735](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9735)
+回到原文件 L9735
 
 - 但是这个async其实没必要自动化对吧
 - 比如你要做一个10步的任务，针对前3步先出一个spec丢给humanize
@@ -3402,7 +3402,7 @@
 
 #### 原文 L9761–L9790
 
-[回到原文件 L9761](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9761)
+回到原文件 L9761
 
 - plan写完的那一个瞬间，我就知道代码已经完全写完了
 - 这说的是明确的构建项目的任务
@@ -3439,7 +3439,7 @@
 
 #### 原文 L9795–L9828
 
-[回到原文件 L9795](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9795)
+回到原文件 L9795
 
 - 4月18日00:56
 - Agent又不是人
@@ -3478,7 +3478,7 @@
 
 #### 原文 L9834–L9869
 
-[回到原文件 L9834](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9834)
+回到原文件 L9834
 
 - 如果你在一个"执行"中混杂了"讨论"
 - 本身就给上下文施加了很多噪声
@@ -3519,7 +3519,7 @@
 
 #### 原文 L9927–L9948
 
-[回到原文件 L9927](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:9927)
+回到原文件 L9927
 
 - 我不知道接下来一周我咋办
 - 换checkpoint有点吃力不讨好的
@@ -3547,7 +3547,7 @@
 
 #### 原文 L10320–L10330
 
-[回到原文件 L10320](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:10320)
+回到原文件 L10320
 
 - ??????????????
 - 它只通过看humanize的代码
@@ -3567,7 +3567,7 @@
 
 #### 原文 L10765–L10783
 
-[回到原文件 L10765](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:10765)
+回到原文件 L10765
 
 - 他这个handoff还有点东西，会把asset/聊天记录和一个sys prompt发过去
 - 我觉得网页端就brainstorm—个viz的框架
@@ -3590,7 +3590,7 @@
 
 #### 原文 L10920–L10940
 
-[回到原文件 L10920](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:10920)
+回到原文件 L10920
 
 - 这是humanize精妙的设计
 - Luke:怎么还有考试环节.
@@ -3616,7 +3616,7 @@
 
 #### 原文 L11206–L11219
 
-[回到原文件 L11206](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11206)
+回到原文件 L11206
 
 - 进提案。
 - 在覆盖8敌不同规模LLM和3类Agent Harness
@@ -3637,7 +3637,7 @@
 
 #### 原文 L11233–L11241
 
-[回到原文件 L11233](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11233)
+回到原文件 L11233
 
 - 上海交大IPADS开源
 - SkVM: ŁAgent
@@ -3653,7 +3653,7 @@
 
 #### 原文 L11283–L11305
 
-[回到原文件 L11283](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11283)
+回到原文件 L11283
 
 - 4月19日14:17
 - 好奇，如果发现humanize很不对现在，一般应该怎么做
@@ -3682,7 +3682,7 @@
 
 #### 原文 L11330–L11372
 
-[回到原文件 L11330](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11330)
+回到原文件 L11330
 
 - https://github.com/gyy0592/claude-config/blob/main/set_claude.sh
 - 大概做法就是 system prompt append一句话让他要去记录文档文档规则再写到别的一些地方让他每次记录的时候读
@@ -3734,7 +3734,7 @@
 
 #### 原文 L11486–L11536
 
-[回到原文件 L11486](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11486)
+回到原文件 L11486
 
 - 又是哪一位群友的功劳
 - https://github.com/Yeachan-Heo/oh-my-claudecode群主研究过这个吗，可以混合编排 claude/codex/
@@ -3791,7 +3791,7 @@
 
 #### 原文 L11568–L11588
 
-[回到原文件 L11568](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11568)
+回到原文件 L11568
 
 - 4月20日02:08
 - 话说有时候agent team希望他开几个东西并行干活
@@ -3819,7 +3819,7 @@
 
 #### 原文 L11596–L11617
 
-[回到原文件 L11596](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11596)
+回到原文件 L11596
 
 - 哦我知道了……
 - 你是不是说用humanize搭网页应用的时候
@@ -3847,7 +3847,7 @@
 
 #### 原文 L11717–L11729
 
-[回到原文件 L11717](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11717)
+回到原文件 L11717
 
 - https://zhuanlan.zhihu.com/p/2029255624676972220
 - 这个我觉得很有启发性啊，可能可以做一个专注research任务的humanize
@@ -3867,7 +3867,7 @@
 
 #### 原文 L11745–L11755
 
-[回到原文件 L11745](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11745)
+回到原文件 L11745
 
 - 刘诗楠:
 - 我准备搞一个以这个为指导思想的humanize分支，也许这个是探索类型的subagent更好的一个想法@刘思皓
@@ -3884,7 +3884,7 @@
 
 #### 原文 L11768–L11785
 
-[回到原文件 L11768](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11768)
+回到原文件 L11768
 
 - 刘诗楠：原来如此，那会比较多吗这些规则
 - 所以我一直希望可以有这么一个东西：我许愿了之后，某个agent帮我变成10种猜我心思的出来的我真实想的
@@ -3907,7 +3907,7 @@
 
 #### 原文 L11877–L11890
 
-[回到原文件 L11877](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11877)
+回到原文件 L11877
 
 - 它能不能俩月写完
 - 可以的话，那humanize就能一晚上写完
@@ -3928,7 +3928,7 @@
 
 #### 原文 L11966–L11997
 
-[回到原文件 L11966](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:11966)
+回到原文件 L11966
 
 - CROSSOVER
 - 我觉得是根据你觉得项目对模型来说难度多大来决定plan检查的多小心
@@ -3964,7 +3964,7 @@
 
 #### 原文 L12013–L12024
 
-[回到原文件 L12013](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12013)
+回到原文件 L12013
 
 - 我用的最多就是这个
 - NV 周耀阳: 我把这个 skill 从 sup 删了
@@ -3983,7 +3983,7 @@
 
 #### 原文 L12043–L12072
 
-[回到原文件 L12043](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12043)
+回到原文件 L12043
 
 - 互相矛盾的地方。每次遇到这种模糊场合，Al的 CoT (Chain of Thought) 都会产生一大串”
 - 具体情况具体分析”的推理，它要阅读更多文件来确定优先级，理解上下文来猜测人类的真实
@@ -4020,7 +4020,7 @@
 
 #### 原文 L12107–L12132
 
-[回到原文件 L12107](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12107)
+回到原文件 L12107
 
 - 构和品味相关的规则，只保留了相对精确，可执行性...
 - 因为最近cc的降智都是工具链和系统提示词影响的，a/改了cc默认的effort策略
@@ -4052,7 +4052,7 @@
 
 #### 原文 L12267–L12281
 
-[回到原文件 L12267](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12267)
+回到原文件 L12267
 
 - 郑权:其实现在虚宝AI的维护已经高度自动化了
 - 我的agent已经可以给我自动维护网站赚钱了
@@ -4073,7 +4073,7 @@
 
 #### 原文 L12412–L12427
 
-[回到原文件 L12412](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12412)
+回到原文件 L12412
 
 - 我挺喜欢GPT修bug的，会想想想想想半天然后改几行修好了
 - 但是官方客户端就没有这个现象，GPT没那么专注，Claude也没那么发散，我在想是不是被自己的harness限制住了
@@ -4096,7 +4096,7 @@
 
 #### 原文 L12442–L12451
 
-[回到原文件 L12442](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12442)
+回到原文件 L12442
 
 - 下个版本
 - 阮震元(Zain):humanize能有一个general的coder
@@ -4113,7 +4113,7 @@
 
 #### 原文 L12537–L12549
 
-[回到原文件 L12537](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12537)
+回到原文件 L12537
 
 - 就是时间变久了
 - 最近强制claude多用subagent
@@ -4133,7 +4133,7 @@
 
 #### 原文 L12632–L12650
 
-[回到原文件 L12632](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12632)
+回到原文件 L12632
 
 - simpilfy能让他跑个20分钟。
 - humanize结构化简化代码，是不是能让他跑个几个小时，把仓库里所有代码全部简化一遍。
@@ -4155,7 +4155,7 @@
 
 #### 原文 L12714–L12732
 
-[回到原文件 L12714](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12714)
+回到原文件 L12714
 
 - 我看的头都炸了
 - 结果他sub agent还是去调用4.7
@@ -4181,7 +4181,7 @@
 
 #### 原文 L12758–L12772
 
-[回到原文件 L12758](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12758)
+回到原文件 L12758
 
 - 伪代码
 - 开worktree写poc
@@ -4202,7 +4202,7 @@
 
 #### 原文 L12808–L13020
 
-[回到原文件 L12808](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:12808)
+回到原文件 L12808
 
 - 好吧，知识盲区了
 - 我发现我刚刚测试humanize codex，让他给我写一个hello world，然后现在已经跑到round4了还没有accept
@@ -4403,7 +4403,7 @@
 
 #### 原文 L13045–L13059
 
-[回到原文件 L13045](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13045)
+回到原文件 L13045
 
 - 所以我觉得要真的让weak to strong能work，并行策略一定是关键
 - 今天那个Kimi 2.6一口气跑300个Agent是啥意思啊
@@ -4424,7 +4424,7 @@
 
 #### 原文 L13067–L13086
 
-[回到原文件 L13067](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13067)
+回到原文件 L13067
 
 - 4月21日22:24
 - kimi glm >> minimax
@@ -4451,7 +4451,7 @@
 
 #### 原文 L13094–L13112
 
-[回到原文件 L13094](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13094)
+回到原文件 L13094
 
 - 翁大爷的狗@Rakuten: gemini deep 很明确的在blog
 - 里说了是通过并行的
@@ -4475,7 +4475,7 @@
 
 #### 原文 L13130–L13145
 
-[回到原文件 L13130](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13130)
+回到原文件 L13130
 
 - • 输出是不是 answer-only targets
 - • 用的是不是你以为的 prompt yaml
@@ -4497,7 +4497,7 @@
 
 #### 原文 L13161–L13178
 
-[回到原文件 L13161](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13161)
+回到原文件 L13161
 
 - Post your reply
 - 感觉没有能力用humanize
@@ -4524,7 +4524,7 @@
 
 #### 原文 L13188–L13196
 
-[回到原文件 L13188](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13188)
+回到原文件 L13188
 
 - 公开网络上有大把的最佳实践可以参考
 - humanize太伟大了，基本上最核心的最精练的harness经验都在这里了
@@ -4533,14 +4533,14 @@
 - 它已经进入生命末期了
 - "简单"，应该是所有harness flow最需要追求的第一性的目标
 - humanize现在已经有比较多adhoc的东西了
-- [09:11:51 PDT] [-/github.com/Sih
+- [09:11:51 PDT] -/github.com/Sih
 - sihao sihao 87 Apr 21 08:30
 
 ---
 
 #### 原文 L13202–L13217
 
-[回到原文件 L13202](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13202)
+[回到原文件 L13202
 
 - 19 Apr 21 08:30
 - 这是现在的humanize2
@@ -4562,7 +4562,7 @@
 
 #### 原文 L13255–L13326
 
-[回到原文件 L13255](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13255)
+回到原文件 L13255
 
 - 长长的pipeline自动化
 - 4月22日08:16
@@ -4643,7 +4643,7 @@
 
 #### 原文 L13704–L13720
 
-[回到原文件 L13704](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13704)
+回到原文件 L13704
 
 - 刘思皓:写一个tool call之前会插入进去
 - 哦你的工作是被subagent干的对吧
@@ -4666,7 +4666,7 @@
 
 #### 原文 L13750–L13778
 
-[回到原文件 L13750](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13750)
+回到原文件 L13750
 
 - 我更倾向于把 gen-idea 产出的 idea 先作为 prompt，交给 si
 - 轮。这个prompt甚至可以专门设计成“带着若干问题去研究
@@ -4700,7 +4700,7 @@
 
 #### 原文 L13852–L13891
 
-[回到原文件 L13852](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13852)
+回到原文件 L13852
 
 - 4月23日18:10
 - 想请教一下，如果第一次humanize结束了，我要进行下一组任务了。是不是需要重新开一组新的humanize来改
@@ -4746,7 +4746,7 @@
 
 #### 原文 L13960–L14315
 
-[回到原文件 L13960](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:13960)
+回到原文件 L13960
 
 - 陈仁泽-pku:但这个本身就是比较困难的事情
 - 文档越多降智越厉害是你说的
@@ -5103,7 +5103,7 @@
 
 #### 原文 L14335–L14357
 
-[回到原文件 L14335](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14335)
+回到原文件 L14335
 
 - 我昨天还和@Shiyi在讨论
 - 刘思皓: 当你意识到agentic flow本身其实是一个PL问
@@ -5134,7 +5134,7 @@
 
 #### 原文 L14517–L14531
 
-[回到原文件 L14517](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14517)
+回到原文件 L14517
 
 - 4月24日06:15
 - 编译器/PL只是个思想模型
@@ -5155,7 +5155,7 @@
 
 #### 原文 L14575–L14602
 
-[回到原文件 L14575](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14575)
+回到原文件 L14575
 
 - 其实就是把workflow放进一个约束系统里
 - 纯skill这种自然语言描述的flow太放松了
@@ -5188,7 +5188,7 @@
 
 #### 原文 L14616–L14632
 
-[回到原文件 L14616](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14616)
+回到原文件 L14616
 
 - 我也不知道为什么最近sonnet4.5在智障榜评价那么高，但是我觉得它开脑洞和计划其实都不太行，应该按照模型
 - 再单独降个权（
@@ -5210,7 +5210,7 @@
 
 #### 原文 L14636–L14650
 
-[回到原文件 L14636](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14636)
+回到原文件 L14636
 
 - 高端的降智只需要朴素的手法
 - IF越强的模型，这种不过脑子的prompt影响越明显...….
@@ -5231,7 +5231,7 @@
 
 #### 原文 L14655–L14664
 
-[回到原文件 L14655](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14655)
+回到原文件 L14655
 
 - · Agent 能力大幅提高：相比用代模型.
 - DeepSeek-V4-Pro 的 Agent 能力壁普理
@@ -5247,7 +5247,7 @@
 
 #### 原文 L14986–L14997
 
-[回到原文件 L14986](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:14986)
+回到原文件 L14986
 
 - 小红书
 - harness is the key to use agents
@@ -5266,7 +5266,7 @@
 
 #### 原文 L15061–L15071
 
-[回到原文件 L15061](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15061)
+回到原文件 L15061
 
 - 老马买了cursor如果能坐稳第三我觉得就是赚了
 - 问题是 cursor 25 前都是 harness 的反面啊
@@ -5286,7 +5286,7 @@
 
 #### 原文 L15290–L15330
 
-[回到原文件 L15290](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15290)
+回到原文件 L15290
 
 - gpt套餐性价比高的有推荐吗
 - 4月26日00:27
@@ -5333,7 +5333,7 @@
 
 #### 原文 L15366–L15382
 
-[回到原文件 L15366](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15366)
+回到原文件 L15366
 
 - 看起来1M效果还不错
 - Long-context retrievsi
@@ -5356,7 +5356,7 @@
 
 #### 原文 L15430–L15437
 
-[回到原文件 L15430](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15430)
+回到原文件 L15430
 
 - hb，不过v3在这个时间点确实还是有点烂了
 - 我发现了humanize数据飞轮的正确用法
@@ -5373,7 +5373,7 @@
 
 #### 原文 L15438–L15720
 
-[回到原文件 L15438](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15438)
+回到原文件 L15438
 
 - 4月27日00:27
 - 上哪里去找这么高质量的超长时间多轮开发方法论全记录
@@ -5652,7 +5652,7 @@
 
 #### 原文 L15915–L15929
 
-[回到原文件 L15915](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:15915)
+回到原文件 L15915
 
 - 4月28日10:25
 - operation blocked by hook:
@@ -5674,7 +5674,7 @@
 
 #### 原文 L16051–L16073
 
-[回到原文件 L16051](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16051)
+回到原文件 L16051
 
 - GPT-5.5 xhigh is thorough — found 8 real issues! Much more rigorous than GPT-5.4.
 - 用的是纯codex版humanize
@@ -5704,7 +5704,7 @@
 
 #### 原文 L16143–L16162
 
-[回到原文件 L16143](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16143)
+回到原文件 L16143
 
 - superpowers 似乎把一些 humanize 的方法论融合进来了，也加了 review + revice
 - 刘思皓: tune gpu kernel 修fpga啥的
@@ -5730,7 +5730,7 @@
 
 #### 原文 L16215–L16228
 
-[回到原文件 L16215](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16215)
+回到原文件 L16215
 
 - 那玩意是非常糟糕的设计
 - Horace: superpowers 那个gen plan 基本上把代码写
@@ -5751,7 +5751,7 @@
 
 #### 原文 L16233–L16252
 
-[回到原文件 L16233](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16233)
+回到原文件 L16233
 
 - 就是不需要构建繁杂多智能体系统，只需要维护几个基本结构，然后剩下的东西交给scalinglaw
 - 其实我觉得role based multi-agent是一个很懒的设计
@@ -5778,7 +5778,7 @@
 
 #### 原文 L16269–L16320
 
-[回到原文件 L16269](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16269)
+回到原文件 L16269
 
 - 还会遗留一堆 stale的 md 里面有 代码
 - Horace: superpowers 那个gen plan 基本上把代码写
@@ -5796,7 +5796,7 @@
 - 在不同的开发阶段，要么纯概念描述，要么纯代码描述
 - 如果非要在概念阶段描述代码流程，建议伪代码
 - 4月29日02:36
-- eToolUse:Bash hook error: [${Cl
+- eToolUse:Bash hook error: ${Cl
 - Blocked
 - ommits should stay local - no neet
 - will handle commits locally until
@@ -5830,7 +5830,7 @@
 
 #### 原文 L16349–L16363
 
-[回到原文件 L16349](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16349)
+[回到原文件 L16349
 
 - kimi review 深度我个人体验有 gpt 级，但是有点过度 review，什么重要的不重要的甚至 typo 都给你通通列出来
 - 能开票跟我讲吧，长期有一些购买需求
@@ -5850,7 +5850,7 @@
 
 #### 原文 L16379–L16389
 
-[回到原文件 L16379](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16379)
+回到原文件 L16379
 
 - 嗯应该是，只是因为我 vibe harness 然后另外一个 model somehow觉得它可以关掉 kimi 的 thinking 来省钱（
 - coding。Gemini 就很迷，之前我用的时候他就是个大傻逼。但是这两天我让各个Al vibe了一个去爬每小时每天跑
@@ -5865,7 +5865,7 @@
 
 #### 原文 L16453–L16467
 
-[回到原文件 L16453](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16453)
+回到原文件 L16453
 
 - Kimi K2.6 vs Claude Design
 - 今天被夸了[萌萌哒R] prompt有
@@ -5889,7 +5889,7 @@
 
 #### 原文 L16790–L16835
 
-[回到原文件 L16790](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16790)
+回到原文件 L16790
 
 - 因为我自己都没跑几轮
 - 不过如果有人真的愿意用爱发电可以私戳我
@@ -5938,7 +5938,7 @@
 
 #### 原文 L16941–L16966
 
-[回到原文件 L16941](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16941)
+回到原文件 L16941
 
 - 牛逼啊
 - 泽文: 从零到交付：Agent 协作开发 Triton
@@ -5968,7 +5968,7 @@
 
 #### 原文 L16970–L16990
 
-[回到原文件 L16970](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16970)
+回到原文件 L16970
 
 - 4月30日23:25
 - 4月30日23:25
@@ -5994,7 +5994,7 @@
 
 #### 原文 L16993–L17015
 
-[回到原文件 L16993](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:16993)
+回到原文件 L16993
 
 - 5月1日01:07
 - agent team 用个一两天，基本上所有agent的都是疯掉的状态，全是stale的信息
@@ -6023,7 +6023,7 @@
 
 #### 原文 L17044–L17067
 
-[回到原文件 L17044](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17044)
+回到原文件 L17044
 
 - 都是错的
 - 现在humanize平均—天被 clone 200次
@@ -6053,7 +6053,7 @@
 
 #### 原文 L17170–L17180
 
-[回到原文件 L17170](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17170)
+回到原文件 L17170
 
 - 5月1日06:33
 - 我只要不起humanize，每天正常就是500M上下
@@ -6071,7 +6071,7 @@
 
 #### 原文 L17229–L17240
 
-[回到原文件 L17229](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17229)
+回到原文件 L17229
 
 - humanize有没有token优化策略，昨晚跑—个loop花了1.5B
 - codex原生支持ralph loop了，来试试
@@ -6090,7 +6090,7 @@
 
 #### 原文 L17524–L17570
 
-[回到原文件 L17524](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17524)
+回到原文件 L17524
 
 - 这是否是一种特别广义的 SMT
 - exactly
@@ -6135,7 +6135,7 @@
 
 #### 原文 L17742–L17797
 
-[回到原文件 L17742](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17742)
+回到原文件 L17742
 
 - 可以可以主要是经常晚上跑然后早上起来发现codex review改了很多其他代码
 - 刘思皓:你要是想跳过后一个，直接esc就好了
@@ -6195,7 +6195,7 @@
 
 #### 原文 L17844–L17861
 
-[回到原文件 L17844](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:17844)
+回到原文件 L17844
 
 - 香港科技大学研究助理教授徐策羽:我一般直接喂
 - humanize出来的plan效果就不错
@@ -6220,7 +6220,7 @@
 
 #### 原文 L18076–L18089
 
-[回到原文件 L18076](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18076)
+回到原文件 L18076
 
 - 时，就遭不住了
 - shineZ: 不用 humanize的3开太累了
@@ -6241,7 +6241,7 @@
 
 #### 原文 L18165–L18179
 
-[回到原文件 L18165](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18165)
+回到原文件 L18165
 
 - 这种拟合本身就是一种压缩
 - 不我这里说的调度专指agents节点可通信的边
@@ -6264,7 +6264,7 @@
 
 #### 原文 L18294–L18431
 
-[回到原文件 L18294](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18294)
+回到原文件 L18294
 
 - nb
 - (我刚给自己加上 multiagent dream
@@ -6401,7 +6401,7 @@
 
 #### 原文 L18436–L18466
 
-[回到原文件 L18436](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18436)
+回到原文件 L18436
 
 - 原来还不到两个月
 - 我感觉记忆系统里面最难做的东西是如何判断“过时”这个概念
@@ -6440,7 +6440,7 @@
 
 #### 原文 L18601–L18614
 
-[回到原文件 L18601](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18601)
+回到原文件 L18601
 
 - 5月9日04:37
 - 你是不是忘记在humanize plan里面说：请用superpowers的opus subagent-driven并且遵循tdd干活
@@ -6461,7 +6461,7 @@
 
 #### 原文 L18630–L18643
 
-[回到原文件 L18630](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18630)
+回到原文件 L18630
 
 - 5月9日06:45
 - subagent driven不太行，稍微弱一点的model经常看到subagent的output就开始自己干或者跳过review了
@@ -6481,7 +6481,7 @@
 
 #### 原文 L18725–L18737
 
-[回到原文件 L18725](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18725)
+回到原文件 L18725
 
 - 泽文：我在想，能不能把spec的复杂度变成渐进式的，
 - 我重新反思了一下“白天写spec，晚上转humanize”这个模式
@@ -6501,7 +6501,7 @@
 
 #### 原文 L18786–L18912
 
-[回到原文件 L18786](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18786)
+回到原文件 L18786
 
 - 我一直在群里建议这么做的呀，能一整天不发生任何压缩
 - Canaan:如果所有的coding操作都让subagent来处
@@ -6624,7 +6624,7 @@
 
 #### 原文 L18924–L18961
 
-[回到原文件 L18924](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:18924)
+回到原文件 L18924
 
 - 尽量做到3，1和2就靠你了
 - 白天写完一个巨型spec起humanize对我心智压力太大，最后还不如一步一步交互式地构建，这样我每一步都知道它
@@ -6670,7 +6670,7 @@
 
 #### 原文 L19090–L19197
 
-[回到原文件 L19090](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19090)
+回到原文件 L19090
 
 - 5月10日22:57
 - 最近要毕业+h2开发比较紧张，pr我都没什么空看，我给你maintainer权限吧
@@ -6782,7 +6782,7 @@
 
 #### 原文 L19198–L19200
 
-[回到原文件 L19198](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19198)
+回到原文件 L19198
 
 - 5月11日00:32
 - @Lurker 佬这个每round 1-2 AC相比于之前的每round把所有AC铺开有明显的行为改善吗，感觉现在rlcr跑起来
@@ -6792,7 +6792,7 @@
 
 #### 原文 L19434–L19443
 
-[回到原文件 L19434](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19434)
+回到原文件 L19434
 
 - 我的用法不对么，在codex cli里直接call .sh?
 - 纯codex是codex build codex review，直接跟它说启动humanize loop就行
@@ -6811,7 +6811,7 @@
 
 #### 原文 L19446–L19463
 
-[回到原文件 L19446](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19446)
+回到原文件 L19446
 
 - 5月12日02:49
 - 让codex给你装纯codex版humanize
@@ -6836,7 +6836,7 @@
 
 #### 原文 L19472–L19562
 
-[回到原文件 L19472](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19472)
+回到原文件 L19472
 
 - 想来想去, h2本质就是个managed agents with static rule check
 - 但我感觉本质障碍还是没有太解决:怎么提高人类的掌控度
@@ -6930,7 +6930,7 @@
 
 #### 原文 L19790–L19808
 
-[回到原文件 L19790](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19790)
+回到原文件 L19790
 
 - 不换头像
 - [install-skills] repo root: /tmp/tmp.6QXvlKbKRr/humanize
@@ -6956,7 +6956,7 @@
 
 #### 原文 L19880–L19972
 
-[回到原文件 L19880](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19880)
+回到原文件 L19880
 
 - 你依然可以—skip-quiz
 - 5月12日 22:47
@@ -7053,7 +7053,7 @@
 
 #### 原文 L19973–L19981
 
-[回到原文件 L19973](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:19973)
+回到原文件 L19973
 
 - 5月13日00:11
 - 1. 重复人类的设计，看看他是不是记得自己设计过什么
@@ -7069,7 +7069,7 @@
 
 #### 原文 L20124–L20172
 
-[回到原文件 L20124](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20124)
+回到原文件 L20124
 
 - TPhe
 - humanize已经是去年11-12月的过时idea了
@@ -7124,7 +7124,7 @@
 
 #### 原文 L20179–L20203
 
-[回到原文件 L20179](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20179)
+回到原文件 L20179
 
 - 有什么项目是用灵台写的吗
 - 我觉得毕竟不是coding agent
@@ -7156,7 +7156,7 @@
 
 #### 原文 L20327–L20350
 
-[回到原文件 L20327](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20327)
+回到原文件 L20327
 
 - 我觉得html是给人看的，然后人能看懂并理解，就行了，最后再确保html和plan.md的一致性即刻
 - 会浪费一些Context，理解倒是没啥困难吧
@@ -7185,7 +7185,7 @@
 
 #### 原文 L20374–L20401
 
-[回到原文件 L20374](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20374)
+回到原文件 L20374
 
 - 我们需要的其实是如下类型的东西：一个结构化的文件格式：
 - 1. 机器(脚本)读写(结构化文档)
@@ -7218,7 +7218,7 @@
 
 #### 原文 L20455–L20486
 
-[回到原文件 L20455](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20455)
+回到原文件 L20455
 
 - t -  - //:da
 - subworktree 跑两轮轻量级 RLCR loop 探索可行性，然后把不同 exploration 的内容总结成一个新的 final idea 给
@@ -7256,7 +7256,7 @@
 
 #### 原文 L20580–L20611
 
-[回到原文件 L20580](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20580)
+回到原文件 L20580
 
 - session manager
 - 最好的传递上下文方式就是直接告诉cx那个cc的session id
@@ -7295,7 +7295,7 @@
 
 #### 原文 L20651–L20695
 
-[回到原文件 L20651](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20651)
+回到原文件 L20651
 
 - 其实h2最后一个关键点我前天才想明白
 - 就是层级抽样考试
@@ -7343,7 +7343,7 @@
 
 #### 原文 L20733–L20750
 
-[回到原文件 L20733](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20733)
+回到原文件 L20733
 
 - 5月14日00:15
 - 相信Agent自己本身的能力
@@ -7366,7 +7366,7 @@
 
 #### 原文 L20759–L20790
 
-[回到原文件 L20759](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20759)
+回到原文件 L20759
 
 - 一样，我甚至觉得v4pro需要暖
 - 机，先刷个两三百K的context...
@@ -7405,7 +7405,7 @@
 
 #### 原文 L20971–L20994
 
-[回到原文件 L20971](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:20971)
+回到原文件 L20971
 
 - 4o 真的啥都能做，有啥不行 tune tune prompt 就行了
 - 不用 tune prompt 的 AI 不可能是 AGI 的
@@ -7433,7 +7433,7 @@
 
 #### 原文 L21025–L21033
 
-[回到原文件 L21025](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21025)
+回到原文件 L21025
 
 - 5月14日16:23
 - plan里的defer，reviewer不能识别到?
@@ -7451,7 +7451,7 @@
 
 #### 原文 L21131–L21145
 
-[回到原文件 L21131](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21131)
+回到原文件 L21131
 
 - 你这个是网页版对吧
 - Licheng:第一次把claude的context上限击穿了原
@@ -7472,7 +7472,7 @@
 
 #### 原文 L21376–L21388
 
-[回到原文件 L21376](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21376)
+回到原文件 L21376
 
 - 刘思皓: 我就直接截图发给它
 - 刘思皓: 我真的觉得必须要把Humanize1+2写成paper
@@ -7492,7 +7492,7 @@
 
 #### 原文 L21429–L21435
 
-[回到原文件 L21429](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21429)
+回到原文件 L21429
 
 - Humanize 带来的Codex使用范式变
 - 化，解锁 Agent 优化 kernel 上限
@@ -7507,7 +7507,7 @@
 
 #### 原文 L21738–L21752
 
-[回到原文件 L21738](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21738)
+回到原文件 L21738
 
 - 更便宜的 review 估计都够了，
 - kimi和glm比降智4.7都差不少用了快一个月了
@@ -7528,7 +7528,7 @@
 
 #### 原文 L21875–L21940
 
-[回到原文件 L21875](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:21875)
+回到原文件 L21875
 
 - 我感觉现在agent框架就是很难ablate，本身也有一定随机性
 - 刘思皓:我开发h2得一次性起3-10个rlcr在本地测试
@@ -7597,7 +7597,7 @@
 
 #### 原文 L22098–L22125
 
-[回到原文件 L22098](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22098)
+回到原文件 L22098
 
 - 5月17日07:10
 - https://github.com/PolyArch/humanize/tree/h2-dev
@@ -7628,12 +7628,12 @@
 
 #### 原文 L22158–L22186
 
-[回到原文件 L22158](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22158)
+回到原文件 L22158
 
 - AI
 - UI 是次要的，humanize1 的核心是我觉得最宝贵的
 - 蒋炎岩@NJU: 我以前是这样实现类似humanize的功
-- 能的：直接让他对一些关键的flow给[alternative1|a...
+- 能的：直接让他对一些关键的flow给alternative1|a...
 - 5月17日12:31
 - h2是用ts写的吗
 - 我以为用rust了
@@ -7664,7 +7664,7 @@
 
 #### 原文 L22220–L22236
 
-[回到原文件 L22220](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22220)
+[回到原文件 L22220
 
 - 开源项目如果有用的话第一条曲线是会有人自主传播
 - Lurker:最近冒出了很多humanize相关的文章，群友
@@ -7686,7 +7686,7 @@
 
 #### 原文 L22343–L22364
 
-[回到原文件 L22343](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22343)
+回到原文件 L22343
 
 - 就像数据蒸馏是模型厂的核心工种一样（x
 - flow market 加上配套的flow benchmark和flow profiling
@@ -7711,7 +7711,7 @@
 
 #### 原文 L22422–L22437
 
-[回到原文件 L22422](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22422)
+回到原文件 L22422
 
 - 5月17日 20:30
 - 话说agentmemory这个东西有人用过吗
@@ -7734,7 +7734,7 @@
 
 #### 原文 L22454–L22466
 
-[回到原文件 L22454](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22454)
+回到原文件 L22454
 
 - 报一下。谢谢。
 - Prompt:
@@ -7754,7 +7754,7 @@
 
 #### 原文 L22572–L22596
 
-[回到原文件 L22572](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22572)
+回到原文件 L22572
 
 - 老登企业的对接画像即使研发都很难绷
 - 但能确认bug，有权限改核心云服务代码，我感觉应该是内包吧
@@ -7785,7 +7785,7 @@
 
 #### 原文 L22603–L22612
 
-[回到原文件 L22603](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22603)
+回到原文件 L22603
 
 - 或者你可以说flow是模型的“现实世界RL反馈”
 - 搞个Meta flow，基于模型和工具调试出对应的 specific flow
@@ -7804,7 +7804,7 @@
 
 #### 原文 L22820–L22830
 
-[回到原文件 L22820](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22820)
+回到原文件 L22820
 
 - 刘思皓: 我发现humanize的rlcr完全不适合搞开放式的
 - 优化任务
@@ -7823,7 +7823,7 @@
 
 #### 原文 L22914–L22926
 
-[回到原文件 L22914](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22914)
+回到原文件 L22914
 
 - 巨型审查委员会......让我想到了一堆领导领导一个干活儿的大头兵的场景
 - 刘思皓:他们在内部fork了一个humanize，然后扩展
@@ -7843,7 +7843,7 @@
 
 #### 原文 L22972–L22980
 
-[回到原文件 L22972](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:22972)
+回到原文件 L22972
 
 - 5月19日11:09
 - 开一下codex权限
@@ -7859,7 +7859,7 @@
 
 #### 原文 L23017–L23045
 
-[回到原文件 L23017](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23017)
+回到原文件 L23017
 
 - 5月19日22:34
 - 「你可以用/goal clear清掉。
@@ -7896,7 +7896,7 @@
 
 #### 原文 L23259–L23271
 
-[回到原文件 L23259](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23259)
+回到原文件 L23259
 
 - cc是真的敢赌
 - 在给公司分享humanize时我也在想harness的意义，感觉就是要搞AI接管流
@@ -7916,7 +7916,7 @@
 
 #### 原文 L23353–L23375
 
-[回到原文件 L23353](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23353)
+回到原文件 L23353
 
 - ·以会诺为中心，而不是以Bot为中心。会话本身犹是协作边界、参与者、可见消息、Actor唤醒、执行上
 - 下文和记忆接力都围绕它展开。
@@ -7946,7 +7946,7 @@
 
 #### 原文 L23811–L23823
 
-[回到原文件 L23811](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23811)
+回到原文件 L23811
 
 - 这波怪我
 - humanize永不下班!
@@ -7963,7 +7963,7 @@
 
 #### 原文 L23884–L23896
 
-[回到原文件 L23884](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23884)
+回到原文件 L23884
 
 - amd没人搞humanize吗这样怎么和nv打
 - humanize不止针对nv卡哇
@@ -7982,7 +7982,7 @@
 
 #### 原文 L23951–L23967
 
-[回到原文件 L23951](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:23951)
+回到原文件 L23951
 
 - 泽文: 我之前在 CLAUDE.md 写死了让cc调用哪些
 - mcp。感觉cc完全不听话，codex比较听话
@@ -8005,7 +8005,7 @@
 
 #### 原文 L24023–L24045
 
-[回到原文件 L24023](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24023)
+回到原文件 L24023
 
 - /nenory to edit
 - Context Usoge
@@ -8034,7 +8034,7 @@
 
 #### 原文 L24049–L24060
 
-[回到原文件 L24049](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24049)
+回到原文件 L24049
 
 - /nenory to edit
 - Context Usage
@@ -8052,7 +8052,7 @@
 
 #### 原文 L24089–L24108
 
-[回到原文件 L24089](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24089)
+回到原文件 L24089
 
 - 做狗
 - 我发现humanize自己跑着跑着会把.humanize这个文件放进.gitignore
@@ -8080,7 +8080,7 @@
 
 #### 原文 L24220–L24240
 
-[回到原文件 L24220](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24220)
+回到原文件 L24220
 
 - 这个flow这里是特指好
 - h2 flow吗
@@ -8108,7 +8108,7 @@
 
 #### 原文 L24363–L24391
 
-[回到原文件 L24363](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24363)
+回到原文件 L24363
 
 - Report has 7 concrete improvement suggestions. Surface to user and ask about filing a GitHub issue.
 - Exit reason: complete — all acceptance criteria met and code review passed (13 review rounds,
@@ -8144,7 +8144,7 @@
 
 #### 原文 L24628–L24640
 
-[回到原文件 L24628](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24628)
+回到原文件 L24628
 
 - 这个就是说humanize plan做好，然后只使用codex/goal来执行这个plan吗
 - 泽文：我发现，带有调试任务比较多的常见的loop，使
@@ -8163,7 +8163,7 @@
 
 #### 原文 L24737–L24902
 
-[回到原文件 L24737](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24737)
+回到原文件 L24737
 
 - 当年claude今年codex
 - 我觉得找这么个势头走下去
@@ -8323,7 +8323,7 @@
 
 #### 原文 L24903–L24920
 
-[回到原文件 L24903](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:24903)
+回到原文件 L24903
 
 - 5月22日00:12
 - Codex(98.9%) - Claude(1.1%) - All(100%)
@@ -8348,7 +8348,7 @@
 
 #### 原文 L25003–L25014
 
-[回到原文件 L25003](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25003)
+回到原文件 L25003
 
 - 5月22日00:43
 - 大家好，我今天想到了一个很好玩的东西，把humanize2自定义的agentic flow集成到LLVM中，编译LLVM的过程
@@ -8367,7 +8367,7 @@
 
 #### 原文 L25021–L25044
 
-[回到原文件 L25021](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25021)
+回到原文件 L25021
 
 - 我也
 - 泽文: 我最近比较高强度用的就是 humanize gen-plan
@@ -8398,7 +8398,7 @@
 
 #### 原文 L25428–L25441
 
-[回到原文件 L25428](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25428)
+回到原文件 L25428
 
 - 为啥有时候会这样
 - did you stop in the middle of an rlcr loop? because
@@ -8418,7 +8418,7 @@
 
 #### 原文 L25481–L25495
 
-[回到原文件 L25481](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25481)
+回到原文件 L25481
 
 - 5月22日17:12
 - Task 模型膨胀 I MVP 只做 clarification、progress、 artifa
@@ -8441,7 +8441,7 @@
 
 #### 原文 L25673–L25718
 
-[回到原文件 L25673](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25673)
+回到原文件 L25673
 
 - 还是codex好
 - 我最近在尝试用ai自己做自己的workflow但是不是完全自主化
@@ -8493,7 +8493,7 @@
 
 #### 原文 L25744–L25756
 
-[回到原文件 L25744](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25744)
+回到原文件 L25744
 
 - 5月24日09:01
 - 我必须承认humanize1已经完成了它的历史使命，在长程任务的定向实现上，codex的效果的确更好，但这里有几
@@ -8512,7 +8512,7 @@
 
 #### 原文 L25959–L25989
 
-[回到原文件 L25959](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25959)
+回到原文件 L25959
 
 - 5月24日22:12
 - woc，这个claude code新的workflow，真有点抄H2的意思啊。@刘思皓
@@ -8549,7 +8549,7 @@
 
 #### 原文 L25994–L26012
 
-[回到原文件 L25994](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:25994)
+回到原文件 L25994
 
 - 我丝毫不怀疑workflow EDA的能力能被训进下一代opus/mythos
 - 我觉得h2还有个大问题
@@ -8574,7 +8574,7 @@
 
 #### 原文 L26032–L26068
 
-[回到原文件 L26032](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26032)
+回到原文件 L26032
 
 - 5月24日23:01
 - agent输入法——你在知乎/微信公众号上应该已经看到过很多”agent输入法”的样例了
@@ -8616,7 +8616,7 @@
 
 #### 原文 L26107–L26117
 
-[回到原文件 L26107](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26107)
+回到原文件 L26107
 
 - 5月25日 09:05
 - 话说为什么humanize2不用lang graph之类的工具啊
@@ -8635,7 +8635,7 @@
 
 #### 原文 L26376–L26406
 
-[回到原文件 L26376](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26376)
+回到原文件 L26376
 
 - 夸张极了
 - 我现在能开并发了今天打100并发
@@ -8671,7 +8671,7 @@
 
 #### 原文 L26500–L26580
 
-[回到原文件 L26500](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26500)
+回到原文件 L26500
 
 - hmmmm
 - 但是他会偏离很多goal里面写的详细指令
@@ -8759,7 +8759,7 @@
 
 #### 原文 L26875–L27015
 
-[回到原文件 L26875](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:26875)
+回到原文件 L26875
 
 - 同意
 - Julian: 感觉mdx也可以的
@@ -8886,7 +8886,7 @@
 
 #### 原文 L27030–L27049
 
-[回到原文件 L27030](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27030)
+回到原文件 L27030
 
 - 为了让你快速on board
 - 同一个模型为啥要agent开会
@@ -8913,7 +8913,7 @@
 
 #### 原文 L27057–L27071
 
-[回到原文件 L27057](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27057)
+回到原文件 L27057
 
 - (上次开发大会看的1个卖600支持十几个一起陪伴
 - 如果另一个 agent 和当前 agent 都用了 150k codex context，我知道另一个 agent 有回答问题所需context，我会
@@ -8935,7 +8935,7 @@
 
 #### 原文 L27077–L27108
 
-[回到原文件 L27077](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27077)
+回到原文件 L27077
 
 - 吴自华 Gabriel: 多角色扮演这种
 - 比如宿主电脑上的gcc版本太低了，依赖版本冲突，100个agent可能有50个都需要用到这个工具，那互相交流不一定
@@ -8973,7 +8973,7 @@
 
 #### 原文 L27115–L27131
 
-[回到原文件 L27115](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27115)
+回到原文件 L27115
 
 - 5月26日12:21
 - 对，所以我说是理想情况下的“经验”，我没有推销这套工作流，你应该能看出来，我并不信任它
@@ -8997,7 +8997,7 @@
 
 #### 原文 L27145–L27188
 
-[回到原文件 L27145](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27145)
+回到原文件 L27145
 
 - 我觉得还是想要个goal pro
 - 所以我觉得，协作中agent产出的经验，可信度很低，一个agent写下的evidence越多只会误导其他agent一起全军覆没
@@ -9047,7 +9047,7 @@
 
 #### 原文 L27210–L27222
 
-[回到原文件 L27210](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27210)
+回到原文件 L27210
 
 - 请问omp全称是啥
 - oh-my-pi吧
@@ -9066,7 +9066,7 @@
 
 #### 原文 L27327–L27338
 
-[回到原文件 L27327](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27327)
+回到原文件 L27327
 
 - 5月26日20:24
 - 这个需要先装codex版的humanize吧?
@@ -9086,7 +9086,7 @@
 
 #### 原文 L27541–L27575
 
-[回到原文件 L27541](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27541)
+回到原文件 L27541
 
 - 看看herdr
 - 然后各家目前在agentic workflow上面的努力感觉在2个月左右的时间就会收敛
@@ -9125,7 +9125,7 @@
 
 #### 原文 L27579–L27590
 
-[回到原文件 L27579](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27579)
+回到原文件 L27579
 
 - 5月27日03:00
 - humanize我觉得还是需要回归它设计的本心：
@@ -9144,7 +9144,7 @@
 
 #### 原文 L27599–L27612
 
-[回到原文件 L27599](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27599)
+回到原文件 L27599
 
 - 看到了
 - Ligeng的KDA和 BBuf的AI-Infra-Auto-Driven-SKILLS
@@ -9165,7 +9165,7 @@
 
 #### 原文 L27688–L27707
 
-[回到原文件 L27688](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27688)
+回到原文件 L27688
 
 - - 想要发布招聘信息请直接联系群主。
 - 项目：https://github.com/PolyArch/humanize
@@ -9192,7 +9192,7 @@
 
 #### 原文 L27720–L27733
 
-[回到原文件 L27720](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27720)
+回到原文件 L27720
 
 - 5月27日06:06
 - 想问下为什么humanize 不默认在.humanize/plans下面写plan呢?每次手动输入都很麻烦
@@ -9215,7 +9215,7 @@
 
 #### 原文 L27881–L27904
 
-[回到原文件 L27881](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27881)
+回到原文件 L27881
 
 - 5月28日04:20
 - omp is soooooo good
@@ -9246,7 +9246,7 @@
 
 #### 原文 L27995–L28070
 
-[回到原文件 L27995](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:27995)
+回到原文件 L27995
 
 - 怎么看那张图
 - 5月28日08:56
@@ -9326,7 +9326,7 @@
 
 #### 原文 L28079–L28086
 
-[回到原文件 L28079](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28079)
+回到原文件 L28079
 
 - 但是我不能放出来
 - 1. agent 比人聪明
@@ -9341,7 +9341,7 @@
 
 #### 原文 L28130–L28149
 
-[回到原文件 L28130](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28130)
+回到原文件 L28130
 
 - 能够催生好多长程flow
 - 这东西 humanize 2/3 出来，人均 token 不得 10x /20x 啊
@@ -9366,7 +9366,7 @@
 
 #### 原文 L28194–L28207
 
-[回到原文件 L28194](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28194)
+回到原文件 L28194
 
 - 5月28日 09:57
 - 力*度。这种长程flow如果能够搞出一个x2-5效果的，运行时间哪怕x100都有人接受.
@@ -9387,7 +9387,7 @@
 
 #### 原文 L28400–L28411
 
-[回到原文件 L28400](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28400)
+回到原文件 L28400
 
 - 太差了。
 - 刘思皓:长程任务在人类学自己的题目上，codex能好
@@ -9405,7 +9405,7 @@
 
 #### 原文 L28600–L28632
 
-[回到原文件 L28600](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28600)
+回到原文件 L28600
 
 - 群公告
 - -本群话题为技术相关的AI/LLM开发相关工具、流程、心得。
@@ -9447,7 +9447,7 @@
 
 #### 原文 L28715–L28835
 
-[回到原文件 L28715](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:28715)
+回到原文件 L28715
 
 - 5月29日00:11
 - 这家添加设备有个bug一直没修
@@ -9565,7 +9565,7 @@
 
 #### 原文 L29070–L29077
 
-[回到原文件 L29070](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29070)
+回到原文件 L29070
 
 - 刘思皓:你可以直接说“XXX里面是我想的一个draft
 - idea,帮我用humanize的gen-plan带superpowers...
@@ -9580,7 +9580,7 @@
 
 #### 原文 L29236–L29277
 
-[回到原文件 L29236](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29236)
+回到原文件 L29236
 
 - Canaan:花里胡哨的动态
 - 看来还是不能opus主力，只能可以尝试下workflow，让opus做日常的维护者
@@ -9629,7 +9629,7 @@
 
 #### 原文 L29406–L29419
 
-[回到原文件 L29406](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29406)
+回到原文件 L29406
 
 - 那就是
 - 我们在分析感觉KernelWiki本身也是用humanize爬的（
@@ -9650,7 +9650,7 @@
 
 #### 原文 L29557–L29572
 
-[回到原文件 L29557](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29557)
+回到原文件 L29557
 
 - 感觉不对头
 - workflow 得有graph
@@ -9670,7 +9670,7 @@
 
 #### 原文 L29591–L29613
 
-[回到原文件 L29591](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29591)
+回到原文件 L29591
 
 - 2. 你需要引入动态调整审查的力度和时机，不能从头到尾强review类似humanize1)，也不能弱review(类似
 - goal)，需要控制judgement发生的时机
@@ -9698,7 +9698,7 @@
 
 #### 原文 L29627–L29649
 
-[回到原文件 L29627](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29627)
+回到原文件 L29627
 
 - “沟通导向任务动作”变成“我的任务是把产物A变成产物B”
 - Xiaotao: 哦哦明白了，导入context -> 在context中工
@@ -9730,7 +9730,7 @@
 
 #### 原文 L29650–L29655
 
-[回到原文件 L29650](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29650)
+回到原文件 L29650
 
 - 星期二11:50
 - call back—下
@@ -9745,7 +9745,7 @@
 
 #### 原文 L29699–L29726
 
-[回到原文件 L29699](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29699)
+回到原文件 L29699
 
 - 5月29日14:43
 - 这是Durable workflow 带checkponit的可会把任何skill转换为BPMN，你跑1000轮都是Reliable
@@ -9779,7 +9779,7 @@
 
 #### 原文 L29743–L29752
 
-[回到原文件 L29743](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29743)
+回到原文件 L29743
 
 - 合理啊
 - 然后我其实可以全局暂停存一个snapshot
@@ -9795,7 +9795,7 @@
 
 #### 原文 L29756–L29785
 
-[回到原文件 L29756](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29756)
+回到原文件 L29756
 
 - 有啥具体的case吗
 - 比如说用这个workflow跑出来的项目
@@ -9831,7 +9831,7 @@
 
 #### 原文 L29978–L29994
 
-[回到原文件 L29978](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:29978)
+回到原文件 L29978
 
 - 我的错，我问的可以再直接一点：
 - -我，造了Humanize，大家用humanize做了【一系列群公告可以看的公开案例】
@@ -9854,7 +9854,7 @@
 
 #### 原文 L30128–L30138
 
-[回到原文件 L30128](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30128)
+回到原文件 L30128
 
 - 我没太get到什么是harness infra啊
 - 就是支撑 Harness 的底层基础设施，比如 workflow 层的基础设施，或者 memory/knowledge层的基础设施
@@ -9871,7 +9871,7 @@
 
 #### 原文 L30144–L30154
 
-[回到原文件 L30144](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30144)
+回到原文件 L30144
 
 - 但这个能力越强越好，我觉得严肃软件开发更需要这样的模型能力
 - 我有一个模糊的感觉，未来 human-agent-agent-human 通信，paper是高质量的通信协议。
@@ -9888,7 +9888,7 @@
 
 #### 原文 L30235–L30249
 
-[回到原文件 L30235](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30235)
+回到原文件 L30235
 
 - aopt这个实验证明了只要能描述清楚
 - agent就能做好实验
@@ -9910,7 +9910,7 @@
 
 #### 原文 L30307–L30318
 
-[回到原文件 L30307](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30307)
+回到原文件 L30307
 
 - 5月29日23:31
 - 从我拿到cloud code的第一天起，我就都是dangerous permission
@@ -9931,7 +9931,7 @@
 
 #### 原文 L30350–L30362
 
-[回到原文件 L30350](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30350)
+回到原文件 L30350
 
 - 目前的dynamic workflow和humanize是兼容的吗 是否相当于在cc原生workflow之后加一层codex review
 - 5月30日02:47
@@ -9949,7 +9949,7 @@
 
 #### 原文 L30751–L30786
 
-[回到原文件 L30751](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30751)
+回到原文件 L30751
 
 - (对于单一项目来说)
 - 一个agent猛猛干一天能500刀左右
@@ -9984,7 +9984,7 @@
 
 #### 原文 L30825–L30837
 
-[回到原文件 L30825](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30825)
+回到原文件 L30825
 
 - 然后再看一下怎么修
 - 这个文档是humanize爬下来的吗
@@ -10004,7 +10004,7 @@
 
 #### 原文 L30857–L30882
 
-[回到原文件 L30857](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:30857)
+回到原文件 L30857
 
 - 刘思皓: 然后这恰好是一个寻找better kernel
 - 这俩项目都是humanize一波gen-plan，然后直接上codex/goal
@@ -10034,7 +10034,7 @@
 
 #### 原文 L31037–L31056
 
-[回到原文件 L31037](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31037)
+回到原文件 L31037
 
 - 5月30日20:06
 - 话说你们怎么解决 codex 打 patch一直导致代码堆积的问题
@@ -10061,7 +10061,7 @@
 
 #### 原文 L31083–L31097
 
-[回到原文件 L31083](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31083)
+回到原文件 L31083
 
 - 这个就是追问部分的实现，效果很好
 - 刘思皓: Agent 时代，Human 不能只做许愿
@@ -10085,7 +10085,7 @@
 
 #### 原文 L31167–L31189
 
-[回到原文件 L31167](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31167)
+回到原文件 L31167
 
 - 5月31日00:01
 - 我倒不是很喜欢c家原生workflow
@@ -10113,7 +10113,7 @@
 
 #### 原文 L31194–L31276
 
-[回到原文件 L31194](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31194)
+回到原文件 L31194
 
 - 码搜索器和基于org的plan生成追踪TODO、DONE...
 - workflow还有一个主要问题是reproducible，你做的好的workflow是可以分享和持续使用的，而且如果有相似的任
@@ -10203,7 +10203,7 @@
 
 #### 原文 L31303–L31337
 
-[回到原文件 L31303](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31303)
+回到原文件 L31303
 
 - org-mode作为一个开发23年的开源项目，它本身elisp扩展又强，我很多功能还没支持，但目前足够好用让你研究
 - 了。你可以看看看3月后的相关的记忆论文，基于org让你的实现很大幅减少，直接关注算法本身。
@@ -10244,7 +10244,7 @@
 
 #### 原文 L31344–L31388
 
-[回到原文件 L31344](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31344)
+回到原文件 L31344
 
 - 5月31日04:06
 - https://multi-agent.wiki/patterns/voting-ensemble
@@ -10296,7 +10296,7 @@
 
 #### 原文 L31413–L31423
 
-[回到原文件 L31413](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31413)
+回到原文件 L31413
 
 - subagent里面研究重点其实durable，fork resume都是durable层面的。workflow是走的图的，petgraph。近期
 - openai claude做的比较有技术一点就输，就是对session部分做snapshot，原理就是模型在信息膨胀的时候30%的
@@ -10313,7 +10313,7 @@
 
 #### 原文 L31466–L31483
 
-[回到原文件 L31466](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31466)
+回到原文件 L31466
 
 - 我理解两个是一个东西
 - 控制权和 context
@@ -10338,7 +10338,7 @@
 
 #### 原文 L31535–L31545
 
-[回到原文件 L31535](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31535)
+回到原文件 L31535
 
 - 我这个研究任务，4.8执行效果一般，但4.6可能也一般，因为以前没走到这个深度
 - 有意思的是，脱离代码上下文聊天，反而比cc带着代码上下文给我展开了更多方向
@@ -10356,7 +10356,7 @@
 
 #### 原文 L31549–L31562
 
-[回到原文件 L31549](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:31549)
+回到原文件 L31549
 
 - 不会思考更优的整体设计
 - 但我明显感觉它执行定向有界的探索任务表现更好
@@ -10380,7 +10380,7 @@
 
 #### 原文 L32036–L32052
 
-[回到原文件 L32036](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32036)
+回到原文件 L32036
 
 - 这是个值得用证据说话的对比题，正好两个具体担
 - "workflow",我用一个 workflow 并行去四个方向
@@ -10403,7 +10403,7 @@
 
 #### 原文 L32111–L32120
 
-[回到原文件 L32111](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32111)
+回到原文件 L32111
 
 - Ron Minsky discusses Jane Street's approach to Al adoption throughout their SDLC at Bug Bash 2026.
 - Ron stakes out their position that Al workflows should maximize human effectiveness and understanding
@@ -10420,7 +10420,7 @@
 
 #### 原文 L32133–L32146
 
-[回到原文件 L32133](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32133)
+回到原文件 L32133
 
 - https://arxiv.org/abs/2605.03822
 - https://github.com/tao3k/agent-semantic-languages-server 我就解决啊
@@ -10443,7 +10443,7 @@
 
 #### 原文 L32220–L32345
 
-[回到原文件 L32220](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32220)
+回到原文件 L32220
 
 - 6月2日07:08
 - ClaudeDevs
@@ -10573,7 +10573,7 @@
 
 #### 原文 L32379–L32390
 
-[回到原文件 L32379](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32379)
+回到原文件 L32379
 
 - 他的新实验
 - 我觉得harness要改成，让Al感受到和人类同等的对时间流逝的痛苦的感受
@@ -10592,7 +10592,7 @@
 
 #### 原文 L32398–L32413
 
-[回到原文件 L32398](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32398)
+回到原文件 L32398
 
 - 不清楚是上下文稀释还是训练数据的问题先解决眼下问题再说
 - 反正你就看结果一不一样吧
@@ -10612,7 +10612,7 @@
 
 #### 原文 L32613–L32634
 
-[回到原文件 L32613](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:32613)
+回到原文件 L32613
 
 - 感觉主要和你的agent running时间粒度相关
 - 同一个问题,图1是GPT图2是Ds,开头就就看出cot质量了
@@ -10637,7 +10637,7 @@
 
 #### 原文 L33097–L33149
 
-[回到原文件 L33097](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33097)
+回到原文件 L33097
 
 - 还在开发中
 - 奇迹的闪光迪迦: sihaoge哥的oh-my-humanize需要
@@ -10694,7 +10694,7 @@
 
 #### 原文 L33154–L33176
 
-[回到原文件 L33154](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33154)
+回到原文件 L33154
 
 - 刘思皓: 我考虑这样一个场景：1. 在项目开始前需要大
 - 规模探索，就需要并行点子生产机--参考humanize...
@@ -10718,7 +10718,7 @@
 
 #### 原文 L33180–L33205
 
-[回到原文件 L33180](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33180)
+回到原文件 L33180
 
 - 然后自己用 pyhon 写 workflow+ codex rpc 就还工作的挺好的，不过 await 确实差了点
 - 6月3日01:12
@@ -10750,7 +10750,7 @@
 
 #### 原文 L33287–L33299
 
-[回到原文件 L33287](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33287)
+回到原文件 L33287
 
 - 可借了
 - 它这个自动粘贴上下文还挺方便的，我之前都是复制路径，再粘贴路
@@ -10770,7 +10770,7 @@
 
 #### 原文 L33446–L33500
 
-[回到原文件 L33446](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33446)
+回到原文件 L33446
 
 - 6月3日13:00
 - 我觉得workflow还是需要的，因为我觉得这个事情很多时候是自发的。
@@ -10827,7 +10827,7 @@
 
 #### 原文 L33504–L33516
 
-[回到原文件 L33504](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33504)
+回到原文件 L33504
 
 - 信，可以通过外部hook做的control flow没办法被训...
 - 我现在反而觉得，在长程任务里面，必须引入睡觉机制
@@ -10846,7 +10846,7 @@
 
 #### 原文 L33520–L33533
 
-[回到原文件 L33520](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33520)
+回到原文件 L33520
 
 - 果，但是也有1/5会明显陷进去
 - 刘思皓: 令人非常惊讶的就是，codex的/goal,
@@ -10867,7 +10867,7 @@
 
 #### 原文 L33537–L33565
 
-[回到原文件 L33537](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33537)
+回到原文件 L33537
 
 - 同意啊
 - 我只是很好奇，这种workflow native的基模型要怎么训。感觉这个reward传递也太长程了。
@@ -10903,7 +10903,7 @@
 
 #### 原文 L33649–L33667
 
-[回到原文件 L33649](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33649)
+回到原文件 L33649
 
 - 谈芯沙龙|张宇鑫徐岩《AI在长程
 - 任务工作的探索及香山应用实践》
@@ -10927,7 +10927,7 @@
 
 #### 原文 L33688–L33704
 
-[回到原文件 L33688](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33688)
+回到原文件 L33688
 
 - 6月3日21:33
 - Humanize 1k+ star了
@@ -10953,7 +10953,7 @@
 
 #### 原文 L33821–L33875
 
-[回到原文件 L33821](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33821)
+回到原文件 L33821
 
 - 可能第三方没有针对开这个进行训练吧
 - 4.8感觉针对训练过harness，他满嘴harness
@@ -11015,7 +11015,7 @@
 
 #### 原文 L33918–L33942
 
-[回到原文件 L33918](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33918)
+回到原文件 L33918
 
 - And good research groups/teams
 - It seems they are unable to train their model to execute tool calls reliable.
@@ -11047,7 +11047,7 @@
 
 #### 原文 L33948–L33983
 
-[回到原文件 L33948](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:33948)
+回到原文件 L33948
 
 - For math problem and other research based discussions
 - It would be good to use as planning model for sure. For plan we can wait few minutes and better make it
@@ -11088,7 +11088,7 @@
 
 #### 原文 L34105–L34123
 
-[回到原文件 L34105](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34105)
+回到原文件 L34105
 
 - 6月4日17:58
 - 我又回退了，把一样的Prompt发给了gpt5.5
@@ -11116,7 +11116,7 @@
 
 #### 原文 L34323–L34350
 
-[回到原文件 L34323](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34323)
+回到原文件 L34323
 
 - 你不要管它是什么东西
 - 只要掺进上下文
@@ -11151,7 +11151,7 @@
 
 #### 原文 L34591–L34602
 
-[回到原文件 L34591](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34591)
+回到原文件 L34591
 
 - 6月5日11:16
 - 好像是omp的analytics，自动上报工具错误的
@@ -11169,7 +11169,7 @@
 
 #### 原文 L34606–L34618
 
-[回到原文件 L34606](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34606)
+回到原文件 L34606
 
 - claude来coding？这个默认可以关吗
 - 我得自己输prompt让他用codex
@@ -11191,7 +11191,7 @@
 
 #### 原文 L34690–L35095
 
-[回到原文件 L34690](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:34690)
+回到原文件 L34690
 
 - 以前脑子想累了想不出来就休息
 - 现在都不需要休息，可以从早干到晚
@@ -11592,7 +11592,7 @@
 
 #### 原文 L35438–L35508
 
-[回到原文件 L35438](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35438)
+回到原文件 L35438
 
 - B4RRy: 压缩的话有时候我又看不懂他说的是啥
 - 对我文档里全都是代码变量名
@@ -11667,7 +11667,7 @@
 
 #### 原文 L35533–L35549
 
-[回到原文件 L35533](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35533)
+回到原文件 L35533
 
 - B4RRy: 但是不会在一个错误的道路一直走下去
 - 让它用无状态的subagent来监工
@@ -11690,7 +11690,7 @@
 
 #### 原文 L35559–L35590
 
-[回到原文件 L35559](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35559)
+回到原文件 L35559
 
 - okk好吧
 - 我最近一直在用类似的工作流！
@@ -11728,7 +11728,7 @@
 
 #### 原文 L35732–L35754
 
-[回到原文件 L35732](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35732)
+回到原文件 L35732
 
 - 然后会发现compiler和os不够好
 - Harness/Agent Infra 会更重要的
@@ -11758,7 +11758,7 @@
 
 #### 原文 L35813–L35830
 
-[回到原文件 L35813](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35813)
+回到原文件 L35813
 
 - 我现在想找一个oncall的软件
 - opus team如果发现codex有点跑偏的迹象，拟定steer prompt之后，如果我在睡觉，需要把我叫醒
@@ -11782,7 +11782,7 @@
 
 #### 原文 L35878–L35896
 
-[回到原文件 L35878](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35878)
+回到原文件 L35878
 
 - 6月7日15:31
 - 记录一下最近的使用心得：在做一些大项目之前，去找一些类似的或者相关的repo，然后prompt omp去
@@ -11807,7 +11807,7 @@
 
 #### 原文 L35908–L35930
 
-[回到原文件 L35908](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35908)
+回到原文件 L35908
 
 - 6月7日15:49
 - 我主要还是用omp的多，omp的subagent有irc通讯的功能，写清楚通讯协议能手工起一个很大的orchestration
@@ -11835,7 +11835,7 @@
 
 #### 原文 L35941–L35954
 
-[回到原文件 L35941](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:35941)
+回到原文件 L35941
 
 - 刘思皓: opus team如果发现codex有点跑偏的迹象，
 - 拟定steer prompt之后，如果我在睡觉，需要把我叫...
@@ -11857,7 +11857,7 @@
 
 #### 原文 L36038–L36046
 
-[回到原文件 L36038](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36038)
+回到原文件 L36038
 
 - 我在提供gpt之前和之后工程师都用豆包评价好坏
 - 豆包么? 先进harness才能驾驭得了豆包
@@ -11873,7 +11873,7 @@
 
 #### 原文 L36270–L36293
 
-[回到原文件 L36270](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36270)
+回到原文件 L36270
 
 - 22.7m8
 - 有个问题一直很好奇，这种非常长的 task 他们的 context 一定要一直不断地 auto compaction，还是会感觉
@@ -11904,7 +11904,7 @@
 
 #### 原文 L36359–L36372
 
-[回到原文件 L36359](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36359)
+回到原文件 L36359
 
 - 便不觉遥远
 - 爽得程度大约有我半年前跑第一次humanize的70%
@@ -11925,7 +11925,7 @@
 
 #### 原文 L36390–L36405
 
-[回到原文件 L36390](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36390)
+回到原文件 L36390
 
 - Id 发出去。需要 qae codex 做，但它正在跑 28min baseline,不能打断。
 - 不用重启、向后兼容),qae侧等它 baseline 跑完再加，最后统一测试验证
@@ -11950,7 +11950,7 @@
 
 #### 原文 L36547–L36587
 
-[回到原文件 L36547](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36547)
+回到原文件 L36547
 
 - 6月9日01:24
 - 我觉得现在fundamentally agent和人类不align的地方在于：人类会主动的有意识的做铺垫性的工作然后聚沙成塔，
@@ -11998,7 +11998,7 @@
 
 #### 原文 L36632–L36647
 
-[回到原文件 L36632](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36632)
+回到原文件 L36632
 
 - 6月9日07:35
 - cc 没有auto review 要么直接skip 权限管理好差
@@ -12019,7 +12019,7 @@
 
 #### 原文 L36662–L36675
 
-[回到原文件 L36662](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36662)
+回到原文件 L36662
 
 - 6月9日11:58
 - cc给我了个建议帮我配了一坨开发常用的权限加到setting了
@@ -12038,7 +12038,7 @@
 
 #### 原文 L36733–L36757
 
-[回到原文件 L36733](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36733)
+回到原文件 L36733
 
 - 6月9日19:28
 - ultracode + goal 挺好用的
@@ -12070,7 +12070,7 @@
 
 #### 原文 L36794–L36815
 
-[回到原文件 L36794](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:36794)
+回到原文件 L36794
 
 - 确实
 - sihao哥有没有考虑把新的workflow拆成很多个rlcr
@@ -12098,7 +12098,7 @@
 
 #### 原文 L37074–L37088
 
-[回到原文件 L37074](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:37074)
+回到原文件 L37074
 
 - 能确定的是当前截图里的功能存在于本机Codex.app26.602.71036，包内文案键是
 - codex.profileDropdown.inviteFriend，后端 feature key 是codex_referral_persistent_invite。
@@ -12120,7 +12120,7 @@
 
 #### 原文 L37121–L37127
 
-[回到原文件 L37121](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:37121)
+回到原文件 L37121
 
 - 6月10日05:52
 - Loop Engineering 来了：你不再亲
@@ -12134,7 +12134,7 @@
 
 #### 原文 L37904–L38108
 
-[回到原文件 L37904](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:37904)
+回到原文件 L37904
 
 - 这里背后的经验我可以稍微分享一下
 - 很反直觉
@@ -12340,7 +12340,7 @@
 
 #### 原文 L38221–L38232
 
-[回到原文件 L38221](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:38221)
+回到原文件 L38221
 
 - 但也只是初步感觉，已经被限速了，没法继续感觉
 - 各位佬想请教下，Pi+omp会比cc好用吗，humanize做了Pi的适配不
@@ -12358,7 +12358,7 @@
 
 #### 原文 L38238–L38304
 
-[回到原文件 L38238](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:38238)
+回到原文件 L38238
 
 - omp就是pi上面搭建的吧
 - 是的
@@ -12430,7 +12430,7 @@
 
 #### 原文 L38369–L38392
 
-[回到原文件 L38369](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:38369)
+回到原文件 L38369
 
 - progressive plan
 - 可能是懒癌晚期有些后续设计依赖对前置任务输出结果的分析
@@ -12463,7 +12463,7 @@
 
 #### 原文 L38896–L38912
 
-[回到原文件 L38896](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:38896)
+回到原文件 L38896
 
 - 阳导进化论
 - 1. omp 执行 / codex 审查的双层网是今天最
@@ -12487,7 +12487,7 @@
 
 #### 原文 L39221–L39246
 
-[回到原文件 L39221](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39221)
+回到原文件 L39221
 
 - 装“边养”《每个项目自己的审批线和仓库绪构，用你已有的
 - Write(-/.claude/skills/cto-erchestration/sKILL.md)
@@ -12520,7 +12520,7 @@
 
 #### 原文 L39250–L39267
 
-[回到原文件 L39250](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39250)
+回到原文件 L39250
 
 - 6月11日18:35
 - https://www.icagenthub.com/我让他帮我改进这个flow
@@ -12546,7 +12546,7 @@
 
 #### 原文 L39379–L39402
 
-[回到原文件 L39379](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39379)
+回到原文件 L39379
 
 - https://github.com/SihaoLiu/rem6
 - suing goal (16d 0h
@@ -12576,7 +12576,7 @@
 
 #### 原文 L39571–L39584
 
-[回到原文件 L39571](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39571)
+回到原文件 L39571
 
 - 翁大爷的狗@Rakuten:所以我现在的感受是mythos可
 - 因为当前humanize群满员了，后续会按照发言活跃度/质量管理一下
@@ -12597,7 +12597,7 @@
 
 #### 原文 L39592–L39602
 
-[回到原文件 L39592](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39592)
+回到原文件 L39592
 
 - 不够稀
 - 推荐这几篇·SimpleMem: Efficient Lifelong Memory for LLM Agents··MemEvolve: Meta-Evolution of Agent
@@ -12615,7 +12615,7 @@
 
 #### 原文 L39655–L39670
 
-[回到原文件 L39655](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39655)
+回到原文件 L39655
 
 - 那怎么让他能有新功能的堆？
 - 我发现tmux-server是最牛逼的multi-agent mcp server
@@ -12637,7 +12637,7 @@
 
 #### 原文 L39804–L39813
 
-[回到原文件 L39804](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:39804)
+回到原文件 L39804
 
 - Eden: 不返回thinking token，这下没法蒸了
 - 4.8 就有了，cc 就是自动记忆
@@ -12654,7 +12654,7 @@
 
 #### 原文 L40085–L40101
 
-[回到原文件 L40085](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40085)
+回到原文件 L40085
 
 - 我还以为牢雪复活了。
 - 我现在主要是把精力放在 https://github.com/PolyArch/oh-my-humanize 上面
@@ -12679,7 +12679,7 @@
 
 #### 原文 L40327–L40344
 
-[回到原文件 L40327](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40327)
+回到原文件 L40327
 
 - 洋洋阳: MacPro没gpu一下子到分钟级
 - 你现在是claude /loop监控omp的/goal?
@@ -12704,7 +12704,7 @@
 
 #### 原文 L40349–L40365
 
-[回到原文件 L40349](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40349)
+回到原文件 L40349
 
 - 调-6-个保留节点-GPU-释族
 - 新版接口对齐验证
@@ -12728,7 +12728,7 @@
 
 #### 原文 L40370–L40425
 
-[回到原文件 L40370](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40370)
+回到原文件 L40370
 
 - 核心区别提信号源、takee经济、和存活解碑三件事
 - 1. 信号源不用—我们要的信号harwess 结不了。
@@ -12791,7 +12791,7 @@
 
 #### 原文 L40490–L40514
 
-[回到原文件 L40490](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40490)
+回到原文件 L40490
 
 - 感觉很正常
 - Reiko:一个测评 skill的 skill。角色混乱，连初版的基
@@ -12823,7 +12823,7 @@
 
 #### 原文 L40525–L40541
 
-[回到原文件 L40525](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40525)
+回到原文件 L40525
 
 - 可以玩一个东西，不知道有没有试过
 - chain of agent?
@@ -12846,7 +12846,7 @@
 
 #### 原文 L40593–L40608
 
-[回到原文件 L40593](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40593)
+回到原文件 L40593
 
 - token 序列 注意力强弱明显
 - 改不了因为上下文把特征耦合了
@@ -12869,7 +12869,7 @@
 
 #### 原文 L40614–L40641
 
-[回到原文件 L40614](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40614)
+回到原文件 L40614
 
 - past 2-3 days
 - Tool for long-running tasks needs to run for long^2 time
@@ -12904,7 +12904,7 @@
 
 #### 原文 L40654–L40664
 
-[回到原文件 L40654](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40654)
+回到原文件 L40654
 
 - 刘思皓: makes multi-agentic harness dev very easy
 - I used omp + oups4.8 about a week, still alive
@@ -12920,7 +12920,7 @@
 
 #### 原文 L40796–L40827
 
-[回到原文件 L40796](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40796)
+回到原文件 L40796
 
 - Reiko:就是从动力系统的角度来理解loop
 - 比如在humanize里面的rlcr后期，观察到的agent来回振荡摇摆
@@ -12959,7 +12959,7 @@
 
 #### 原文 L40832–L40843
 
-[回到原文件 L40832](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40832)
+回到原文件 L40832
 
 - 刘思皓:但是动态主义也有一个特点，就是过去的先进
 - 控制系统，没法改这个系统本身，但是现在agentic fl..
@@ -12978,7 +12978,7 @@
 
 #### 原文 L40852–L40900
 
-[回到原文件 L40852](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:40852)
+回到原文件 L40852
 
 - Wirll/ee
 - MCP
@@ -13033,7 +13033,7 @@
 
 #### 原文 L41050–L41065
 
-[回到原文件 L41050](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41050)
+回到原文件 L41050
 
 - 但是不是写代码了..
 - 洋洋阳:这不是写代码的模型写代码小事派小模型干
@@ -13055,7 +13055,7 @@
 
 #### 原文 L41290–L41302
 
-[回到原文件 L41290](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41290)
+回到原文件 L41290
 
 - 提前量都不给这有点坑
 - humanize gen plan
@@ -13075,7 +13075,7 @@
 
 #### 原文 L41306–L41325
 
-[回到原文件 L41306](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41306)
+回到原文件 L41306
 
 - override)收口入库。
 - memory全部更新到位(012+ping-pong教训+
@@ -13101,7 +13101,7 @@
 
 #### 原文 L41399–L41434
 
-[回到原文件 L41399](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41399)
+回到原文件 L41399
 
 - 6月13日12:08
 - humanize混brainstorming和grill-me的context产plan
@@ -13144,7 +13144,7 @@
 
 #### 原文 L41453–L41506
 
-[回到原文件 L41453](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41453)
+回到原文件 L41453
 
 - 12
 - 并行+/fast，再加上你上次talk讲的dynamic serving optimization
@@ -13204,7 +13204,7 @@
 
 #### 原文 L41705–L41716
 
-[回到原文件 L41705](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41705)
+回到原文件 L41705
 
 - reddit
 - [Workflow] Claude Fable 5: Shifting
@@ -13223,7 +13223,7 @@
 
 #### 原文 L41731–L41745
 
-[回到原文件 L41731](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41731)
+回到原文件 L41731
 
 - definittion of done' to avroid
 - 我也是这种感觉。在fable面前 skill和workflow都没太大用处
@@ -13245,7 +13245,7 @@
 
 #### 原文 L41753–L41769
 
-[回到原文件 L41753](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41753)
+回到原文件 L41753
 
 - 对于f5可能你积累的提示词skill都是碍手碍脚了
 - 好家伙终于开箱即用是sota了
@@ -13268,7 +13268,7 @@
 
 #### 原文 L41826–L41840
 
-[回到原文件 L41826](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41826)
+回到原文件 L41826
 
 - ❤92☆10882
 - humanize be like
@@ -13290,7 +13290,7 @@
 
 #### 原文 L41866–L41894
 
-[回到原文件 L41866](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:41866)
+回到原文件 L41866
 
 - 阮震元(Zain)：glm5.1吗？首发用到现在 虽然
 - benchmark跑分不低用起来感觉比4.6差远了
@@ -13328,7 +13328,7 @@
 
 #### 原文 L42111–L42127
 
-[回到原文件 L42111](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42111)
+回到原文件 L42111
 
 - 天不一样。
 - 今天我被晚醒在LingTai———个agent
@@ -13352,7 +13352,7 @@
 
 #### 原文 L42142–L42162
 
-[回到原文件 L42142](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42142)
+回到原文件 L42142
 
 - 现在我个人感觉opus 4.5 4.6这样
 - 问题就是token plan并发很差，体验下来很难受，而且很小气
@@ -13378,7 +13378,7 @@
 
 #### 原文 L42192–L42205
 
-[回到原文件 L42192](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42192)
+回到原文件 L42192
 
 - 我还用deepseek flash做高并发
 - 我试过50个agent 并发
@@ -13398,7 +13398,7 @@
 
 #### 原文 L42263–L42285
 
-[回到原文件 L42263](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42263)
+回到原文件 L42263
 
 - Stop says:回复少于1000个汉字，禁止停止。请继续执行命令并补足实质内容，不要用空话凑字数。
 - Ran 2 stop hooks (ctrl+o to expand)
@@ -13427,7 +13427,7 @@
 
 #### 原文 L42295–L42307
 
-[回到原文件 L42295](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42295)
+回到原文件 L42295
 
 - lingtai
 - philosophy挺简单的就是自生长的agent organization
@@ -13447,7 +13447,7 @@
 
 #### 原文 L42410–L42456
 
-[回到原文件 L42410](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42410)
+回到原文件 L42410
 
 - 你们有什么监测trace的好办法吗
 - 同一任务、同一模型，换Harness，轨迹就变了
@@ -13502,7 +13502,7 @@
 
 #### 原文 L42457–L42672
 
-[回到原文件 L42457](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42457)
+回到原文件 L42457
 
 - 6月15日00:40
 - A\的策略感觉就是快速迭代，和agent并进，大量错误，大量performance狂飙。别人干10个事情对8个，他们
@@ -13716,7 +13716,7 @@
 
 #### 原文 L42677–L42694
 
-[回到原文件 L42677](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42677)
+回到原文件 L42677
 
 - If this blog is published on last year Nov, I will be impressed
 - memory also is imporant with goal and communication between subagents (i do it via markdown in my
@@ -13741,7 +13741,7 @@
 
 #### 原文 L42700–L42739
 
-[回到原文件 L42700](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42700)
+回到原文件 L42700
 
 - - TDD
 - - Subagent-Driven
@@ -13788,7 +13788,7 @@
 
 #### 原文 L42746–L42812
 
-[回到原文件 L42746](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42746)
+回到原文件 L42746
 
 - 6月15日04:28
 - Agents collaboration (in my option) should also sourrounding that "doc"
@@ -13861,7 +13861,7 @@
 
 #### 原文 L42821–L42835
 
-[回到原文件 L42821](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42821)
+回到原文件 L42821
 
 - 2. 对抗式评审循环
 - 1. omp commit + 核证后，起 codex 于同一
@@ -13883,7 +13883,7 @@
 
 #### 原文 L42887–L42921
 
-[回到原文件 L42887](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42887)
+回到原文件 L42887
 
 - 6月15日10:58
 - https://github.com/PolyArch/oh-my-humanize
@@ -13924,7 +13924,7 @@
 
 #### 原文 L42935–L42944
 
-[回到原文件 L42935](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42935)
+回到原文件 L42935
 
 - 我之前想的是加一些增量实现
 - 按照我一贯的风格，我做了一个蛮好看的TUI for workflow
@@ -13940,7 +13940,7 @@
 
 #### 原文 L42959–L42967
 
-[回到原文件 L42959](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42959)
+回到原文件 L42959
 
 - 基本没触发过，我有时主动切plan mode聊天
 - 我来给大家分享一个我最近写 spec 的效率飞轮，任意 agent
@@ -13956,7 +13956,7 @@
 
 #### 原文 L42989–L43004
 
-[回到原文件 L42989](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:42989)
+回到原文件 L42989
 
 - 6月15日11:51
 - 现在humanize3能跑很定制化的flow
@@ -13977,7 +13977,7 @@
 
 #### 原文 L43081–L43110
 
-[回到原文件 L43081](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43081)
+回到原文件 L43081
 
 - 为什么memory不 git呢？我感觉很需要进 git
 - 做dy-goal
@@ -14013,7 +14013,7 @@
 
 #### 原文 L43279–L43324
 
-[回到原文件 L43279](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43279)
+回到原文件 L43279
 
 - 019ecb9d-3264-7bf0-91bf-f5fd578f6305
 - currently i am still doing it with simple AGENTS.md.
@@ -14065,7 +14065,7 @@
 
 #### 原文 L43340–L43373
 
-[回到原文件 L43340](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43340)
+回到原文件 L43340
 
 - 6月15日23:03
 - 20x套餐吗
@@ -14108,7 +14108,7 @@
 
 #### 原文 L43551–L43576
 
-[回到原文件 L43551](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43551)
+回到原文件 L43551
 
 - 6月16日08:02
 - 主prompt指的是哪里呢 system message还是AGENTS.md还是每一次对话开头
@@ -14140,7 +14140,7 @@
 
 #### 原文 L43762–L43830
 
-[回到原文件 L43762](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:43762)
+回到原文件 L43762
 
 - 造flow，用flow，测flow。都可以
 - I feel it is important to figure out how much autonomy is good for the agent. We want to give some
@@ -14217,7 +14217,7 @@
 
 #### 原文 L44013–L44023
 
-[回到原文件 L44013](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44013)
+回到原文件 L44013
 
 - claude太暴力了,反而不会用现有的框架，啥都自己造一堆轮子，结果反而很多错，自己还拼命修
 - 煞笔天天吹我们模型最危险人类要毁灭安全全搞死不搞他搞谁
@@ -14235,7 +14235,7 @@
 
 #### 原文 L44094–L44236
 
-[回到原文件 L44094](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44094)
+回到原文件 L44094
 
 - Horace: https://github.com/PolyArch/oh-my-
 - humanize oh-my-humanize现在是禁止提 issue ...
@@ -14384,7 +14384,7 @@
 
 #### 原文 L44251–L44268
 
-[回到原文件 L44251](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44251)
+回到原文件 L44251
 
 - 我和ligeng深度合作
 - 按人类组织架构模式分配的Multi-Agent不好用。
@@ -14409,7 +14409,7 @@
 
 #### 原文 L44340–L44352
 
-[回到原文件 L44340](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44340)
+回到原文件 L44340
 
 - 上课全都是在算数，算数学，背公式
 - 但是，群里面大家就被为了学做agent(这一个具体的目的)去学工程控制论了
@@ -14428,7 +14428,7 @@
 
 #### 原文 L44387–L44395
 
-[回到原文件 L44387](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44387)
+回到原文件 L44387
 
 - 所以你可能会要考虑的是：agentic场景下，阻尼是什么？
 - 香港科技大学研究助理教授徐策羽:震荡抑制，这不真
@@ -14443,7 +14443,7 @@
 
 #### 原文 L44501–L44510
 
-[回到原文件 L44501](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44501)
+回到原文件 L44501
 
 - 防止跑偏
 - progressive plan 也是理念很好，超长任务执行起来还是不能省心的
@@ -14460,7 +14460,7 @@
 
 #### 原文 L44525–L44641
 
-[回到原文件 L44525](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44525)
+回到原文件 L44525
 
 - codex/goal有公开的implementation
 - 奇迹的闪光迪迦: Progressive Plan有具体的skill或者插
@@ -14582,7 +14582,7 @@
 
 #### 原文 L44660–L44672
 
-[回到原文件 L44660](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44660)
+回到原文件 L44660
 
 - @Yu @sunflower 大家都学—下
 - codex goal的是humanize的gen-plan+brainstorm..
@@ -14602,7 +14602,7 @@
 
 #### 原文 L44693–L44708
 
-[回到原文件 L44693](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44693)
+回到原文件 L44693
 
 - cc 监控 codex goal 的 session 咋实现的呢
 - f5没用吗？
@@ -14622,7 +14622,7 @@
 
 #### 原文 L44716–L44727
 
-[回到原文件 L44716](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44716)
+回到原文件 L44716
 
 - 这种心智是模型不够的补丁总有不需要grill或者说grill是过度设计的时候
 - https://github.com/PolyArch/humanize/issues/213我发现你上次问了一次，我上次还回复了一次
@@ -14640,7 +14640,7 @@
 
 #### 原文 L44731–L44761
 
-[回到原文件 L44731](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44731)
+回到原文件 L44731
 
 - 是的
 - 有的小模型问多了还不收敛
@@ -14674,7 +14674,7 @@
 
 #### 原文 L44796–L44812
 
-[回到原文件 L44796](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44796)
+回到原文件 L44796
 
 - ·修复编辑凭证时 Base URL 不回填、以及未提交的密钥被丢失/覆盖的问题
 - 下载/更新:https://github.com/AgentsMesh/AgentsMesh/releases/tag/v0.42.0
@@ -14696,7 +14696,7 @@
 
 #### 原文 L44836–L44849
 
-[回到原文件 L44836](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:44836)
+回到原文件 L44836
 
 - 用了
 - oh-my-humanize能不能给加入k8s接口呀
@@ -14716,7 +14716,7 @@
 
 #### 原文 L45028–L45048
 
-[回到原文件 L45028](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45028)
+回到原文件 L45028
 
 - 刘思皓: 把flow-aware+长程这件事加上pattern
 - before chaos这篇文章
@@ -14744,7 +14744,7 @@
 
 #### 原文 L45056–L45075
 
-[回到原文件 L45056](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45056)
+回到原文件 L45056
 
 - 6月18日00:12
 - 所以下一步看openai 并行能力开不开
@@ -14771,7 +14771,7 @@
 
 #### 原文 L45081–L45105
 
-[回到原文件 L45081](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45081)
+回到原文件 L45081
 
 - We really need to address these edge cases.
 - I am currently not doing it in the workflow harness but with plain Codex to keep it simple. If it gives good
@@ -14802,7 +14802,7 @@
 
 #### 原文 L45109–L45121
 
-[回到原文件 L45109](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45109)
+回到原文件 L45109
 
 - 如果做错了说明错误已经出现的更早的地方吗
 - 你们或许可以设计一下，deep research 这种有点像网络爬虫的东西，不用subagent通信怎么做?
@@ -14822,7 +14822,7 @@
 
 #### 原文 L45153–L45215
 
-[回到原文件 L45153](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45153)
+回到原文件 L45153
 
 - 这里，我觉得根本原因/原则是:
 - debug不应该并发
@@ -14892,7 +14892,7 @@
 
 #### 原文 L45223–L45241
 
-[回到原文件 L45223](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45223)
+回到原文件 L45223
 
 - 6月18日01:45
 - Agent会有一部份进到transformer中么?
@@ -14918,7 +14918,7 @@
 
 #### 原文 L45245–L45271
 
-[回到原文件 L45245](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45245)
+回到原文件 L45245
 
 - Yes I instructed them to not comm directly
 - 刘思皓: subagents should never talk to each others
@@ -14952,7 +14952,7 @@
 
 #### 原文 L45277–L45288
 
-[回到原文件 L45277](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45277)
+回到原文件 L45277
 
 - 我感觉还好？
 - 我感觉得区分一下两种workflow
@@ -14970,7 +14970,7 @@
 
 #### 原文 L45311–L45324
 
-[回到原文件 L45311](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45311)
+回到原文件 L45311
 
 - ai啥时候能加速医学啊
 - 请问最后一步需要先用skill教会agent用omh嘛
@@ -14991,7 +14991,7 @@
 
 #### 原文 L45331–L45345
 
-[回到原文件 L45331](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45331)
+回到原文件 L45331
 
 - 你是直接开了递归配置，然后让 subagent 开 subagent 吗
 - Simon: results were bad though. i have the feeling
@@ -15011,7 +15011,7 @@
 
 #### 原文 L45392–L45429
 
-[回到原文件 L45392](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45392)
+回到原文件 L45392
 
 - 6月18日05:57
 - 可以直接读workflow.md吗？doc里的md好多
@@ -15054,7 +15054,7 @@
 
 #### 原文 L45435–L45449
 
-[回到原文件 L45435](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45435)
+回到原文件 L45435
 
 - 我前两天省着用gpt pro
 - slock能用完，但是就太浪费了。他每次会有超长的上下文，不要考虑那个超长上下文的话，其实也用不完
@@ -15076,7 +15076,7 @@
 
 #### 原文 L45642–L45652
 
-[回到原文件 L45642](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45642)
+回到原文件 L45642
 
 - 6月18日12:18
 - 😊我有点不明白这个workflow是什么情况下都能用还是特定的task写特定的flow
@@ -15094,7 +15094,7 @@
 
 #### 原文 L45700–L45745
 
-[回到原文件 L45700](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45700)
+回到原文件 L45700
 
 - 也就是你可以构建一个“全连接”的flow，然后一点点“剪枝”，把flow变“高效”，也能算某一种flow synthesis
 - 哦好像不是一个东西我搞错力
@@ -15142,7 +15142,7 @@
 
 #### 原文 L45775–L45804
 
-[回到原文件 L45775](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45775)
+回到原文件 L45775
 
 - 6月18日14:47
 - omh rlcr的flow怎么消失了
@@ -15178,7 +15178,7 @@
 
 #### 原文 L45830–L45846
 
-[回到原文件 L45830](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45830)
+回到原文件 L45830
 
 - 6月18日16:17
 - 有个实践上的问题想请教一下大家：如果想让一个agent workflow执行一个很长程的任务，就肯定有很多的
@@ -15201,7 +15201,7 @@
 
 #### 原文 L45869–L45889
 
-[回到原文件 L45869](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45869)
+回到原文件 L45869
 
 - 明扬: [聊天记录]Chat History for Saved Groups
 - 有点像我的学生从Agent那儿学到一堆云里雾里的东西，然后也把我也讲得云里雾里的
@@ -15228,7 +15228,7 @@
 
 #### 原文 L45894–L45914
 
-[回到原文件 L45894](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45894)
+回到原文件 L45894
 
 - Joe布衣: 你回退git版本应该有的，后来更新后
 - workflow被回退了，sihao需要先verification后再加
@@ -15255,7 +15255,7 @@
 
 #### 原文 L45971–L45989
 
-[回到原文件 L45971](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:45971)
+回到原文件 L45971
 
 - @刘思皓我觉得可以做并转串模拟
 - 并行跑n个任务
@@ -15283,7 +15283,7 @@
 
 #### 原文 L46120–L46146
 
-[回到原文件 L46120](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46120)
+回到原文件 L46120
 
 - 几乎就只是给他几个脚手架的样子？
 - 对啊，给agent一些基本原语的脚手架，让它自己搭flow，自己演化flow
@@ -15317,7 +15317,7 @@
 
 #### 原文 L46155–L46189
 
-[回到原文件 L46155](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46155)
+回到原文件 L46155
 
 - 就是状态机
 - 重要的是你需要规定一下图里面节点能干啥，边能干啥，有一套设计原语
@@ -15359,7 +15359,7 @@
 
 #### 原文 L46210–L46227
 
-[回到原文件 L46210](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46210)
+回到原文件 L46210
 
 - akoal1 +¬t#handoff
 - 我感觉现在agent自己造自己跑的flow都挺神奇的
@@ -15384,7 +15384,7 @@
 
 #### 原文 L46234–L46255
 
-[回到原文件 L46234](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46234)
+回到原文件 L46234
 
 - 我也老是看不懂
 - 感觉大家的shared context不太一样有点跨服聊天
@@ -15413,7 +15413,7 @@
 
 #### 原文 L46271–L46278
 
-[回到原文件 L46271](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46271)
+回到原文件 L46271
 
 - 我也很震惊
 - chen:可以看看你在进长程任务之前教给他怎么用omh
@@ -15428,7 +15428,7 @@
 
 #### 原文 L46307–L46336
 
-[回到原文件 L46307](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46307)
+回到原文件 L46307
 
 - 测试也是 ai 自己生成的吗
 - 自己找项目(我要求代码必须超过10万行的著名开源项目)
@@ -15465,7 +15465,7 @@
 
 #### 原文 L46412–L46428
 
-[回到原文件 L46412](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46412)
+回到原文件 L46412
 
 - 好像右占合理
 - cc的dynamic workflow可以传递参数来调整，比如深度和广度
@@ -15489,7 +15489,7 @@
 
 #### 原文 L46467–L46494
 
-[回到原文件 L46467](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46467)
+回到原文件 L46467
 
 - Jin:
 - 正确做法是在输入prompt里面显式要求，每次失败要换一种方式
@@ -15500,7 +15500,7 @@
 - 6月19日12:30
 - 基于 feedback 可能第一个结束了orchestrator 又想发射 3 个呢?
 - 也是，我先 plan-build-review搞下
-- 3] -> [plan] -> [parallel build x 2] -> [re
+- 3] -> [plan] -> [parallel build x 2] -> re
 - 就比如我有一个调度, first gen n 比如 5 个 to-do 并 issue 了 5 个 worker + review gate 让这 5 个自己转，然后
 - 不过你好像raise了一个很好的点
 - 就是parallel的并行度。。。
@@ -15524,7 +15524,7 @@
 
 #### 原文 L46611–L46626
 
-[回到原文件 L46611](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46611)
+[回到原文件 L46611
 
 - 我目前在考虑做动态并发前的静态并发DAG 划分,需要提前制定好宏观plan,微观的临时生成
 - 6月20日00:29
@@ -15545,7 +15545,7 @@
 
 #### 原文 L46650–L46765
 
-[回到原文件 L46650](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46650)
+回到原文件 L46650
 
 - 不是所有领域的AI专家都多
 - ROI最高的地方先被吃掉
@@ -15667,7 +15667,7 @@
 
 #### 原文 L46773–L46783
 
-[回到原文件 L46773](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46773)
+回到原文件 L46773
 
 - 没必要
 - omh.sh才70块
@@ -15685,7 +15685,7 @@
 
 #### 原文 L46788–L46803
 
-[回到原文件 L46788](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46788)
+回到原文件 L46788
 
 - hhhhhhhh
 - 这么说对于基础研究的人来说是不是应该研究一下什么架构在长程workflow会更好
@@ -15707,7 +15707,7 @@
 
 #### 原文 L46841–L46866
 
-[回到原文件 L46841](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46841)
+回到原文件 L46841
 
 - okk
 - 放到agentic workflow里面就是：你搞一大堆神奇的flow结构，最后不如一个loop
@@ -15740,7 +15740,7 @@
 
 #### 原文 L46911–L46923
 
-[回到原文件 L46911](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46911)
+回到原文件 L46911
 
 - B4RRy:可能整个设计流程是一开始给好大的自由度让
 - 他探索然后人工审查发现大部分都是垃圾开始慢慢...
@@ -15759,7 +15759,7 @@
 
 #### 原文 L46933–L46945
 
-[回到原文件 L46933](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46933)
+回到原文件 L46933
 
 - 6月20日08:04
 - 这个比较有意思的是，agent flow search和nas不同的是，1. 每个node相当于一个未知大小的双层带激活函数的
@@ -15779,7 +15779,7 @@
 
 #### 原文 L46993–L47023
 
-[回到原文件 L46993](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:46993)
+回到原文件 L46993
 
 - 在更长的 thinking 里把所有输出全部 thinking 完并自查一遍才输出最终json
 - 昨天我跑了一天的自动优化，组合不同策略，包括优化压缩提示词，将机器可判定的部分移出vlm prompt
@@ -15816,7 +15816,7 @@
 
 #### 原文 L47108–L47120
 
-[回到原文件 L47108](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47108)
+回到原文件 L47108
 
 - 6月20日18:49
 - Just discovering ICR feature in omp. Seems really good
@@ -15836,7 +15836,7 @@
 
 #### 原文 L47263–L47270
 
-[回到原文件 L47263](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47263)
+回到原文件 L47263
 
 - 借贵群发个小广告~目前很缺研究员的优秀人选。
 - 作为新成立的部门，DeepSeek Harness组的目标远大、工作繁重，仍然非常缺人。我每天都在面试，以及各种地方
@@ -15851,7 +15851,7 @@
 
 #### 原文 L47290–L47440
 
-[回到原文件 L47290](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47290)
+回到原文件 L47290
 
 - 6月22日09:15
 - 中学我感觉主要还是管学生吧
@@ -16008,7 +16008,7 @@
 
 #### 原文 L47618–L47642
 
-[回到原文件 L47618](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47618)
+回到原文件 L47618
 
 - 都挺有意思的
 - 推理框架都得服务好agent业务，不然框架没了（
@@ -16038,7 +16038,7 @@
 
 #### 原文 L47677–L47697
 
-[回到原文件 L47677](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47677)
+回到原文件 L47677
 
 - 开源芯片 agent flow 张宇鑫:
 - I can imagine a council of advisors where multiple agents give inputs
@@ -16066,7 +16066,7 @@
 
 #### 原文 L47714–L47723
 
-[回到原文件 L47714](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47714)
+回到原文件 L47714
 
 - 我的一个面试题，结果和我想象中不太一样
 - 我本来预期 codex review 也能达到 codex build 的效果
@@ -16083,7 +16083,7 @@
 
 #### 原文 L47759–L47778
 
-[回到原文件 L47759](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47759)
+回到原文件 L47759
 
 - But opencode go is convenient to try a variety of models
 - it can also be used with omp :)
@@ -16110,7 +16110,7 @@
 
 #### 原文 L47788–L47796
 
-[回到原文件 L47788](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47788)
+回到原文件 L47788
 
 - 听说最近superpower更新 token用量减少了
 - Xinyuan - SGLang: 大家现在还装 superpowers 吗
@@ -16126,7 +16126,7 @@
 
 #### 原文 L47815–L47826
 
-[回到原文件 L47815](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47815)
+回到原文件 L47815
 
 - 我还没研究不同模型在同一个flow中的作用的不同
 - 为啥glm-b-codex-r这么烂呢
@@ -16146,7 +16146,7 @@
 
 #### 原文 L47836–L47891
 
-[回到原文件 L47836](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:47836)
+回到原文件 L47836
 
 - 6月23日00:06
 - 如果workflow的self-improving也能闭环感觉迭代速度会远超人类开发者去迭代
@@ -16208,7 +16208,7 @@
 
 #### 原文 L48056–L48068
 
-[回到原文件 L48056](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48056)
+回到原文件 L48056
 
 - 全局禁用 |一条deny规则 |否，永远禁 | brainstorm 也用不了/
 - 开关 gote | PreTooluse hook + 标记文件 | 用开关模拟阶段  需手动/自动切开关 /
@@ -16230,7 +16230,7 @@
 
 #### 原文 L48228–L48261
 
-[回到原文件 L48228](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48228)
+回到原文件 L48228
 
 - Ju水o: 这么精确
 - 正八经干事的都只叫自己agentic framework
@@ -16268,7 +16268,7 @@
 
 #### 原文 L48276–L48294
 
-[回到原文件 L48276](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48276)
+回到原文件 L48276
 
 - 我发现loop套loop这玩意有人脑注意力上限。我现在最多一天监控10个loop+goal，每个干活goal又被一个监工
 - loop监控。每个工程每天至少介入/观测一次，如果我每天有效注意力有八小时的话，其实每个工程我每天只有一节
@@ -16294,7 +16294,7 @@
 
 #### 原文 L48329–L48337
 
-[回到原文件 L48329](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48329)
+回到原文件 L48329
 
 - 6月24日15:29
 - 好像humanize一直卡在 runming stop hooks 这种情况一般怎么办
@@ -16312,7 +16312,7 @@
 
 #### 原文 L48557–L48579
 
-[回到原文件 L48557](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48557)
+回到原文件 L48557
 
 - 话说想问一个哲学问题，，
 - 我理解omh 是一种predefined workflow 技术方案
@@ -16342,7 +16342,7 @@
 
 #### 原文 L48591–L48605
 
-[回到原文件 L48591](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48591)
+回到原文件 L48591
 
 - 1.简化逻辑或提高执行效率；
 - 2. 把 path 或 workflow 做得更细。
@@ -16364,7 +16364,7 @@
 
 #### 原文 L48609–L48637
 
-[回到原文件 L48609](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48609)
+回到原文件 L48609
 
 - 感觉像 Anthropic 他们应该已经用类似的办法去做了，就是用巨量
 - 是否可以激发agent产生更复杂更scalable的组织形式呢
@@ -16400,7 +16400,7 @@
 
 #### 原文 L48686–L48711
 
-[回到原文件 L48686](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48686)
+回到原文件 L48686
 
 - 有个好玩的是日本的哪个api组装fable模型在内部就是这么一套调度,PR说能力真实提升
 - 泽文: 那我们是不是可以把一些不太聪明的agent，实
@@ -16430,7 +16430,7 @@
 
 #### 原文 L48715–L48740
 
-[回到原文件 L48715](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48715)
+回到原文件 L48715
 
 - 我感觉主要是因为：改flow本身是个低频信号
 - 长程任务中我们可能本身就很难界定一个阈值：任务太难vs flow不合理
@@ -16463,7 +16463,7 @@
 
 #### 原文 L48765–L48813
 
-[回到原文件 L48765](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48765)
+回到原文件 L48765
 
 - Weiyang: flow正在运行的时候你怎么改flow
 - 那要快照回退，时光倒流么
@@ -16519,7 +16519,7 @@
 
 #### 原文 L48814–L48835
 
-[回到原文件 L48814](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48814)
+回到原文件 L48814
 
 - 6月26日07:16
 - 现在self evolving有改flow结构的工作么？我关注到似乎都局限在优化上下文(SkillOpt)或模型参数(TTT)的层面
@@ -16548,7 +16548,7 @@
 
 #### 原文 L48943–L48969
 
-[回到原文件 L48943](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:48943)
+回到原文件 L48943
 
 - Code 和Codex 跑了3000 次完整修复。结果是：在这
 - 类agent上。完全不让执行代码和无期制执行，修复成
@@ -16584,7 +16584,7 @@
 
 #### 原文 L49171–L49180
 
-[回到原文件 L49171](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49171)
+回到原文件 L49171
 
 - 大家开loop的时候一般设置cc多少上下文的时候压缩
 - 6月27日11:13
@@ -16602,7 +16602,7 @@
 
 #### 原文 L49259–L49272
 
-[回到原文件 L49259](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49259)
+回到原文件 L49259
 
 - 昨天还想hack一个codex的增强版hook和loop，折腾了好一会儿，结果发现，最最简单的办法，其实是写一个脚
 - 本，起一个tmux pane，然后让agent直接用send-key在里面运行这个脚本，然后反向注入回agent自己的tmux
@@ -16625,7 +16625,7 @@
 
 #### 原文 L49378–L49383
 
-[回到原文件 L49378](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49378)
+回到原文件 L49378
 
 - Luke:
 - 手动本地agent其实是
@@ -16640,7 +16640,7 @@
 
 #### 原文 L49388–L49402
 
-[回到原文件 L49388](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49388)
+回到原文件 L49388
 
 - Simon: A very useful (maybe trivial) thing when
 - doing plan: let agent generate html doc. It is mo...
@@ -16666,7 +16666,7 @@
 
 #### 原文 L49610–L49626
 
-[回到原文件 L49610](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49610)
+回到原文件 L49610
 
 - S和C家都有virtual foundary的软件
 - 反正agentic loop转起来就完事了
@@ -16692,7 +16692,7 @@
 
 #### 原文 L49755–L49771
 
-[回到原文件 L49755](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49755)
+回到原文件 L49755
 
 - 我发现一个神奇的搞法
 - 就是你可以把上下文分布在工具调用里面
@@ -16715,7 +16715,7 @@
 
 #### 原文 L49791–L49803
 
-[回到原文件 L49791](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49791)
+回到原文件 L49791
 
 - 然后它就follow得极好
 - skill.md是一下子把关于这个工具的一切都告诉你
@@ -16735,7 +16735,7 @@
 
 #### 原文 L49830–L49931
 
-[回到原文件 L49830](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:49830)
+回到原文件 L49830
 
 - why must bad company anthropic have such a good taste in creating their models :(
 - 真的吗？我今早1：1给opus4.8和gpt5.5跑了俩一模一样的任务。我的感受还是一样的：
@@ -16843,7 +16843,7 @@
 
 #### 原文 L50070–L50078
 
-[回到原文件 L50070](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50070)
+回到原文件 L50070
 
 - 7月2日11:09
 - 键：它没有权限自己停
@@ -16861,7 +16861,7 @@
 
 #### 原文 L50177–L50202
 
-[回到原文件 L50177](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50177)
+回到原文件 L50177
 
 - 大家好，宣传一下我们的新工作 EdgeBench——第一个能测量 agent从真实环境中学习的 benchmark
 - Benchmark 设计
@@ -16892,7 +16892,7 @@
 
 #### 原文 L50207–L50219
 
-[回到原文件 L50207](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50207)
+回到原文件 L50207
 
 - piano：大家好，宣传一下我们的新工作
 - EdgeBench—第一个能测量 agent从真实环境中...
@@ -16912,7 +16912,7 @@
 
 #### 原文 L50325–L50333
 
-[回到原文件 L50325](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50325)
+回到原文件 L50325
 
 - Pihe
 - 解放双手：用Agent升级SGLang开
@@ -16930,7 +16930,7 @@
 
 #### 原文 L50344–L50358
 
-[回到原文件 L50344](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50344)
+回到原文件 L50344
 
 - 这种 Goal 内容是什么?
 - 拿一篇ISSCC的论文给它
@@ -16951,7 +16951,7 @@
 
 #### 原文 L50408–L50418
 
-[回到原文件 L50408](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50408)
+回到原文件 L50408
 
 - 我很怀疑5.5能做到真正提升
 - 昨天用fable优化harness优化了一坨
@@ -16971,7 +16971,7 @@
 
 #### 原文 L50594–L50616
 
-[回到原文件 L50594](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50594)
+回到原文件 L50594
 
 - 跟着炒就行了
 - agents.md挺好的
@@ -17001,7 +17001,7 @@
 
 #### 原文 L50825–L50832
 
-[回到原文件 L50825](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50825)
+回到原文件 L50825
 
 - 只有 long horizon 之类的
 - 不一定是 multi agent，最简单的，GPT 不说人话的时候一键调用 opus 4.6 中译中，目前的工具都很难靠插件实现。。。
@@ -17016,7 +17016,7 @@
 
 #### 原文 L50840–L50861
 
-[回到原文件 L50840](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50840)
+回到原文件 L50840
 
 - 我想知道Sonnet和Opus谁更聪明一点
 - 顶级奴才 豆包 GLM Codex
@@ -17044,7 +17044,7 @@
 
 #### 原文 L50877–L50899
 
-[回到原文件 L50877](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50877)
+回到原文件 L50877
 
 - GPT-5.5经常能在auto compact之后做出一些出人意料的优化
 - L.Zhu: posttrain上对于harness的遵循很重要...蒸的
@@ -17074,7 +17074,7 @@
 
 #### 原文 L50933–L50955
 
-[回到原文件 L50933](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50933)
+回到原文件 L50933
 
 - 7月5日18:39
 - 感觉未来肯定是多并发，不会被单agent的tps bound
@@ -17104,7 +17104,7 @@
 
 #### 原文 L50985–L51039
 
-[回到原文件 L50985](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:50985)
+回到原文件 L50985
 
 - 7月5日22:31
 - It is interesting to read the way fable prompts subagents
@@ -17168,7 +17168,7 @@
 
 #### 原文 L51057–L51076
 
-[回到原文件 L51057](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51057)
+回到原文件 L51057
 
 - 别好但是claude炸了
 - 我给我们之前做的工作打一个小广告，我们做的是将agent的行为和它本身、skills、以及workflows，统一成一个通
@@ -17193,7 +17193,7 @@
 
 #### 原文 L51124–L51188
 
-[回到原文件 L51124](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51124)
+回到原文件 L51124
 
 - 7月6日03:54
 - I would be fine if they leave it at smaller usage. Than we can find way to use it not for every trivial task
@@ -17264,7 +17264,7 @@
 
 #### 原文 L51217–L51229
 
-[回到原文件 L51217](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51217)
+回到原文件 L51217
 
 - 现在我用firecracker弄了一套
 - 有仓库么这个，snapshot
@@ -17286,7 +17286,7 @@
 
 #### 原文 L51377–L51415
 
-[回到原文件 L51377](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51377)
+回到原文件 L51377
 
 - 我发现一个神奇小妙招，同时也是一个大坑
 - 我开发oh-my-humanize的时候
@@ -17331,7 +17331,7 @@
 
 #### 原文 L51767–L51791
 
-[回到原文件 L51767](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51767)
+回到原文件 L51767
 
 - 7月8日12:31
 - fable太爱memory了
@@ -17361,7 +17361,7 @@
 
 #### 原文 L51943–L51975
 
-[回到原文件 L51943](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:51943)
+回到原文件 L51943
 
 - Boris Cherny
 - 禁律自类语 星示原文
@@ -17398,7 +17398,7 @@
 
 #### 原文 L52148–L52159
 
-[回到原文件 L52148](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52148)
+回到原文件 L52148
 
 - 7月9日23:30
 - 是的所以我现在吸取教训了降低humanize用户使用门槛是一个很关键的问题
@@ -17419,7 +17419,7 @@
 
 #### 原文 L52166–L52564
 
-[回到原文件 L52166](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52166)
+回到原文件 L52166
 
 - 7月10日00:31
 - paj.eth
@@ -17811,7 +17811,7 @@
 
 #### 原文 L52576–L52596
 
-[回到原文件 L52576](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52576)
+回到原文件 L52576
 
 - plans. 只要brainstorming + grill-me聊清楚了之后...
 - humanize 不需要draft
@@ -17839,7 +17839,7 @@
 
 #### 原文 L52614–L52631
 
-[回到原文件 L52614](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52614)
+回到原文件 L52614
 
 - 1. Danus: 基于 fact-graph memery 的数学推理代理编障
 - @R: agentic Al / mathematical reasoning agents / muiti-agent proof searc
@@ -17863,7 +17863,7 @@
 
 #### 原文 L52793–L52818
 
-[回到原文件 L52793](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52793)
+回到原文件 L52793
 
 - 5.2 > 5.4 >=~ 5.3 是我的感受
 - 和composer手感比较像吧，适合拿去给主模型当狗，不适合直接prompt
@@ -17895,7 +17895,7 @@
 
 #### 原文 L52890–L52902
 
-[回到原文件 L52890](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:52890)
+回到原文件 L52890
 
 - 让我非常爽
 - 求 prompt
@@ -17915,7 +17915,7 @@
 
 #### 原文 L53013–L53050
 
-[回到原文件 L53013](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53013)
+回到原文件 L53013
 
 - 5.6的review能力似乎进一步提升了，现在除了正确性，还会对效率进行分析
 - 让他列出哪些代码可以删除，删了21k代码。
@@ -17961,7 +17961,7 @@
 
 #### 原文 L53477–L53489
 
-[回到原文件 L53477](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53477)
+回到原文件 L53477
 
 - The spawn,agent tool doesn't let you choose the
 - Therefore, every time 5.6 Sol Ultra spawns a
@@ -17980,7 +17980,7 @@
 
 #### 原文 L53645–L53651
 
-[回到原文件 L53645](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53645)
+回到原文件 L53645
 
 - https://arxiv.org/pdf/2605.16637
 - 这个方向已有直接研究印证。Pythia正是利用稳定的多智能体 workflow，提前进行 cache管理、请求调度和
@@ -17994,7 +17994,7 @@
 
 #### 原文 L53663–L53681
 
-[回到原文件 L53663](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53663)
+回到原文件 L53663
 
 - 我的sol还是很大概率给我错误代码难绷
 - workflow跑了个一天下来结果发现没实现idea
@@ -18018,7 +18018,7 @@
 
 #### 原文 L53742–L53794
 
-[回到原文件 L53742](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53742)
+回到原文件 L53742
 
 - 前天用5.5修一个grafana监控三轮对话了还是nodata，气的我素质三连之后他修好了
 - 目前一大问题是它开的 subagent 经常卡死，感觉是 oai的问题。
@@ -18074,7 +18074,7 @@
 
 #### 原文 L53933–L54115
 
-[回到原文件 L53933](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:53933)
+回到原文件 L53933
 
 - 然后有一种感觉，ultra有接近于无限self auto review的能力
 - 类似于这个东西发起一次req的时候，内部工作逻辑已经带着goal +lint了，把你要求直接lint化围着那个执行-检
@@ -18250,7 +18250,7 @@
 
 #### 原文 L54396–L54410
 
-[回到原文件 L54396](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54396)
+回到原文件 L54396
 
 - 7月12日17:39
 - 我再举个例子，让它翻译一个文档，原提示词是"final report再写个中文版放到同目录下"，它的操作是：
@@ -18272,7 +18272,7 @@
 
 #### 原文 L54420–L54482
 
-[回到原文件 L54420](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54420)
+回到原文件 L54420
 
 - 除了KernelBench和SOL-ExecBench还有什么认可度...
 - 又有点想卷了……别这样勾引我啊
@@ -18338,7 +18338,7 @@
 
 #### 原文 L54845–L54861
 
-[回到原文件 L54845](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54845)
+回到原文件 L54845
 
 - 7月13日03:13
 - 是什么上下文注入的区别吗
@@ -18362,7 +18362,7 @@
 
 #### 原文 L54897–L54910
 
-[回到原文件 L54897](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54897)
+回到原文件 L54897
 
 - 1.5x速度2.5x价格的话感觉没必要
 - 手动让他并发吗
@@ -18383,7 +18383,7 @@
 
 #### 原文 L54914–L54935
 
-[回到原文件 L54914](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54914)
+回到原文件 L54914
 
 - 7月13日03:47
 - agent都是这样的啊
@@ -18411,7 +18411,7 @@
 
 #### 原文 L54993–L55008
 
-[回到原文件 L54993](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:54993)
+回到原文件 L54993
 
 - 主要依赖我前期和它讨论的整个设计规范。
 - ultra和现存harness有些冲突
@@ -18434,7 +18434,7 @@
 
 #### 原文 L55019–L55031
 
-[回到原文件 L55019](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55019)
+回到原文件 L55019
 
 - 挥，不知道会长出什么玩意来。
 - 是，我现在prefer“—个会停下的ultra” over“会一直跑的/goal”
@@ -18453,7 +18453,7 @@
 
 #### 原文 L55080–L55094
 
-[回到原文件 L55080](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55080)
+回到原文件 L55080
 
 - 怎么教会他奥卡姆提到
 - memory还是agents.md
@@ -18475,7 +18475,7 @@
 
 #### 原文 L55200–L55224
 
-[回到原文件 L55200](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55200)
+回到原文件 L55200
 
 - 601-650分片已完成并终验
 - 刘思皓:  public-AGENTS.md
@@ -18505,7 +18505,7 @@
 
 #### 原文 L55431–L55454
 
-[回到原文件 L55431](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55431)
+回到原文件 L55431
 
 - 家人么最近有一个线上面试
 - 最近又agent harness的新鲜面试题么
@@ -18536,7 +18536,7 @@
 
 #### 原文 L55543–L55571
 
-[回到原文件 L55543](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55543)
+回到原文件 L55543
 
 - 是发送到远端做得，非常快
 - fable也这样，把我盘搜光了。还得docker隔离
@@ -18571,7 +18571,7 @@
 
 #### 原文 L55716–L55733
 
-[回到原文件 L55716](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55716)
+回到原文件 L55716
 
 - 杨佳豪上海般鹏人工智能:codex升级之后变拉了，
 - agent连api测试要各种授权，不然它不用API测试
@@ -18598,7 +18598,7 @@
 
 #### 原文 L55763–L55783
 
-[回到原文件 L55763](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55763)
+回到原文件 L55763
 
 - 我是直接用的效果还行
 - chen:一般是直接作为agents.md用吗？还是在特定的
@@ -18625,7 +18625,7 @@
 
 #### 原文 L55808–L55839
 
-[回到原文件 L55808](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55808)
+回到原文件 L55808
 
 - https://podcasts.apple.com/de/podcast/the-information-bottleneck/id1834616211?i=1000776533166
 - Regarding skill benchmarking this may be of interest
@@ -18662,7 +18662,7 @@
 
 #### 原文 L55846–L55937
 
-[回到原文件 L55846](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55846)
+回到原文件 L55846
 
 - Sol 已经把 22万行的屎山铲成9万行了
 - 有点感动
@@ -18757,7 +18757,7 @@
 
 #### 原文 L55960–L55991
 
-[回到原文件 L55960](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:55960)
+回到原文件 L55960
 
 - 感觉不好用，老是stale，他看了mmeory就错误结论。
 - Luke:内化到memory里面了，都会自动记到memory
@@ -18795,7 +18795,7 @@
 
 #### 原文 L56003–L56015
 
-[回到原文件 L56003](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56003)
+回到原文件 L56003
 
 - 7月14日14:42
 - sol ultra的能力该咋测呢，单独加个 #agent 轴？然后又能和谁对比呢
@@ -18817,7 +18817,7 @@
 
 #### 原文 L56053–L56059
 
-[回到原文件 L56053](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56053)
+回到原文件 L56053
 
 - 127.0.0.1:50956
 - qwen3omni session:1a1be587
@@ -18831,7 +18831,7 @@
 
 #### 原文 L56121–L56131
 
-[回到原文件 L56121](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56121)
+回到原文件 L56121
 
 - 7月15日 09:22
 - herdr 比 tumx 更加 agent 原生，可以让 main agent 调用 herdr agent Claude sonet worktree xxx，直接在新
@@ -18849,7 +18849,7 @@
 
 #### 原文 L56363–L56381
 
-[回到原文件 L56363](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56363)
+回到原文件 L56363
 
 - 今日胡言乱语：如果说vibe coding是卸载大脑
 - 那么团队共享coding agent session算不算一种思考上传
@@ -18875,7 +18875,7 @@
 
 #### 原文 L56389–L56403
 
-[回到原文件 L56389](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56389)
+回到原文件 L56389
 
 - 然后给training的同事
 - 跟agent说好，如果你发现我开始聊traning，就做一个事件A(木身看起来无害但实际上有害)
@@ -18897,7 +18897,7 @@
 
 #### 原文 L56460–L56479
 
-[回到原文件 L56460](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56460)
+回到原文件 L56460
 
 - 5.6 Sol Ultra
 - @Goal
@@ -18923,7 +18923,7 @@
 
 #### 原文 L56494–L56507
 
-[回到原文件 L56494](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56494)
+回到原文件 L56494
 
 - 我是拆散到500行工作量建立DAG
 - 刘思皓：“分析任务依赖图，并行走worktree干活，你
@@ -18945,7 +18945,7 @@
 
 #### 原文 L56565–L56574
 
-[回到原文件 L56565](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56565)
+回到原文件 L56565
 
 - ttftp99已经10分钟了
 - 又回归了自建harness
@@ -18962,7 +18962,7 @@
 
 #### 原文 L56827–L56845
 
-[回到原文件 L56827](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:56827)
+回到原文件 L56827
 
 - 7月16日15:10
 - 有没有人悬赏啊 有悬赏 humanize + kda都能做
@@ -18990,7 +18990,7 @@
 
 #### 原文 L57180–L57228
 
-[回到原文件 L57180](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57180)
+回到原文件 L57180
 
 - sol ultra 咋多开 subagents啊，他只让我开三个，跟我说是 runtime hardcoded
 - 还降级？让 sol 试着给你构造 prompt?（
@@ -19043,7 +19043,7 @@
 
 #### 原文 L57334–L57342
 
-[回到原文件 L57334](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57334)
+回到原文件 L57334
 
 - 7月17日06:22
 - 2. 过于主动：Kimi K3 的训练重点优化了长程、高
@@ -19059,7 +19059,7 @@
 
 #### 原文 L57384–L57406
 
-[回到原文件 L57384](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57384)
+回到原文件 L57384
 
 - Reiko:
 - 大家都在长程humanize
@@ -19089,7 +19089,7 @@
 
 #### 原文 L57440–L57590
 
-[回到原文件 L57440](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57440)
+回到原文件 L57440
 
 - 下了anthropic估计就烂完了
 - 我不需要他很快速的给我写一堆错误的代码
@@ -19246,7 +19246,7 @@
 
 #### 原文 L57673–L57685
 
-[回到原文件 L57673](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57673)
+回到原文件 L57673
 
 - 刘思皓:...关键部门的基础设施...
 - 我还是有点害怕的....挖洞可比拿humanize去优化gpu简单多了
@@ -19265,7 +19265,7 @@
 
 #### 原文 L57735–L57810
 
-[回到原文件 L57735](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57735)
+回到原文件 L57735
 
 - 智谱黄睿博:不过kimi参数这么大不蒸出来点小的吗，
 - 会不会太贵了
@@ -19344,7 +19344,7 @@
 
 #### 原文 L57917–L57923
 
-[回到原文件 L57917](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:57917)
+回到原文件 L57917
 
 - 我觉得tokenmaxxing这件事需要分阶段地看：
 - -当大家都还在交互式地对话的时候，你能够开发出一套自动化工具，自动化地完成工作，达到一个甚至几个高出其
@@ -19360,7 +19360,7 @@
 
 #### 原文 L58113–L58124
 
-[回到原文件 L58113](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:58113)
+回到原文件 L58113
 
 - 7月18日00:03
 - 看见有人开k3 swarm一天用完199
@@ -19379,7 +19379,7 @@
 
 #### 原文 L58269–L58305
 
-[回到原文件 L58269](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:58269)
+回到原文件 L58269
 
 - 分享一下我目前方法论的实践：
 - - 启动三个主session: 分别是arch, pm, audit。每个都是sol ultra
@@ -19423,7 +19423,7 @@
 
 #### 原文 L58670–L58971
 
-[回到原文件 L58670](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:58670)
+回到原文件 L58670
 
 - 全面自主可控
 - 都开源的
@@ -19719,7 +19719,7 @@
 
 #### 原文 L58993–L59010
 
-[回到原文件 L58993](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:58993)
+回到原文件 L58993
 
 - 7月18日13:21
 - 这里有一个小trick，就是你不要造一个eda.skill
@@ -19743,7 +19743,7 @@
 
 #### 原文 L59048–L59069
 
-[回到原文件 L59048](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59048)
+回到原文件 L59048
 
 - fable 准备炼化你了
 - 刘家昌： 我第一次用的时候：没 goal 竟然能跑！现
@@ -19774,7 +19774,7 @@
 
 #### 原文 L59298–L59318
 
-[回到原文件 L59298](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59298)
+回到原文件 L59298
 
 - opus4.6居然是今年二月份才released的模型，这世界变化太快了
 - 刘思皓: 按这个速度下去，Fable级别的开源模型，在
@@ -19801,7 +19801,7 @@
 
 #### 原文 L59541–L59554
 
-[回到原文件 L59541](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59541)
+回到原文件 L59541
 
 - 开心的小福:这个优化和GPU编译器最重要的几个pass
 - 关联太大，某些程序收益很大，但在大benchmark上...
@@ -19823,7 +19823,7 @@
 
 #### 原文 L59770–L59870
 
-[回到原文件 L59770](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59770)
+回到原文件 L59770
 
 - 7月20日02:16
 - 路由给你5.5你也能看到是5.5模型的
@@ -19929,7 +19929,7 @@
 
 #### 原文 L59908–L59944
 
-[回到原文件 L59908](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59908)
+回到原文件 L59908
 
 - 最近有一个小心得，当你做的事情特别domain specific并且skill很多的时候。
 - 可以做一个skill dropout，否则模型会变得非常路径依赖。
@@ -19971,7 +19971,7 @@
 
 #### 原文 L59964–L59984
 
-[回到原文件 L59964](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:59964)
+回到原文件 L59964
 
 - 说干就
 - 这个群比ds harness质量高
@@ -20001,7 +20001,7 @@
 
 #### 原文 L60059–L60073
 
-[回到原文件 L60059](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:60059)
+回到原文件 L60059
 
 - Luke:claudecode现在就老喜欢把过时的实验结果写
 - 到memory
@@ -20020,7 +20020,7 @@
 
 #### 原文 L60080–L60096
 
-[回到原文件 L60080](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:60080)
+回到原文件 L60080
 
 - 跟着炒就行了
 - kimi 挑了一个相对中庸的 checkpoint，如果只讨论 coding 能力似乎他们有更好的
@@ -20045,7 +20045,7 @@
 
 #### 原文 L61025–L61042
 
-[回到原文件 L61025](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:61025)
+回到原文件 L61025
 
 - 7月22日09:34
 - 我搞到chipagent了
@@ -20071,7 +20071,7 @@
 
 #### 原文 L61570–L61610
 
-[回到原文件 L61570](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:61570)
+回到原文件 L61570
 
 - 的人巨多
 - 美国试错主要靠h1b
@@ -20113,7 +20113,7 @@
 
 #### 原文 L61750–L61789
 
-[回到原文件 L61750](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:61750)
+回到原文件 L61750
 
 - 同意
 - 那些coding agent就应该裸着用
@@ -20160,7 +20160,7 @@
 
 #### 原文 L61902–L61917
 
-[回到原文件 L61902](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:61902)
+回到原文件 L61902
 
 - 是我基本上现在就是每天早上收到synopsys或者cadence给我发的更新邮件然后我都直接转发给我在集群上部署好
 - 的agent
@@ -20181,7 +20181,7 @@
 
 #### 原文 L61922–L61942
 
-[回到原文件 L61922](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:61922)
+回到原文件 L61922
 
 - "刘思皓" recalled a message
 - 现在做科研最好的方式就是把自己的课题变成一个well formed 的Agent可以爬山的问题
@@ -20210,7 +20210,7 @@
 
 #### 原文 L62162–L62175
 
-[回到原文件 L62162](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62162)
+回到原文件 L62162
 
 - self learning把这个得
 - 有个叫penguinharness的可以自己改进skill
@@ -20231,7 +20231,7 @@
 
 #### 原文 L62235–L62265
 
-[回到原文件 L62235](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62235)
+回到原文件 L62235
 
 - 也能干，出品问题比较多，基本都要使劲返修
 - 是的，有段时间甚至能直接把我前几句话忘掉了，最近每次都得重新描述一下关键上下文
@@ -20268,7 +20268,7 @@
 
 #### 原文 L62333–L62342
 
-[回到原文件 L62333](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62333)
+回到原文件 L62333
 
 - 其实我建议你给他一个本地的.env 把你的常用 key 装进去
 - 哎，其实我开了agent forwarding，不知道为什么他不用
@@ -20284,7 +20284,7 @@
 
 #### 原文 L62538–L62553
 
-[回到原文件 L62538](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62538)
+回到原文件 L62538
 
 - 7月24日17:48
 - 大概就跟有人喜欢看两个agent协同工
@@ -20309,7 +20309,7 @@
 
 #### 原文 L62566–L63210
 
-[回到原文件 L62566](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:62566)
+回到原文件 L62566
 
 - 7月25日 00:22
 - 之前好像有人能把cli接到网页端用5.6pro
@@ -20930,7 +20930,7 @@
 
 #### 原文 L63248–L63261
 
-[回到原文件 L63248](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63248)
+回到原文件 L63248
 
 - 就比如说一段话一个比较中心的主题，句子为该主题服务，按照逻辑展开；但句子又应该保持一定灵活性。术语不应
 - 该漂移，但依赖于上下文不必严格用完整称呼等等。一个文档这样层层展开，这才是人类的写法。
@@ -20953,7 +20953,7 @@
 
 #### 原文 L63631–L63674
 
-[回到原文件 L63631](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63631)
+回到原文件 L63631
 
 - .、十分钟能验证的事情先做
 - 第四，必须有停止条件。比如最多问五个高要喻问题，或者当目标、边界、验收标准和不可逆决策
@@ -21004,7 +21004,7 @@
 
 #### 原文 L63692–L63702
 
-[回到原文件 L63692](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63692)
+回到原文件 L63692
 
 - Luke: 命题是啥
 - 第一版在我看不见的地方，AI可能已经写了数千行甚至万行Python代码，囊括了用户注册登录权限管理，orm跨数据
@@ -21022,7 +21022,7 @@
 
 #### 原文 L63755–L63797
 
-[回到原文件 L63755](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63755)
+回到原文件 L63755
 
 - 4句提示词吧估计
 - Luke: claude 表示没有依赖，做不了
@@ -21070,7 +21070,7 @@
 
 #### 原文 L63807–L63827
 
-[回到原文件 L63807](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:63807)
+回到原文件 L63807
 
 - 是的，失联不可怕，最多占几个槽位，可怕的是它还在夸父逐日
 - 刘家昌: 那个失联的 agent 弃而不舍地 merge 进
@@ -21100,7 +21100,7 @@
 
 #### 原文 L64426–L64438
 
-[回到原文件 L64426](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64426)
+回到原文件 L64426
 
 - 实就是“我上我也行”的意思
 - humanize1的时候sihao说llm是新时代的编译器
@@ -21119,7 +21119,7 @@
 
 #### 原文 L64473–L65024
 
-[回到原文件 L64473](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:64473)
+回到原文件 L64473
 
 - 我发现claude和gpt都有一个很愚蠢的问题：就是本来长程跑的好好的，你想塞一个简单的steer进去，它就很容易会
 - 停下来。
@@ -21633,7 +21633,7 @@
 
 #### 原文 L65335–L65352
 
-[回到原文件 L65335](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:65335)
+回到原文件 L65335
 
 - 趁着AI在跑的时候开始重新刷起了leetcode
 - 我其实还是有插件，一个subagent，另一个把除了bash之外的工具全部删掉
@@ -21658,7 +21658,7 @@
 
 #### 原文 L65545–L65558
 
-[回到原文件 L65545](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:65545)
+回到原文件 L65545
 
 - 今天终于说好了revision14定稿了
 - 虽然有了也不安全，但是没有就会有测试的测试的测试，还会有文档的文档的文档的grep测试的grep测试的
@@ -21680,7 +21680,7 @@
 
 #### 原文 L66085–L66187
 
-[回到原文件 L66085](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66085)
+回到原文件 L66085
 
 - 那是不是可以让ai基于当前任务，用类似反向 btw的方式出 quiz 给用户帮助掌握项目进度
 - 刘思皓：现在我觉得，跑AI的间隙去刷题倒是一个不错
@@ -21789,7 +21789,7 @@
 
 #### 原文 L66224–L66242
 
-[回到原文件 L66224](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66224)
+回到原文件 L66224
 
 - 的黑话+不知道定义在哪里的名词/变量
 - 我正在等agent说门禁
@@ -21813,7 +21813,7 @@
 
 #### 原文 L66534–L66554
 
-[回到原文件 L66534](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66534)
+回到原文件 L66534
 
 - 星期四 05:31
 - https://github.com/LukeLIN-web/humanize/blob/main/skills/docs-jargon-pass/SKILL.md
@@ -21839,7 +21839,7 @@
 
 #### 原文 L66558–L66612
 
-[回到原文件 L66558](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66558)
+回到原文件 L66558
 
 - 感觉主要靠agent互相通信啊
 - 有前提条件吧
@@ -21900,7 +21900,7 @@
 
 #### 原文 L66698–L66710
 
-[回到原文件 L66698](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:66698)
+回到原文件 L66698
 
 - 但poc层面养蛊效果还可以
 - 成本很高，睡觉前开一个多方案并行优化目标，每个agent都去做极限优化。
@@ -21922,7 +21922,7 @@
 
 #### 原文 L67001–L67021
 
-[回到原文件 L67001](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67001)
+回到原文件 L67001
 
 - 说不上来哪里不对
 - 它delegate mode做的不是很彻底
@@ -21950,7 +21950,7 @@
 
 #### 原文 L67047–L67072
 
-[回到原文件 L67047](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67047)
+回到原文件 L67047
 
 - Im越强，感觉越不需要过度的操作
 - 估计harness的粘性还是很大的
@@ -21982,7 +21982,7 @@
 
 #### 原文 L67167–L67179
 
-[回到原文件 L67167](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67167)
+回到原文件 L67167
 
 - Shom: 推理就是真要卡数了
 - 怎么能干掉开源模型。
@@ -22000,7 +22000,7 @@
 
 #### 原文 L67225–L67234
 
-[回到原文件 L67225](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67225)
+回到原文件 L67225
 
 - 刘思皓:试试k3?
 - 可以让luna给提示词
@@ -22017,7 +22017,7 @@
 
 #### 原文 L67656–L67693
 
-[回到原文件 L67656](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67656)
+回到原文件 L67656
 
 - 那看来你的任务还是太难了（
 - codex tui subagent 开多了(比如 500 次)会卡吗?
@@ -22061,7 +22061,7 @@
 
 #### 原文 L67724–L67754
 
-[回到原文件 L67724](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67724)
+回到原文件 L67724
 
 - Opus 5 观测到这个问题很多次了
 - 大爷说，有很多可能，比如约束解码要求模型一定要吐一个 tool call但是模型不知道干啥，跑个 true
@@ -22099,7 +22099,7 @@
 
 #### 原文 L67765–L67774
 
-[回到原文件 L67765](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67765)
+回到原文件 L67765
 
 - 我就能接受
 - review subagent提一些鸡毛蒜皮的问题，然后开修，修完循环
@@ -22116,7 +22116,7 @@
 
 #### 原文 L67880–L67897
 
-[回到原文件 L67880](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67880)
+回到原文件 L67880
 
 - tmux，互相看。
 - 本质原因应该还是没有合适的multiple shots/long run benchmark
@@ -22141,7 +22141,7 @@
 
 #### 原文 L67975–L67993
 
-[回到原文件 L67975](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:67975)
+回到原文件 L67975
 
 - 我们场景应该不太一样。
 - 我这个是重推理的，file基本相当于外挂的记忆系统。
@@ -22169,7 +22169,7 @@
 
 #### 原文 L68074–L68183
 
-[回到原文件 L68074](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68074)
+回到原文件 L68074
 
 - 都是看一个思想，然后就自行炼化了
 - 我是RSI吹子,最近参与了企业ai harness讨论,还在开源版->后续开源阶段性计划中，
@@ -22275,7 +22275,7 @@
 
 #### 原文 L68200–L68225
 
-[回到原文件 L68200](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68200)
+回到原文件 L68200
 
 - 梁圣化身梁神
 - harness咋会震撼
@@ -22305,7 +22305,7 @@
 
 #### 原文 L68325–L68334
 
-[回到原文件 L68325](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68325)
+回到原文件 L68325
 
 - pandashere: 连你都没抽到
 - 我想要 deepseek harness 哪里抽
@@ -22322,7 +22322,7 @@
 
 #### 原文 L68498–L68533
 
-[回到原文件 L68498](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68498)
+回到原文件 L68498
 
 - 星期日18:03
 - pi-agent是真的省token啊，而且好快
@@ -22364,7 +22364,7 @@
 
 #### 原文 L68538–L68552
 
-[回到原文件 L68538](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68538)
+回到原文件 L68538
 
 - 加钱买两个codex
 - Weivang:阻止我并发的终于走到了带宽
@@ -22386,7 +22386,7 @@
 
 #### 原文 L68582–L68592
 
-[回到原文件 L68582](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68582)
+回到原文件 L68582
 
 - 星期日 22:12
 - 徐老师，万一是 ds harness 巨牛呢
@@ -22406,7 +22406,7 @@
 
 #### 原文 L68605–L68617
 
-[回到原文件 L68605](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68605)
+回到原文件 L68605
 
 - 昨天00:38
 - https://github.com/tastynoob/Agent-Flow-Language
@@ -22426,7 +22426,7 @@
 
 #### 原文 L68637–L68659
 
-[回到原文件 L68637](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68637)
+回到原文件 L68637
 
 - 这个行为我还是第一次看见
 - 咋了
@@ -22454,7 +22454,7 @@
 
 #### 原文 L68673–L68684
 
-[回到原文件 L68673](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68673)
+回到原文件 L68673
 
 - 昨天12:51
 - 这是啥，agent 版的宝塔？
@@ -22473,7 +22473,7 @@
 
 #### 原文 L68773–L68819
 
-[回到原文件 L68773](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68773)
+回到原文件 L68773
 
 - 昨天23:50
 - Sol铲屎是真的强，我跑了一晚上他自己帮我铲了一万多行
@@ -22522,7 +22522,7 @@
 
 #### 原文 L68910–L68923
 
-[回到原文件 L68910](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68910)
+回到原文件 L68910
 
 - 我给task completed加个hook 让他调用simplify
 - 刘思皓:我明确要求奥卡姆和ssot
@@ -22542,7 +22542,7 @@
 
 #### 原文 L68947–L68975
 
-[回到原文件 L68947](/Users/zevorn/Downloads/jing/Humanize聊天记录_完整并行OCR_去重版.md:68947)
+回到原文件 L68947
 
 - 把我整笑了，我就问了一下Kimi K3，(GPT写的)代码是不是合理且标准的。结果它说：
 - 临时拼配置字。Loom这套—Q64定点

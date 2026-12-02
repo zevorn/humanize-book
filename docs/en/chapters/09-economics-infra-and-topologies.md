@@ -52,9 +52,9 @@ flowchart TB
 
 Once `Service` is split out, CI caches results by exact commit hash, leaf unit tests never rerun redundantly, and system-level tests propagate upward along the task tree. In Lean formalization workflows, it can also intercept `lake` commands and forward them to a shared build service so each proposition builds once across the entire cluster. That same day, `hmz` retired the legacy `codex` CLI wrapper and switched directly to `codex app server`.
 
-### Fixing Turn-End Background Process Kills (`#465`) and Session Directory Isolation
+### Fixing Turn-End Background Process Kills (`#477`) and Session Directory Isolation
 
-In systems and AI engineering, an agent routinely uses `setsid` or `nohup` to launch a background vLLM server or a multi-hour GPU training job during a turn. On October 17, the community filed `humanfia/humanize#465`, pointing out that `hmz`'s turn-end process-tree cleanup was killing those long-running background jobs; I had also reported automated sessions polluting the local Codex sidebar history. Three days later, `v0.2.1` shipped full cross-turn survival for background jobs and isolated automated macOS sessions into a separate directory.
+In systems and AI engineering, an agent routinely uses `setsid` or `nohup` to launch a background vLLM server or a multi-hour GPU training job during a turn. On October 17, the community filed `humanfia/humanize#465`, pointing out that `hmz`'s turn-end process-tree cleanup was killing those long-running background jobs and asking for them to outlive the session; I had also reported automated sessions polluting the local Codex sidebar history. Merged on October 18 as `humanfia/humanize#477`, the fix shipped in `v0.2.1` on October 20, which delivered full cross-turn survival for background jobs and isolated automated macOS sessions into a separate directory.
 
 ### Splitting Vibe and Auto Cleanly: `Humanize Desktop 0.3.0`
 
@@ -136,6 +136,6 @@ All papers, repository URLs, and errata cited across the book are cataloged in [
 
 ::: details Sources & Further Reading
 - **Primary logs & public milestones**: Facts, dates, and quotes in this chapter are verified against Humanfia community engineering logs from September to December 2026, OpenAI's October 21 caching announcement, DeepSeek's `DeepInfer` 3FS cache disclosure, HuggingFace's PyBot experiment (November 17), Bespoke Labs Multi Agent Coordination Bench (November 19), and `humanfia/humanize` `v0.1.0` through `v0.3.0` release notes, archived in the anonymized primary-source verification log under `materials/research/`.
-- **Related repos & PRs**: macOS Copy-on-Write optimization is in `humanfia/flowverse#19`; turn-end background process survival fix is in `humanfia/humanize#465`; the full repo and paper index lives in [Appendix A](/en/appendix/a-resources).
+- **Related repos & PRs**: macOS Copy-on-Write optimization is in `humanfia/flowverse#19`; turn-end background process survival fix is in `humanfia/humanize#477` (request in `#465`); the full repo and paper index lives in [Appendix A](/en/appendix/a-resources).
 - **Related stories**: [20 | 0.5s Lean Bug Hunt and the Orchestrator-Less Experiment](/en/stories/20-git-imitation-and-lean-bug) · [22 | "All the Meat Buried Under Plain Rice"](/en/stories/22-meat-under-white-rice) · [24 | "If It Had Converged, `hmz` Would Have No Reason to Exist"](/en/stories/24-neon-adventurer-guild-and-120k) · [18 | Bringing Human Back as a Node in Flow: 141-Agent 4D Kakeya and the MFCP Debate](/en/stories/18-outworlder-and-mfcp).
 :::
