@@ -1,16 +1,16 @@
 # Flow Science
 
-After collapsing 118 glue files down to 7 and landing real results across four domains (formal math proofs, science Olympiads, CUDA kernels, and machine learning engineering), engineers kept asking the same question, both in everyday community discussions and during the MFCP open-source practice talk I hosted on November 13, 2026:
+After collapsing 118 glue files down to 7 and posting verified results across formal proofs, science Olympiads, CUDA kernels, and ML engineering, engineers kept asking the same question, both in daily community threads and at the November 13, 2026 MFCP talk I hosted:
 
-"You have shown a long list of workflows: RLCR, Flame-Chase, `parallel_git_pr`, `fixed_interrupt`, `recursive_lean_prover`. Are these just a bag of one-off engineering tricks for specific tasks, or are there general laws underneath that transfer across tasks and can be tested through controlled ablations?"
+"Are RLCR, Flame-Chase, `parallel_git_pr`, `fixed_interrupt`, and `recursive_lean_prover` just task-specific engineering tricks, or do transferable laws sit underneath that can be tested through controlled ablations?"
 
-The answer is clear: Flow is an engineering practice, and it is also a science (Flow Science) that can be formally modeled and evaluated through controlled ablation experiments.
+Controlled experiments give a clear answer: Flow is both an engineering craft and an empirical science (**Flow Science**) amenable to mathematical reduction and single-variable ablation.
 
 ## Is Flow Just Engineering Tricks, or a Science?
 
-Looking at the broader technical trajectory, large language models scale capability through parameter count and training data, coding agents extend their reach through tools like shells, filesystems, and compilers, and the next dimension of scaling lies in Flow. At its core, a Flow only governs four things: who steps up next, what you ask them, what you let them remember, and when to stop. Even when the underlying model and tools stay completely fixed, changing the outer orchestration alone moves the final outcome into a vastly different regime.
+Foundation models scale capability through parameters and data; coding agents extend reach through shells, filesystems, and compilers; **Flow forms an independent third scaling axis**. Every Flow governs four decisions: who steps up next, what prompt they receive, what state survives across turns, and when execution halts. Holding base weights and CLI tools completely fixed, changing outer orchestration alone shifts results into a markedly higher regime.
 
-In July 2026, the Humanfia team ran a clean three-tier ladder measurement: holding the exact same GPT model constant, they compared raw API calls (Model), the vendor's native CLI (Tool), and running that same CLI inside a Humanize Flow (Flow):
+In July 2026, the Humanfia team measured a clean three-tier ladder on a fixed GPT model comparing raw API calls (Model), the vendor's native CLI (Tool), and running that exact CLI inside a Humanize Flow (Flow):
 
 | Benchmark Task | Model (Raw API) | Tool (Vendor CLI) | Flow (Humanize) |
 | --- | --- | --- | --- |
@@ -19,22 +19,22 @@ In July 2026, the Humanfia team ran a clean three-tier ladder measurement: holdi
 | SuperChem (accuracy) | 47.0% | 56.8% | 62.4% |
 | HLE subset (accuracy) | 29% | 42% | 63% |
 
-Two months later, in the `KDA²` experiment, the team re-ran the exact same ladder across four new models (`GPT-5.6-sol`, `Kimi-K3`, `GLM-5.3`, and `DeepSeek V4 Pro`), and the pattern repeated cleanly (on PutnamBench, for instance, `Kimi-K3` climbed from 1 solved via raw API and 4 via CLI to 47 under Flow). Fundamentally, Flow does not conjure new parameters out of thin air; what it actually solves is keeping the capability a model already has from leaking away over long-horizon runs into context noise, spinning in circles, and giving up too early.
+Re-tested two months later in `KDA²` across `GPT-5.6-sol`, `Kimi-K3`, `GLM-5.3`, and `DeepSeek V4 Pro`, the exact ladder recurred (`Kimi-K3` climbed from 1 raw-API solve and 4 CLI solves to 47 under Flow on PutnamBench). Flow adds zero parameters; it prevents existing model capability from dissipating into context noise, circular retries, and premature exits.
 
-More importantly, Flow can be studied systematically as a science because **a huge fraction of concrete coding tasks and engineering problems reduce to a small set of foundational mathematical models**. Whenever the underlying problem structure matches, the same Flow family transfers across domains, and we can isolate individual dimensions for controlled ablations.
+Flow admits systematic study because **diverse engineering and research tasks reduce to a small set of foundational mathematical classes**:
 
-| Problem Class | Mathematical Form & "Done" Criterion | Typical Engineering Scenarios | Matching Flow Family |
+| Problem Class | Mathematical Form & "Done" Criterion | Typical Engineering Scenarios | Validated Flows & Status |
 | --- | --- | --- | --- |
-| **Constraint Satisfaction** | Find a feasible solution satisfying all constraints (`find x s.t. x ∈ C`); done when features are complete, tests pass, and lint is clean | Building apps from scratch, build-system migrations, routine business modules | RLCR (`humanize1`), Ralph Loop, RLAR |
-| **Optimization** | Unknown performance lower bound; keep driving cost down or metrics up (`min f(x)`); compiling and running on real hardware guarantees feasibility | CUDA kernel optimization, VLIW kernel tuning, quantization recipe search | Flame-Chase, `Parallel FC · Git/PR Lite` |
-| **Decision** | Output an explicit "yes / no" verdict backed by an independently verifiable certificate | Formal theorem proving, security vulnerability reachability, compliance audits | Open research direction |
-| **Prediction** | Output calibrated probability or numeric estimates | Kaggle modeling, time-series forecasting, scientific experiment estimation | Open research direction |
-| **Game-theoretic** | Construct an equilibrium or dominant strategy that holds up against adversaries | Red/blue team defense, multi-party protocol design, bidding and scheduling policies | Open research direction |
-| **Counting** | Produce exact counts or exhaustive enumerations | Combinatorial counting, full-path coverage statistics | Open research direction |
+| **Constraint Satisfaction** | Feasible solution meeting all constraints (`find x s.t. x ∈ C`); features complete, tests green, lint clean | Greenfield apps, build migrations, standard product modules | RLCR (`humanize1`), Ralph Loop, RLAR |
+| **Optimization** | Unknown lower bound; drive cost down or score up (`min f(x)`); hardware execution proves feasibility | CUDA kernels, VLIW tuning, quantization recipe search | Flame-Chase, `Parallel FC · Git/PR Lite` |
+| **Decision** | Explicit "yes / no" verdict backed by an independently checkable certificate | Formal theorem proving, vulnerability reachability, compliance audits | Validated in theorem proving via `HOA`, `recursive_lean_prover`, `Humanize-Prover`; general cross-domain Flows evolving |
+| **Prediction** | Calibrated probability distribution or numerical estimate | Kaggle modeling, time-series forecasting, experimental estimation | Validated in ML competitions via `HMA`; general cross-domain Flows evolving |
+| **Game-theoretic** | Equilibrium or dominant strategy resilient against adversaries | Red/blue security defense, multi-party protocols, bidding policies | Open exploration |
+| **Counting** | Exact counts or exhaustive enumerations | Combinatorial counting, full-path coverage | Open exploration |
 
-During the November 13 MFCP talk, Zijian Zhang summed up Flow Science with a vivid phrase: **At its heart, Flow Science is the art of agents' management.** Think of every frontier agent as a highly capable individual contributor, and the harness as their desk and toolbox. In real-world engineering, a single person and a single desk cannot carry a large, complex system; you have to build a team, divide roles, and establish review and handoff rules. Flow studies the exact same problem: given the same budget of several million output tokens, tossing it into a single chat window to improvise produces a dramatically different result from routing it through a well-structured Flow.
+At the November 13 MFCP talk, Zijian Zhang summarized Flow Science as **"the art of agents' management"**: if a frontier agent is a strong individual contributor and the harness is their desk and toolkit, shipping large systems requires team roles, review gates, and handoff contracts.
 
-Following this line of thought, the team decomposed their flagship optimization workflow, **Flame-Chase**, into six independently controllable ablation dimensions:
+Decomposing **Flame-Chase** into six orthogonal ablation dimensions allowed the team to isolate one variable at a time:
 
 ```mermaid
 flowchart LR
@@ -47,30 +47,22 @@ flowchart LR
     FC --> D6["6. Goal Tracking: Fixed / Progressive / Fixed Interrupt"]
 ```
 
-By locking five dimensions and varying only one at a time, the Humanfia team distilled five highly practical empirical laws from extensive controlled experiments.
-
 ## Finding 1: Different Problems Need Different Flows (No Free Lunch)
 
-The first law showed up consistently across every cross-task experiment: **there is no universal Flow that wins on every problem.**
-
-To strip out confounding differences in base model capability, the team fixed the underlying model pool and benchmarked single-session `/goal`, Ralph Loop, RLCR, RLAR, and Flame-Chase side by side across four very different benchmarks:
+Across fixed-model cross-benchmark evaluations, **no single Flow dominates every problem structure**:
 
 | Benchmark | Fixed-Model Ablation Results | Curve Shape & Mechanism Notes |
 | --- | --- | --- |
-| **MLE-bench** (75 Kaggle problems, 6h) | Flame-Chase took the lead from hour 1 and tied Claude Opus 5 `/goal` at **52/75** by hour 6; under best-submission evaluation, HMA reached a **78.2%** medal rate (vs. Opus 5 solo at 72.4% and GPT-5.6-sol solo at 68.0%) | Cross-session context resets balance code accumulation with search restarts |
-| **HLE** | `/goal` started fastest early on, but Flame-Chase overtook it around hour 1 and achieved the highest final score; Ralph Loop and RLCR started slower and surged later | Different Flows have different time-to-return slopes; the optimal choice depends on short vs. long budgets |
-| **ProgramBench** | **Flame-Chase 90.2** > **Claude Opus 5 `/goal` 87.8** > **RLAR 86.4** > **GPT-5.6 Sol `/goal` 79.8** | Heterogeneous alternation consistently outperforms single-model `/goal` and single-path review on general coding benchmarks |
-| **Anthropic Performance Takehome** (VLIW + SIMD) | All single-model Flows stalled around **1,045 to 1,080 cycles**; only dual-model Flame-Chase broke below **1,010 cycles** and pushed down to **1,000 cycles** | On unfamiliar hardware architectures, single models get trapped in local minima; heterogeneous switching breaks through |
+| **MLE-bench** (75 Kaggle problems, 6h) | Flame-Chase led from hour 1 and tied Claude Opus 5 `/goal` at **52/75** at hour 6; under best-submission scoring, HMA hit **78.2%** medals (vs. Opus 5 solo 72.4%, GPT-5.6-sol solo 68.0%) | Context resets pair disk code accumulation with fresh search restarts |
+| **HLE** | `/goal` rose fastest initially; Flame-Chase overtook around hour 1 for the highest final score; Ralph Loop and RLCR surged late | Distinct time-return slopes favor different Flows under short vs. long budgets |
+| **ProgramBench** | **Flame-Chase 90.2** > **Claude Opus 5 `/goal` 87.8** > **RLAR 86.4** > **GPT-5.6 Sol `/goal` 79.8** | Heterogeneous relays consistently beat solo `/goal` and single-path review |
+| **Anthropic Performance Takehome** (VLIW + SIMD) | Every single-model Flow plateaued at **1,045–1,080 cycles**; dual-model Flame-Chase broke **1,010** down to **1,000 cycles** | Heterogeneous handoffs escape single-model local minima on unfamiliar hardware |
 
-Look at those four sets of curves together and no two behave the same way. The engineering intuition is straightforward: building a typical business application is a constraint satisfaction problem, where subtle bugs cannot be caught by mechanical scoring alone, so you want an independent reviewer in RLCR or RLAR checking requirements and edge cases line by line. Writing a CUDA kernel or a VLIW kernel, by contrast, is an optimization problem with no known theoretical lower bound. A compiler plus a real-hardware benchmark tells you correctness and speed in seconds; spending tokens on a reviewer reading diffs line by line just burns budget. Putting that compute into heterogeneous exploration and benchmark-driven selection pays off far more.
+Matching the Flow to mathematical reduction class, verifier cost, and feedback latency is the foundational reason `hmz` keeps runtime and workflows separate.
 
-Looking back, this is also why Humanize 2.0 deliberately separates the core runtime from specific Flows: when you take on a new project, first identify which mathematical problem class it reduces to, how expensive the verifier is, and how long the feedback loop takes, then pick or tailor the right Flow.
+## Finding 2: Heterogeneous Diversity and Starting Order Set the Ceiling
 
-## Finding 2: Heterogeneous Diversity Drives Higher Scores
-
-Strip Flame-Chase down to its core change and the diff is tiny: a standard Ralph Loop clears the session each round and sends the same model back in; Flame-Chase simply clears the session each round and hands the exact same code workspace to a different model and native harness.
-
-That single change broke the single-model ceiling on Anthropic's `original_performance_takehome`:
+Compared with a standard Ralph Loop resetting context on one model, Flame-Chase changes one line of scheduling: handing the shared workspace to a different model family and native harness each round:
 
 | Workflow Configuration | Models & Harnesses | Best Final Cycles | Cumulative Output Tokens | Wall-Clock Time |
 | --- | --- | --- | --- | --- |
@@ -78,106 +70,69 @@ That single change broke the single-model ceiling on Anthropic's `original_perfo
 | `Ralph · Claude Fable 5` | Single model (Claude Code) | ~**1,040 to 1,060 cycles** | **3.4 to 4.1M** | **28 to 29 hours** |
 | **Flame-Chase** | **Claude Fable 5 ⇄ GPT-5.6 Sol** | ~**1,000 cycles** | ~**2.7M** | ~**24 hours** |
 
-Whether you measure by cycle count, output tokens, dollar cost, or wall-clock time, dual-model alternation wins on every axis: 40 to 60 fewer cycles, 20% to 30% fewer output tokens, and four to five hours saved. Zoom out across the full progression of `original_performance_takehome`, from pure API `DeepSeek-V4-Pro` (**2,401**), single-tool `GPT-5.3-Codex` (**1,711**), Anthropic's 11.5-hour interview passing bar (**1,487**), and plain `/goal` (**1,311**), through Humanize 1.0 (**1,250**), 1.5 (**1,001**), 2.0 (**994**), and 2.5 (**979**), iterative community runs eventually drove the score all the way down to **864 cycles** (**1.72×** faster than the passing bar; as of November 7, 2026, holding **5** of the **9** tied first-place slots on `vliw-challenge.fly.dev`). At the same cycle count, structured Flows also cut token usage by nearly **75%**.
+Dual-model alternation cut another 40 to 60 cycles, saved 20% to 30% in output tokens, and finished 4 to 5 hours faster. Across the full `original_performance_takehome` arc, from raw API `DeepSeek-V4-Pro` (**2,401**), single-tool `GPT-5.3-Codex` (**1,711**), Anthropic's 11.5h passing bar (**1,487**), and `/goal` (**1,311**), through Humanize 1.0 (**1,250**), 1.5 (**1,001**), 2.0 (**994**), and 2.5 (**979**), community runs drove the mark to **864 cycles** (**1.72×** faster than passing, holding **5 of 9** tied #1 slots on `vliw-challenge.fly.dev` as of November 7, 2026) while cutting tokens by nearly **75%** at matched cycle targets.
 
 ![VLIW performance benchmark progression](/figures/00-vliw-progression.svg)
 
-*Figure 4-0: Progression on Anthropic's `original_performance_takehome`, from single-shot API calls through successive generations of Humanize Flows to the community's 864-cycle mark.*
+*Figure 4-1: Progression on Anthropic's `original_performance_takehome`, from single-shot API calls through successive generations of Humanize Flows to the community's 864-cycle mark.*
 
-A big part of this comes down to the distinct "exploration styles" of different model families:
+The gain comes from **breaking single-model sampling autocorrelation**: even with wiped context, one model rereading the same file gravitates toward identical hotspots and blind spots. Pairing a bold structural rewriter (`Claude Fable 5`) with a disciplined cycle-level tuner (`GPT-5.6 Sol`) repeatedly opens new basins and refines them.
 
-- **`Claude Code + Claude Fable 5`** leans toward large-scale structural rewrites, willing to tear up the existing data layout and loop structure and rebuild them. Those bold rewrites occasionally cause a temporary regression for a round or two, yet that is precisely what lets it escape the current local minimum.
-- **`Codex + GPT-5.6 Sol`** excels at disciplined local refinement, patiently squeezing out register scheduling and pipeline bubbles cycle by cycle. Left running solo over long horizons, however, it tends to stay inside the current local optimum making incremental tweaks.
-
-A single model's sampling distribution and failure habits are heavily autocorrelated. Even if you wipe the context between rounds, the same model rereading the same codebase will immediately fixate on the same hotspots and instinctively skip the same regions, compounding its blind spots. Passing the baton between two models with different distributions changes the dynamic: Model A builds a fresh structure, Model B steps in to fine-tune it, and once Model B hits a plateau, Model A returns to restructure again. Higher exploration diversity directly raises the odds of escaping local optima.
-
-The exact same law held in machine learning engineering. `HMA` (`arXiv:2610.13494`) tested 6 heterogeneous model pairs across all 75 MLE-bench problems and beat the average of their single-agent baselines by **6.4 percentage points**. The `Opus 5 ⇄ GPT-5.6-sol` pairing achieved a **78.2%** medal rate (**8.0 percentage points** above the 70.2% solo average) and a **53.8%** gold medal rate, outperforming the human median on 90.7% of tasks. Flipping the starting order to `GPT-5.6-sol ⇄ Opus 5` dropped the medal rate to **73.3%**. That controlled comparison confirms that model order matters too: leading with a model strong at laying out the overall architecture, then handing off to a model strong at rigorous refinement, yields noticeably higher returns than the reverse.
+`HMA` (`arXiv:2610.13494`) confirmed both diversity and **order sensitivity** across 6 model pairs on 75 MLE-bench tasks (+**6.4 percentage points** over solo averages): `Opus 5 ⇄ GPT-5.6-sol` reached a **78.2%** medal rate (+**8.0 points** over solo mean 70.2%, **53.8%** gold, beating the human competitor median on 90.7% of tasks), whereas reversing the starting order to `GPT-5.6-sol ⇄ Opus 5` dropped medals to **73.3%**. Leading with broad architectural exploration before surgical refinement materially outperforms the reverse.
 
 ## Finding 3: Benchmark-Gated Collaboration Beats Naive Parallelism
 
-Once people see how well single-track heterogeneous relays work, their immediate instinct is to throw more machines at it and crank up concurrency, assuming more parallel tracks will scale speed linearly. The Humanfia team ran a three-way comparison inside a fixed 12-hour window, and the numbers clearly show that naive parallelism does not buy linear speedup:
+Inside a fixed 12-hour window, three concurrency designs behaved very differently:
 
 | Collaboration Mode (12-Hour Window) | Mechanism | Average Best Cycles | Output Token Usage |
 | --- | --- | --- | --- |
 | **Single-track Flame-Chase** | Two models alternating on one linear track | ~**1,012 cycles** | ~**1.5M** |
-| **Report-based Parallel Flame-Chase** | Three parallel tracks exchanging text reports, merged by a main track | ~**1,005 cycles** | ~**4.9M** (**3×+** single-track) |
-| **`Parallel FC · Git/PR Lite`** | Three tracks exploring in isolated clones; only verified metric improvements open a Git PR into main, and later agents read merged PRs | ~**985 cycles** | Lower critical-path cost, best result in 12 hours |
+| **Report-based Parallel Flame-Chase** | Three parallel tracks sharing prose reports | ~**1,005 cycles** | ~**4.9M** (**3×+** single-track) |
+| **`Parallel FC · Git/PR Lite`** | Three isolated clones; only verified faster runs merge via Git PR | ~**985 cycles** | Lower critical-path burn, best 12h result |
 
-As the table shows, report-based parallelism more than tripled token consumption (~4.9M vs. 1.5M) while barely nudging average best cycles from 1,012 to 1,005. The reason is straightforward: the branches were passing around unverified prose notes. As soon as one branch wrote down a plausible-sounding but wrong diagnosis, the other two branches read it and drifted off course together. Tripling concurrency just amplified noise propagation.
+Prose report sharing tripled token burn (~4.9M vs. 1.5M) for a 7-cycle gain because unverified hypotheses propagated bad diagnoses across sibling lanes. Requiring strictly faster hardware measurements before merging a Git PR drove the 12-hour average down to **985 cycles**.
 
-By contrast, `Parallel FC · Git/PR Lite` added one mechanical gate: **all three tracks explore in isolated clones, prose summaries never enter the main branch, and a track is only allowed to merge via Git PR when real hardware benchmarking proves a lower cycle count, making verified wins readable and reusable by subsequent agents.** With that single empirical gate in place, average best performance within 12 hours dropped to **985 cycles**.
-
-This finding lines up nicely with a memorable community postmortem from June 2026. Sihao Liu had built a local "mistake notebook" inside the `humanize:opt` optimization loop, hoping that logging performance regressions would steer later agents away from dead ends. Instead, the opposite happened: **the moment he deleted the mistake notebook by hand, optimization scores jumped noticeably.**
-
-Sihao summed it up well in the group chat afterward: "Because massive performance gains often sit right next to a failed attempt." In the rugged search space of low-level performance optimization, a promising architectural rewrite can temporarily run slower on its first try simply because one register allocation or tiling parameter was left untuned. Write that attempt into an external mistake notebook, and highly instruction-following models treat the note as a hard constraint, walling off an entire high-upside region of the search space. Another systems engineer in the chat added that explicit external memory carries outsized weight during context compaction: textual "avoid this" notes lacking an `evidence score` and a `decay rate` can easily choke off exploration.
+This mirrors Sihao Liu's June 2026 `humanize:opt` postmortem, where **deleting a local "mistake notebook" of failed optimization attempts immediately improved scores**: "Massive performance gains often sit right next to a failed attempt." Without an explicit `evidence score` and `decay rate`, negative prose notes act as hard constraints during compaction and wall off promising architectural basins.
 
 ::: info Community Story | The Mistake Notebook We Deleted by Hand
-Trying to keep an optimization loop from repeating dead ends, Sihao Liu added a "mistake notebook" to `humanize:opt` to record failed attempts. Deleting it by hand immediately boosted performance, because the biggest speedups often live right next door to a temporarily slower rewrite. [Read the full story: 11 | The Mistake Notebook We Deleted by Hand →](/en/stories/11-deleted-mistake-notebook)
+Trying to keep an optimization loop from repeating dead ends, Sihao Liu added a "mistake notebook" to `humanize:opt` to record failed attempts. Deleting it by hand immediately boosted performance, because the biggest speedups often live right next door to a temporarily slower rewrite. [Read the full story: 11 | The Deleted Mistake Notebook →](/en/stories/11-deleted-mistake-notebook)
 :::
 
-Put the deleted mistake notebook and `Parallel FC · Git/PR Lite` side by side and the takeaway is unmistakable: **shared memory must be gated by objective measurements.** Failed explorations stay in isolated clones and get discarded when done; only code verified by compilers and benchmarks (merged Git PRs) deserves to enter shared memory. That is how parallel compute actually compounds.
+**Shared multi-agent memory must be gated by objective empirical verification**: discard failed clones cleanly and merge only compiler- and benchmark-proven code.
 
 ## Finding 4: Progressive Goals and `fixed_interrupt` Prevent Drift
 
-Inside a multi-round loop with context resets, how you phrase the target to the agent also directly shapes the outcome. The team tested two goal-setting strategies on a single-model Ralph Loop:
-
-- **Fixed ambitious goal**: Every single round asks the agent to "optimize down to 1,000 cycles."
-- **Progressive Goal**: Ratchet the target down in steps based on the current best score, e.g., push from 1,500 down to 1,300 first, then from 1,300 to 1,200, then from 1,200 to 1,100.
-
-Here is the head-to-head comparison:
+Comparing a fixed ambitious target ("reach 1,000 cycles" every round) against rolling progressive milestones (1,500 → 1,300 → 1,200 → 1,100) on a single-model Ralph Loop showed clear gains:
 
 | Goal-Setting Strategy (Ralph Loop) | Best Final Cycles | Cumulative Output Tokens | Estimated Total Cost | Wall-Clock Time |
 | --- | --- | --- | --- | --- |
 | Fixed ambitious goal (1,000 throughout) | ~**1,060 cycles** | ~**3.45M** | ~**$400** | **28.7 hours** |
 | **Progressive Goal (rolling milestones)** | ~**1,000 cycles** | ~**2.30M** | ~**$325** | ~**24.0 hours** |
 
-Progressive goals shaved off another ~60 cycles while cutting roughly a third of the output tokens, saving $75, and finishing nearly 5 hours faster. This comes down to how models make decisions: when a distant final target looms overhead, an agent that finds a solid, directionally right change worth 100 cycles often decides "this is still nowhere near 1,000," discards it, and gambles on a risky rewrite that falls apart. Numerical optimization relies on steady gradient steps; progressive goals lock in every verified gain so it becomes the new baseline for the next round.
+Rolling milestones saved ~60 cycles, ~33% of output tokens, $75, and nearly 5 hours by banking steady 100-cycle improvements that agents otherwise discard when chasing a distant target.
 
 ![Flow Science empirical ablations: heterogeneous diversity, Git/PR-gated parallelism, and progressive goals](/figures/04-flow-science-findings.svg)
 
-*Figure 4-1: Three controlled ablations on the Anthropic performance benchmark comparing heterogeneous diversity, Git/PR-gated parallel collaboration, and progressive goals across final cycles, output tokens, and wall-clock time.*
+*Figure 4-2: Three controlled ablations on the Anthropic performance benchmark comparing heterogeneous diversity, Git/PR-gated parallel collaboration, and progressive goals across final cycles, output tokens, and wall-clock time.*
 
-During the November 13 MFCP Q&A, Kai Liu immediately raised a question close to everyday software engineering: kernel optimization naturally has a monotonic ruler like cycle count, making steps like 1,300 → 1,200 → 1,100 obvious; what about regular software and systems development with no single scalar metric, when the model starts drifting off course halfway through?
-
-Zijian Zhang answered on two levels. First, there is the model's own temperament: some models simply drift more readily over long horizons, and outer orchestration can only pull them back so far. Second, at the Flow level, beyond progressive milestones, a surprisingly effective technique is **`fixed_interrupt`**. The idea is simple: forcibly interrupt the session every, say, 30 minutes, throw away the accumulating chat transcript, and launch a fresh session in the same code workspace carrying only the clean, original goal.
-
-In real engineering projects, real progress lives on disk in source code, tests, and Git commits; what piles up in a long chat transcript is mostly stale assumptions and the model talking itself into tangents. Interrupting on a fixed cadence and resetting the session snaps the next agent back to a clear-headed view of the actual codebase and the original objective, pulling drifting work back onto the main track. For ultra-large systems, this combines further with goal decomposition (AND) and multi-branch speculation (OR), which we cover in [Chapter 6 | Humanize NEXT](/en/chapters/06-humanize-next).
+For general systems engineering without a single scalar metric, Zijian Zhang paired this with **`fixed_interrupt`**: forcibly terminating the session on a fixed cadence (e.g., every 30 minutes), discarding stale conversational rationalizations, and launching a clean session in the same workspace anchored strictly to disk state and the original goal.
 
 ## Finding 5: Thinking Budget Decay in Long-Horizon Sessions
 
-The fifth finding comes from the `HMA` paper (*Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits*, `arXiv:2610.13494`) and 24-hour continuous runs, putting a finger directly on the fundamental flaw of running a single `/goal` session overnight: **as a session drags on, the model's thinking budget shrinks noticeably, and performance flattens right along with it.**
+`HMA` (`arXiv:2610.13494`) and 24-hour runs pinpointed why marathon single sessions stall: **as sessions stretch out, per-reply thinking tokens shrink sharply and progress flatlines.**
 
-The Humanfia team measured average output tokens per response over a 30-minute sliding window across six mainstream models: `GPT-5.6-sol`, `Claude Opus 5`, `DeepSeek V4 Flash`, `Kimi K3`, `GLM-5.3`, and `DeepSeek V4.1 Flash`. Comparing the early phase (**0 to 2 hours**) against the mid-to-late phase (**3 to 5 hours**), every single model showed a sharp drop in output tokens per reply, ranging from **29.8% to 45.0%**.
-
-Comparing session-management strategies made the gap even starker:
-- Native `/goal`, keeping one marathon session alive, retained only **60.7%** of its initial per-reply output tokens in the 3 to 5 hour window.
-- **HMA**, which periodically terminates old sessions while keeping workspace artifacts and handing off to fresh sessions, retained **86.4%**.
-
-Stacking the "output tokens per reply" curve directly above the "best cycle count" curve in 24-hour runs revealed clear differences across model families as well. `GPT-5.6 Sol` held relatively steady output length across Flows; `Claude Fable 5` started out generating long responses, yet inside long un-reset Flows (`Always continue`, `Always prompt`, `ARAR`), its replies collapsed to **~100 tokens** within just **5 to 10 hours**. And right at the moment replies dropped to ~100 tokens, the best-cycle curve underneath **essentially went flat**; letting it run for another ten-plus hours barely squeezed out any further improvement. Moving it into **Flame-Chase**, where periodic session resets and heterogeneous handoffs inject fresh context and variance, visibly slowed down thinking-budget decay.
+Across six models (`GPT-5.6-sol`, `Claude Opus 5`, `DeepSeek V4 Flash`, `Kimi K3`, `GLM-5.3`, `DeepSeek V4.1 Flash`), mean output tokens per turn in 30-minute windows dropped **29.8% to 45.0%** from hours **0 to 2** to hours **3 to 5**. Single-session `/goal` retained only **60.7%** of initial output length, whereas periodic context-resetting **HMA** retained **86.4%**. In 24-hour traces, `GPT-5.6 Sol` kept output length relatively steady across Flows, whereas `Claude Fable 5` inside un-reset loops (`Always continue`, `Always prompt`, and single-session Actor-Reviewer alternating `ARAR`) collapsed to **~100 tokens** per turn within **5 to 10 hours**, flattening the cycle curve immediately, while **Flame-Chase** sustained productive exploration.
 
 ![Thinking budget decay over long-horizon sessions: 6 models at 3-5 hours vs HMA reset retention](/figures/04-thinking-budget-decay.svg)
 
-*Figure 4-2: Empirical evidence of thinking-budget decay during long runs. Across six models, per-reply output shrinks by 29.8% to 45.0% in hours 3 to 5 compared to hours 0 to 2; single-session `/goal` retains 60.7% while context-resetting HMA retains 86.4%, and performance plateaus once single-session replies collapse to ~100 tokens.*
+*Figure 4-3: Empirical evidence of thinking-budget decay during long runs. Across six models, per-reply output shrinks by 29.8% to 45.0% in hours 3 to 5 compared to hours 0 to 2; single-session `/goal` retains 60.7% while context-resetting HMA retains 86.4%, and performance plateaus once single-session replies collapse to ~100 tokens.*
 
-These numbers establish a sharp rule of thumb for day-to-day engineering:
+> **Terminate long sessions decisively, keep durable progress in the code workspace, and continue in a clean session.**
 
-> **Kill long sessions decisively, keep all real progress in the code workspace, and continue in a clean new session.**
-
-In daily work, many engineers hesitate to close a session they have been nursing for hours, afraid of losing precious context. The empirical data points the exact opposite way: on multi-hour tasks, chat history is a consumable that turns muddier every turn, whereas source files, tests, benchmark scripts, and Git history on disk are the reliable state carrier. Making sessions lightweight and disposable is both the most solid empirical conclusion of Flow Science and the first design principle behind Humanize NEXT's infrastructure.
-
-Yet once these five laws crank up machine-side throughput, the human engineer sitting outside the screen, responsible for architectural judgment and production delivery, becomes the very first bottleneck in the system. Next, we look at how the team systematically brought humans back into the control loop.
+Once machine throughput scales under these five laws, the human engineer responsible for architecture and production sign-off becomes the next limiting bottleneck, which we address in [Chapter 5 | Bringing Human Back into the Loop](/en/chapters/05-human-in-the-loop).
 
 ::: details Sources & Further Reading
-**Data Standards & Source Verification**
-- The six-class mathematical reduction table, four-benchmark fixed-model ablations, and five empirical findings are verified against Zijian Zhang's October 14, 2026 post [*Flow Science: A New Dimension of Scaling Agents*](https://humanfia.ai/blog/2026-10-14-flow-science) (Humanfia-reported, 2026-10-05 baseline), the November 13, 2026 MFCP open-source practice talk, and the paper *Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits* (`arXiv:2610.13494`).
-- The `Model → Tool → Flow` three-tier ladder numbers are verified against the July 8, 2026 post [*Model, Tool, Flow: 2, 18, 50 of 50*](https://humanfia.ai/blog/2026-07-08-model-tool-flow) and the September 27, 2026 [*KDA²*](https://humanfia.ai/blog/2026-09-27-kda-for-kda) re-evaluation; both are Humanfia self-reported benchmarks illustrating relative structural gains with fixed models.
-- The community "deleted mistake notebook" counterexample comes from firsthand Humanize group chat logs on June 10, 2026 (Sihao Liu's `humanize:opt` postmortem and community discussion on `evidence score` and `decay rate`, with ordinary members anonymized by role).
-- General-purpose standard Flows for Decision, Prediction, Game-theoretic, and Counting problems remain open research directions.
-
-**Further Reading on This Site**
-- Runtime foundation: [Chapter 3 | Humanize 2.0 Runtime](/en/chapters/03-humanize-2-runtime)
-- Bringing humans back in: [Chapter 5 | Bringing Human Back into the Loop](/en/chapters/05-human-in-the-loop)
-- Scaling infrastructure: [Chapter 6 | Humanize NEXT](/en/chapters/06-humanize-next)
-- Related community stories: [11 | The Mistake Notebook We Deleted by Hand](/en/stories/11-deleted-mistake-notebook) · [17 | From 118 to 7 Files and the 864-Cycle Night](/en/stories/17-from-118-to-7-and-864-cycles)
-- Full reference indices: [Appendix A | Papers, Repositories & Practical Resources](/en/appendix/a-resources) · [Appendix B | Archival Verification & Errata](/en/appendix/b-errata-and-archive)
+- **Ablation & ladder sources**: Verified against Zijian Zhang's [*Flow Science: A New Dimension of Scaling Agents*](https://humanfia.ai/blog/2026-10-14-flow-science) (2026-10-14), the 2026-11-13 MFCP talk, `arXiv:2610.13494`, [*Model, Tool, Flow: 2, 18, 50 of 50*](https://humanfia.ai/blog/2026-07-08-model-tool-flow) (2026-07-08), and [*KDA²*](https://humanfia.ai/blog/2026-09-27-kda-for-kda) (2026-09-27).
+- **Community counterexample & open scope**: The deleted mistake notebook postmortem comes from June 10, 2026 group logs; while theorem proving (`HOA`, `Humanize-Prover`) and ML competitions (`HMA`) have validated domain Flows, general cross-domain Flows for Decision, Prediction, Game-theoretic, and Counting classes remain active research areas.
+- **Further reading**: Stories [11 | The Deleted Mistake Notebook](/en/stories/11-deleted-mistake-notebook) and [17 | 118 Files to 7 & 864 Cycles Night](/en/stories/17-from-118-to-7-and-864-cycles); [Appendix A | Papers & Repo Index](/en/appendix/a-resources) and [Appendix B | Sources & Errata](/en/appendix/b-errata-and-archive).
 :::

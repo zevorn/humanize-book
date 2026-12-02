@@ -22,7 +22,7 @@
 
   <!-- Standard Header Grammar -->
   <rect x="36" y="29" width="24" height="5" fill="#76b900"/>
-  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.1 | FLOW SCIENCE EMPIRICAL FINDINGS</text>
+  <text x="68" y="35" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#435058">FIGURE 4.2 | FLOW SCIENCE EMPIRICAL FINDINGS</text>
   <text x="36" y="64" class="sans" font-size="22" font-weight="700" fill="#141a1f">Flow Science: Diversity, Gated Parallelism &amp; Progressive Goals</text>
   <text x="36" y="86" class="sans" font-size="13" fill="#435058">Controlled ablations on Anthropic VLIW optimization benchmark (clock cycles; lower is better)</text>
   <rect x="836" y="54" width="168" height="24" rx="2" fill="#e5f2cc" stroke="#76b900" stroke-width="1.2"/>
